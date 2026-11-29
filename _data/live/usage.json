@@ -1,36 +1,36 @@
 {
  "ready": true,
- "generated": "2026-11-29T11:47:11.000Z",
- "checked": "Nov 29, 6 AM (Michigan time)",
+ "generated": "2026-11-29T20:47:11.000Z",
+ "checked": "Nov 29, 3 PM (Michigan time)",
  "today": "Nov 29, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "740",
-   "left": "99,260",
+   "used": "950",
+   "left": "99,050",
    "limit": "100,000 a day",
-   "pct": "0.7%",
-   "w": 0.7
+   "pct": "0.9%",
+   "w": 0.9
   },
   {
    "what": "Database rows read",
-   "used": "14,599,177",
+   "used": "22,517,702",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "292%",
+   "pct": "450%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "22,846",
-   "left": "77,154",
+   "used": "36,705",
+   "left": "63,295",
    "limit": "100,000 a day",
-   "pct": "23%",
-   "w": 22.8
+   "pct": "37%",
+   "w": 36.7
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "121 MB",
+   "used": "122 MB",
    "left": "4.9 GB",
    "limit": "5.0 GB",
    "pct": "2.4%",
@@ -38,11 +38,11 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "8.2 ms",
-   "left": "1.8 ms to spare",
+   "used": "2.8 ms",
+   "left": "7.2 ms to spare",
    "limit": "10 ms a run",
-   "pct": "82%",
-   "w": 82.5
+   "pct": "28%",
+   "w": 28.4
   },
   {
    "what": "CPU, the slowest 1% of runs",
@@ -56,11 +56,11 @@
  "days": [
   {
    "day": "Sun, Nov 29",
-   "requests": "740",
+   "requests": "950",
    "errors": "0",
-   "rows_read": "14,599,177",
-   "rows_written": "22,846",
-   "cpu50": "8.2 ms",
+   "rows_read": "22,517,702",
+   "rows_written": "36,705",
+   "cpu50": "2.8 ms",
    "cpu": "624 ms"
   },
   {
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "740",
-  "requests_left": "99,260",
-  "rows_read": "14,599,177",
-  "rows_written": "22,846",
-  "size": "121 MB",
-  "cpu": "8.2 ms"
+  "requests": "950",
+  "requests_left": "99,050",
+  "rows_read": "22,517,702",
+  "rows_written": "36,705",
+  "size": "122 MB",
+  "cpu": "2.8 ms"
  },
  "errors_30": "0",
  "cpu_over": true,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:49:00.027Z",
+ "updated": "2026-11-29T21:28:26.534Z",
  "checked": "Nov 29, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
@@ -10,20 +10,20 @@
  },
  "stats": {
   "cards": "707",
-  "listed": "670",
-  "listed_all": "2,172",
-  "sold": "25",
-  "revenue": "$173",
+  "listed": "669",
+  "listed_all": "2,171",
+  "sold": "26",
+  "revenue": "$175",
   "profit": "$33",
   "margin": "19%",
-  "days": "20 days",
+  "days": "21 days",
   "sell_through": "4%"
  },
  "months": [
   {
    "month": "Nov 2026",
-   "sales": "24",
-   "revenue": "$145",
+   "sales": "25",
+   "revenue": "$146",
    "profit": "$31"
   },
   {
@@ -943,20 +943,6 @@
    "price": "$0.83",
    "listed": "Nov 6, 2026",
    "ebay": "https://www.ebay.com/itm/800972630749"
-  },
-  {
-   "id": 679,
-   "name": "2023 Panini Prizm UFC #153 Bryce Mitchell, Silver Prizms",
-   "player": "Bryce Mitchell",
-   "set": "2023 Panini Prizm UFC",
-   "parallel": "Silver Prizms",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/679.webp",
-   "price": "$0.82",
-   "listed": "Nov 6, 2026",
-   "ebay": "https://www.ebay.com/itm/800972630835"
   },
   {
    "id": 115,
@@ -9432,6 +9418,21 @@
    "where": "eBay"
   },
   {
+   "id": 679,
+   "name": "2023 Panini Prizm UFC #153 Bryce Mitchell, Silver Prizms",
+   "player": "Bryce Mitchell",
+   "set": "2023 Panini Prizm UFC",
+   "parallel": "Silver Prizms",
+   "serial": "",
+   "rookie": false,
+   "auto": false,
+   "photo": "/mma-cards/photos/679.webp",
+   "price": "$1.09",
+   "month": "Nov 2026",
+   "days": "36 days",
+   "where": "eBay"
+  },
+  {
    "id": 692,
    "name": "2023 Panini Prizm UFC #123 BJ Penn, Ice Prizms",
    "player": "BJ Penn",
@@ -9794,18 +9795,18 @@
  ],
  "scanner": {
   "calls": "4,277",
-  "asks": "133,927",
-  "finds": "823",
+  "asks": "133,497",
+  "finds": "814",
   "bought": "12",
-  "under": "58%",
+  "under": "59%",
   "kinds": [
    {
     "what": "underpriced against other listings",
-    "n": "453"
+    "n": "446"
    },
    {
     "what": "under the max for its search",
-    "n": "193"
+    "n": "190"
    },
    {
     "what": "unpriced",
@@ -9813,11 +9814,11 @@
    },
    {
     "what": "a lot cheap per card",
-    "n": "63"
+    "n": "60"
    },
    {
     "what": "lead",
-    "n": "36"
+    "n": "40"
    },
    {
     "what": "maybe",
@@ -9826,6 +9827,78 @@
   ]
  },
  "finds": [
+  {
+   "found": "Nov 15, 2026",
+   "title": "Joe Pyfer 2025 Topps Show STOPPERS/50 UFC AUTO",
+   "image": "https://i.ebayimg.com/images/g/VbYAAeSw7oNq8M7w/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$49.00",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 15, 2026",
+   "title": "Joe Pyfer 2025 Topps Show STOPPERS/75 UFC AUTO",
+   "image": "https://i.ebayimg.com/images/g/ePAAAeSwAwZq8M3b/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$34.00",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 15, 2026",
+   "title": "2026 Topps Chrome UFC BO NICKAL 11/25 Auto Orange Sapphire Variations #BAV-BN",
+   "image": "https://i.ebayimg.com/images/g/CzIAAeSwbgpq8IOD/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$60.00",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 15, 2026",
+   "title": "2026 Topps Stadium Club UFC Bo Nickal Teal Base Auto Variation /99 READ!!!",
+   "image": "https://i.ebayimg.com/images/g/9lEAAeSwQ~xq-boc/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$29.00",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Nov 15, 2026",
+   "title": "Topps 2026 Stadium Club UFC Diego Lopes Triumvirates TV-47 09/99",
+   "image": "https://i.ebayimg.com/images/g/ZyEAAeSwPcZq662j/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$20.50",
+   "worth": "$42.66",
+   "under": "52%",
+   "lot": null,
+   "basis": "est. from 4 asks for this card · confidence 2 of 5",
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 15, 2026",
+   "title": "2025 Topps Stadium Club UFC purple C-143 Sergei Pavlovich # 24/75",
+   "image": "https://i.ebayimg.com/images/g/cLYAAeSw78FpfRiF/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$18.95",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
   {
    "found": "Nov 15, 2026",
    "title": "2024 Topps Royalty UFC - Relic Jewels Alex Pereira #RCJ-24 /99 (MEM)",
@@ -10112,78 +10185,6 @@
    "under": "36%",
    "lot": null,
    "basis": "est. from 1 sale of similar cards, 12 asks for similar cards · confidence 2 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "Brandon Moreno Panini 2023 Donruss Optic UFC Opti-Graphs Auto OG-BMR PSA 9 Pop 3",
-   "image": "https://i.ebayimg.com/images/g/ykIAAeSwJEdq9iaQ/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$46.41",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "Diego Lopes 2026 Topps Stadium Club Chrome UFC Triumvirates /50 Insert TV-48",
-   "image": "https://i.ebayimg.com/images/g/nbEAAeSwZmhq7QvK/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$54.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "Topps 2024 Midnight UFC MMA Glimmer Graphs Yan Xiaonan Auto #GG-YXN",
-   "image": "https://i.ebayimg.com/images/g/3hEAAeSwOiRq9gjX/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$14.00",
-   "worth": "$26.67",
-   "under": "48%",
-   "lot": null,
-   "basis": "est. from 2 asks for this card, 3 asks for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "Topps 2026 Midnight UFC Mario Pinto Rookie Relic Auto #RRA-MP /99",
-   "image": "https://i.ebayimg.com/images/g/UL4AAeSwJEdq9fFT/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$21.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "Ian Machado Garry 2025 UFC Topps Now #43 UFC Fight Night Gold Foil 39/50 Card",
-   "image": "https://i.ebayimg.com/images/g/TkMAAeSwz9Zpb-J4/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$74.00",
-   "worth": "$39.49",
-   "under": "-87%",
-   "lot": null,
-   "basis": "est. from 2 asks for this card · confidence 2 of 5",
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "Topps 2026 UFC Knockout Valentina Shevchenko Tier 1 Dual Relic Auto TOA-VS /299",
-   "image": "https://i.ebayimg.com/images/g/g9UAAeSwo3Rq9Zlj/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$29.00",
-   "worth": "$52.12",
-   "under": "44%",
-   "lot": null,
-   "basis": "est. from 1 ask for this card, 1 sale of similar cards, 5 asks for similar cards · confidence 3 of 5",
    "buying": "Best Offer"
   }
  ]
