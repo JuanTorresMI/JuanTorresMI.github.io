@@ -44,11 +44,12 @@ Things waiting on a decision or on Juan, so they aren't lost:
   beef (LM_XB405) from the keyless datamart, then MyMarketNews reports (terminal markets, eggs, grain).
   CLAUDE.md, "A new USDA board", is the checklist.
 
-## 2026-11-29 — A "lucky pull" sticker for the envelopes
+## 2026-11-29 — A "you pulled a hit" sticker for the envelopes
 
 `scripts/shop-lucky-sticker.py` draws a friendlier package sticker (1 x 1.5 in, sixteen to a 4x6 thermal label): a
-slot machine hitting the jackpot, "You pulled a hit!", "Rate me!" over five poker chips, and the QR code to
-`/shop/thanks/` with "Scan for 10% off" (from `shop_coupon`). Gambling themed because not every card is MMA. After two
+box of cards with a face and the hit fanning out of it, "You pulled a hit!", "Rate me!" with five poker chips, "The house
+will make it right", and the QR code to
+`/shop/thanks/` with "Scan for 10% off" (from `shop_coupon`). Card-box and casino themed because not every card is MMA. After two
 test prints, every word is Anton at 15 dots or more and black on white (small type and white-on-black letters came out
 rough on the thermal printer); the code and its terms are on the thanks page. The coupon is for every buyer and sits
 apart from the rating ask (eBay forbids rewarding a rating). It writes `print/lucky-sticker-sheet.png` and `.pdf`; the

@@ -5,9 +5,9 @@
 Sixteen to a 4x6 label, each 1 x 1.5 in (Juan: the first, 2 x 3 in, was too big; "like 1/4 the size").
 
 Juan asked for "a cute design" that asks buyers to rate him and to reach out, and for it to be gambling themed since not
-every card is MMA. One idea: a slot machine with a face hitting the jackpot (three stars, its marquee lit), for the
-pack-ripping "you pulled a hit". Under it: the feedback ask with five poker chips for stars, "Bad beat? The house will
-make it right" (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
+every card is MMA. One idea: a box of cards with a face, three cards fanning out of it with the hit in the middle (Juan
+swapped the first slot machine for this), for the pack-ripping "you pulled a hit". Under it: "Rate me!" with five poker chips for stars, "The house will make it right"
+(heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
 The coupon is for everyone who buys, never for feedback: eBay forbids rewarding a rating, so the two stay apart.
 
 Each sticker is for the Rongta thermal printer (203 dpi, one ink). The drawing is an SVG page that Edge
@@ -74,46 +74,37 @@ def chip(cx, r=14):
 
 
 def machine():
-    """The slot machine. viewBox 0 0 300 230."""
-    reels = "".join(f'<polygon points="{star(x, 84, 13)}"/>' for x in (117, 150, 183))
-    coins = "".join(
-        f'<g transform="rotate({a} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="10" ry="8" fill="#fff" stroke="#000" stroke-width="3"/>'
-        f'<ellipse cx="{x}" cy="{y}" rx="4.5" ry="3.5" fill="none" stroke="#000" stroke-width="2"/></g>'
-        for x, y, a in ((96, 206, -15), (116, 216, 10), (206, 210, 18), (186, 219, -8), (226, 220, 0)))
-    bulbs = "".join(f'<circle cx="{x}" cy="{y}" r="2.3" fill="#fff"/>' for x in range(104, 200, 12) for y in (16,))
+    """The mascot: a box of cards with a face, flaps open, three cards fanning out with the hit (a big star) in the
+    middle. Thick, simple lines only: anything fine fills in on the thermal printer. viewBox 0 0 300 230."""
+    def card(angle, inner):
+        return (f'<g transform="rotate({angle} 150 150)"><rect x="122" y="2" width="56" height="86" rx="7" fill="#fff" '
+                f'stroke="#000" stroke-width="6"/>{inner}</g>')
+    side = '<rect x="132" y="12" width="36" height="66" rx="3" fill="none" stroke="#000" stroke-width="3"/>'
+    hit = f'<polygon points="{star(150, 44, 21, 9.5)}"/>'
     sparks = "".join(f'<path d="{sparkle(x, y, r)}"/>' for x, y, r in
-                     ((44, 132, 15), (262, 150, 12), (62, 50, 11), (252, 60, 9)))
+                     ((52, 70, 15), (250, 64, 12), (40, 150, 10), (262, 160, 14)))
     return f'''<svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg" class="art">
-  <path d="M80 222 H220" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <path d="M80 224 H220" stroke="#000" stroke-width="5" stroke-linecap="round"/>
   {sparks}
-  <!-- legs -->
-  <path d="M128 196 L124 212 M172 196 L176 212" stroke="#000" stroke-width="6" stroke-linecap="round"/>
-  <ellipse cx="119" cy="214" rx="10" ry="5"/><ellipse cx="181" cy="214" rx="10" ry="5"/>
-  <!-- lever -->
-  <path d="M213 118 H232 V58" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="210" y="108" width="12" height="22" rx="3"/>
-  <circle cx="232" cy="48" r="12"/><circle cx="228" cy="44" r="3.5" fill="#fff"/>
-  <!-- sign -->
-  <rect x="92" y="10" width="116" height="38" rx="10" fill="#fff" stroke="#000" stroke-width="6"/>
-  <circle cx="122" cy="29" r="7"/><circle cx="150" cy="29" r="7"/><circle cx="178" cy="29" r="7"/>
-  <!-- body -->
-  <rect x="84" y="46" width="132" height="152" rx="20" fill="#fff" stroke="#000" stroke-width="6"/>
-  <rect x="99" y="60" width="102" height="50" rx="8" fill="#fff" stroke="#000" stroke-width="5"/>
-  <path d="M133 62 V108 M167 62 V108" stroke="#000" stroke-width="3"/>
-  {reels}
+  <!-- feet -->
+  <ellipse cx="118" cy="214" rx="15" ry="8"/><ellipse cx="182" cy="214" rx="15" ry="8"/>
+  <!-- cards fanning out of the box -->
+  {card(-20, side)}{card(20, side)}{card(0, hit)}
+  <!-- flaps -->
+  <path d="M84 92 L56 64 L112 60 L128 92 Z" fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M216 92 L244 64 L188 60 L172 92 Z" fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+  <!-- the box -->
+  <rect x="80" y="90" width="140" height="118" rx="14" fill="#fff" stroke="#000" stroke-width="7"/>
   <!-- face -->
-  <ellipse cx="129" cy="133" rx="7.5" ry="9.5"/><ellipse cx="171" cy="133" rx="7.5" ry="9.5"/>
-  <circle cx="126.5" cy="129.5" r="2.8" fill="#fff"/><circle cx="168.5" cy="129.5" r="2.8" fill="#fff"/>
-  <path d="M138 143 Q150 160 162 143 Z" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
-  <!-- tray, coins spilling -->
-  <rect x="108" y="168" width="84" height="16" rx="5"/>
-  <rect x="116" y="173" width="68" height="5" rx="2" fill="#fff"/>
+  <ellipse cx="128" cy="140" rx="9" ry="11"/><ellipse cx="172" cy="140" rx="9" ry="11"/>
+  <circle cx="125" cy="136" r="3.5" fill="#fff"/><circle cx="169" cy="136" r="3.5" fill="#fff"/>
+  <path d="M136 156 Q150 176 164 156 Z" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
 </svg>'''
 
 
 def page(cfg, qr_px):
     # Few words, all big (Nov 29 test prints: anything under about 14 dots came out rough on the thermal printer). The
-    # code, its terms and "the house will make it right" live on /shop/thanks/, where the QR code goes.
+    # code and its terms live on /shop/thanks/, where the QR code goes.
     k = cfg.get("shop_coupon") or {}
     code = (k.get("code") or "").strip()
     off = re.search(r"(\d+%)\s*off", k.get("offer") or "", re.I)
@@ -129,11 +120,13 @@ html, body {{ margin: 0; background: #fff; }}
 .s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
       font-family: Anton; text-align: center; overflow: hidden; }}
 .s p {{ margin: 0; }}
-.art {{ display: block; width: 126px; height: 97px; margin: 0 auto; }}
+.art {{ display: block; width: 128px; height: 98px; margin: 0 auto; }}
 .sign {{ font: 26px Anton; fill: #000; letter-spacing: .06em; }}
 h1 {{ margin: 2px 0 0; font: 23px/1 Anton; letter-spacing: .01em; }}
-.ask {{ margin-top: 7px !important; font: 18px/1 Anton; letter-spacing: .08em; }}
-.chips {{ display: block; margin: 3px auto 0; width: 132px; height: 23px; overflow: visible; }}
+.rate {{ display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 5px; }}
+.ask {{ font: 19px/1 Anton; letter-spacing: .05em; }}
+.chips {{ display: block; width: 103px; height: 18px; overflow: visible; }}
+.house {{ margin-top: 5px !important; font: 15px/1.1 Anton; letter-spacing: .03em; white-space: nowrap; }}
 .qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
 .deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M - 2}px; top: {H - M - qr_px + 4}px; bottom: {M - 2}px;
         display: flex; flex-direction: column; justify-content: center; }}
@@ -144,8 +137,8 @@ h1 {{ margin: 2px 0 0; font: 23px/1 Anton; letter-spacing: .01em; }}
 <div class="s">
   {machine()}
   <h1>YOU PULLED A HIT!</h1>
-  <p class="ask">RATE ME!</p>
-  <svg class="chips" viewBox="0 -16 184 32">{chips}</svg>
+  <div class="rate"><p class="ask">RATE ME!</p><svg class="chips" viewBox="0 -16 184 32">{chips}</svg></div>
+  <p class="house">THE HOUSE WILL MAKE IT RIGHT</p>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
 </div>'''
