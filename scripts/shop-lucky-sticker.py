@@ -5,7 +5,7 @@
 Sixteen to a 4x6 label, each 1 x 1.5 in (Juan: the first, 2 x 3 in, was too big; "like 1/4 the size").
 
 Juan asked for "a cute design" that asks buyers to rate him and to reach out, and for it to be gambling themed since not
-every card is MMA. One idea: a slot machine with a face hitting the jackpot (three stars, coins spilling), for the
+every card is MMA. One idea: a slot machine with a face hitting the jackpot (three stars, its marquee lit), for the
 pack-ripping "you pulled a hit". Under it: the feedback ask with five poker chips for stars, "Bad beat? The house will
 make it right" (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
 The coupon is for everyone who buys, never for feedback: eBay forbids rewarding a rating, so the two stay apart.
@@ -82,9 +82,9 @@ def machine():
         for x, y, a in ((96, 206, -15), (116, 216, 10), (206, 210, 18), (186, 219, -8), (226, 220, 0)))
     bulbs = "".join(f'<circle cx="{x}" cy="{y}" r="2.3" fill="#fff"/>' for x in range(104, 200, 12) for y in (16,))
     sparks = "".join(f'<path d="{sparkle(x, y, r)}"/>' for x, y, r in
-                     ((44, 132, 13), (262, 150, 10), (64, 40, 9), (40, 78, 5), (270, 96, 6), (236, 18, 7)))
+                     ((44, 132, 15), (262, 150, 12), (62, 50, 11), (252, 60, 9)))
     return f'''<svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg" class="art">
-  <path d="M70 224 H230" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M80 222 H220" stroke="#000" stroke-width="5" stroke-linecap="round"/>
   {sparks}
   <!-- legs -->
   <path d="M128 196 L124 212 M172 196 L176 212" stroke="#000" stroke-width="6" stroke-linecap="round"/>
@@ -95,7 +95,7 @@ def machine():
   <circle cx="232" cy="48" r="12"/><circle cx="228" cy="44" r="3.5" fill="#fff"/>
   <!-- sign -->
   <rect x="92" y="10" width="116" height="38" rx="10" fill="#fff" stroke="#000" stroke-width="6"/>
-  <text x="150" y="45" text-anchor="middle" class="sign">JACKPOT</text>
+  <circle cx="122" cy="29" r="7"/><circle cx="150" cy="29" r="7"/><circle cx="178" cy="29" r="7"/>
   <!-- body -->
   <rect x="84" y="46" width="132" height="152" rx="20" fill="#fff" stroke="#000" stroke-width="6"/>
   <rect x="99" y="60" width="102" height="50" rx="8" fill="#fff" stroke="#000" stroke-width="5"/>
@@ -104,55 +104,48 @@ def machine():
   <!-- face -->
   <ellipse cx="129" cy="133" rx="7.5" ry="9.5"/><ellipse cx="171" cy="133" rx="7.5" ry="9.5"/>
   <circle cx="126.5" cy="129.5" r="2.8" fill="#fff"/><circle cx="168.5" cy="129.5" r="2.8" fill="#fff"/>
-  <path d="M106 145 l5 -6 M112 147 l5 -6 M183 145 l5 -6 M189 147 l5 -6" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
   <path d="M138 143 Q150 160 162 143 Z" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
   <!-- tray, coins spilling -->
   <rect x="108" y="168" width="84" height="16" rx="5"/>
   <rect x="116" y="173" width="68" height="5" rx="2" fill="#fff"/>
-  {coins}
 </svg>'''
 
 
 def page(cfg, qr_px):
+    # Few words, all big (Nov 29 test prints: anything under about 14 dots came out rough on the thermal printer). The
+    # code, its terms and "the house will make it right" live on /shop/thanks/, where the QR code goes.
     k = cfg.get("shop_coupon") or {}
     code = (k.get("code") or "").strip()
-    off = re.search(r"\d+%\s*off", k.get("offer") or "", re.I)
-    least = re.search(r"\$\d+", k.get("offer") or "")
+    off = re.search(r"(\d+%)\s*off", k.get("offer") or "", re.I)
     if code and off:
-        deal = (f'<p class="off">{off.group(0).upper()}</p>'
-                f'<p class="small">NEXT ORDER{" " + least.group(0) + "+" if least else ""}</p>'
-                f'<p class="code"><span>CODE</span>{code}</p>')
+        deal = f'<p class="for">SCAN FOR</p><p class="pct">{off.group(1)}</p><p class="off">OFF</p>'
     else:
-        deal = '<p class="off">MORE</p><p class="small">CARDS TO SEE</p>'
+        deal = '<p class="for">SCAN FOR</p><p class="off">MORE</p><p class="off">CARDS</p>'
     chips = "".join(chip(16 + 38 * i) for i in range(5))
     fonts = "file:///" + os.path.abspath(os.path.join(ROOT, "assets", "fonts")).replace("\\", "/")
     return f'''<!doctype html><meta charset="utf-8"><style>
 @font-face {{ font-family: Anton; src: url("{fonts}/anton.woff2"); }}
-@font-face {{ font-family: Inter; src: url("{fonts}/inter.woff2"); font-weight: 100 900; }}
 html, body {{ margin: 0; background: #fff; }}
 .s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
-      font-family: Inter; text-align: center; overflow: hidden; }}
-.art {{ display: block; width: 112px; height: 86px; margin: 0 auto; }}
+      font-family: Anton; text-align: center; overflow: hidden; }}
+.s p {{ margin: 0; }}
+.art {{ display: block; width: 126px; height: 97px; margin: 0 auto; }}
 .sign {{ font: 26px Anton; fill: #000; letter-spacing: .06em; }}
-h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
-.ask {{ margin: 3px 0 2px; font: 14px/1 Anton; letter-spacing: .05em; }}
-.chips {{ display: block; margin: 0 auto; width: 98px; height: 17px; overflow: visible; }}
-.beat {{ margin: 3px 0 0; font: 13px/1.1 Anton; letter-spacing: .05em; }}
+h1 {{ margin: 2px 0 0; font: 23px/1 Anton; letter-spacing: .01em; }}
+.ask {{ margin-top: 7px !important; font: 18px/1 Anton; letter-spacing: .08em; }}
+.chips {{ display: block; margin: 3px auto 0; width: 132px; height: 23px; overflow: visible; }}
 .qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
-.deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M}px; top: {H - M - qr_px + 4}px; bottom: {M}px;
+.deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M - 2}px; top: {H - M - qr_px + 4}px; bottom: {M - 2}px;
         display: flex; flex-direction: column; justify-content: center; }}
-.deal p {{ margin: 0; }}
-.off {{ font: 24px/1 Anton; }}
-.small {{ margin-top: 3px !important; font: 12px/1 Anton; letter-spacing: .05em; }}
-.code {{ margin-top: 5px !important; padding: 3px 0 3px; border: 2px solid #000; font: 14px/1.05 Anton; letter-spacing: .06em; }}
-.code span {{ display: block; font-size: 11px; letter-spacing: .14em; }}
+.for {{ font: 15px/1 Anton; letter-spacing: .06em; }}
+.pct {{ font: 44px/1 Anton; margin-top: 3px !important; }}
+.off {{ font: 30px/1 Anton; letter-spacing: .04em; }}
 </style>
 <div class="s">
   {machine()}
   <h1>YOU PULLED A HIT!</h1>
-  <p class="ask">LOVE IT? RATE ME!</p>
+  <p class="ask">RATE ME!</p>
   <svg class="chips" viewBox="0 -16 184 32">{chips}</svg>
-  <p class="beat">BAD BEAT? THE HOUSE<br>WILL MAKE IT RIGHT.</p>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
 </div>'''
