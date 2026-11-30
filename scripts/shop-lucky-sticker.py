@@ -1,0 +1,206 @@
+"""The "lucky pull" package sticker: a bigger, friendlier sticker for the envelope (Nov 29, 2026), four to a 4x6 label.
+
+    py -3 scripts/shop-lucky-sticker.py      writes print/lucky-sticker-sheet.png and .pdf, and lucky-sticker.png (one)
+
+Juan asked for "a cute design" that asks buyers to rate him and to reach out, and for it to be gambling themed since not
+every card is MMA. One idea: a slot machine with a face hitting the jackpot (three stars, coins spilling), for the
+pack-ripping "you pulled a hit". Under it: the feedback ask with five poker chips for stars, "Bad beat? Message me
+first" (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
+The coupon is for everyone who buys, never for feedback: eBay forbids rewarding a rating, so the two stay apart.
+
+Each sticker is 2 x 3 in, for the Rongta thermal printer (203 dpi, one ink). The drawing is an SVG page that Edge
+renders at 4x; it is brought down to the printer's own dots and cut to pure black and white (grey speckles on thermal
+paper), then the QR code is pasted in whole dots so phones read it. Print it from the Rongta app at 100%, 4x6.
+print/ is never committed.
+"""
+import os
+import re
+import subprocess
+
+import qrcode
+import yaml
+from PIL import Image, ImageDraw
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+OUT = os.path.join(ROOT, "print")
+DPI = 203
+W, H = 406, 609                  # one sticker, 2 x 3 in, in printer dots (= CSS px here)
+SHEET = (812, 1218)              # 4 x 6 in: 2 across, 2 down
+M = 14                           # margin inside each sticker, room for a wobbly cut
+EDGE = next(p for p in ("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+                        "C:/Program Files/Microsoft/Edge/Application/msedge.exe") if os.path.exists(p))
+
+
+def config():
+    with open(os.path.join(ROOT, "_config.yml"), encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def qr_image(url):
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=4, border=2)
+    q.add_data(url)
+    q.make(fit=True)
+    return q.make_image(fill_color="black", back_color="white").get_image().convert("1")
+
+
+def star(cx, cy, r, ri=None):
+    import math
+    ri = ri or r * 0.45
+    pts = []
+    for i in range(10):
+        a = math.radians(-90 + 36 * i)
+        rr = r if i % 2 == 0 else ri
+        pts.append(f"{cx + rr * math.cos(a):.1f},{cy + rr * math.sin(a):.1f}")
+    return " ".join(pts)
+
+
+def sparkle(cx, cy, r):
+    return (f"M{cx},{cy - r} Q{cx + r * .18},{cy - r * .18} {cx + r},{cy} Q{cx + r * .18},{cy + r * .18} {cx},{cy + r} "
+            f"Q{cx - r * .18},{cy + r * .18} {cx - r},{cy} Q{cx - r * .18},{cy - r * .18} {cx},{cy - r}Z")
+
+
+def chip(cx, r=14):
+    """A poker chip: a ring, six edge spots, an inner ring. Drawn as an outline, like stars waiting to be given."""
+    import math
+    spots = "".join(
+        f'<rect x="{cx - 2.5:.1f}" y="{-r - 0.5:.1f}" width="5" height="7" transform="rotate({60 * i} {cx} 0)"/>'
+        for i in range(6))
+    _ = math
+    return (f'<g><circle cx="{cx}" cy="0" r="{r}" fill="#fff" stroke="#000" stroke-width="3"/>{spots}'
+            f'<circle cx="{cx}" cy="0" r="{r * .5:.1f}" fill="none" stroke="#000" stroke-width="2.5"/></g>')
+
+
+def machine():
+    """The slot machine. viewBox 0 0 300 230."""
+    reels = "".join(f'<polygon points="{star(x, 84, 13)}"/>' for x in (117, 150, 183))
+    coins = "".join(
+        f'<g transform="rotate({a} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="10" ry="8" fill="#fff" stroke="#000" stroke-width="3"/>'
+        f'<ellipse cx="{x}" cy="{y}" rx="4.5" ry="3.5" fill="none" stroke="#000" stroke-width="2"/></g>'
+        for x, y, a in ((96, 206, -15), (116, 216, 10), (206, 210, 18), (186, 219, -8), (226, 220, 0)))
+    bulbs = "".join(f'<circle cx="{x}" cy="{y}" r="2.3" fill="#fff"/>' for x in range(104, 200, 12) for y in (16,))
+    sparks = "".join(f'<path d="{sparkle(x, y, r)}"/>' for x, y, r in
+                     ((44, 132, 13), (262, 150, 10), (64, 40, 9), (40, 78, 5), (270, 96, 6), (236, 18, 7)))
+    return f'''<svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg" class="art">
+  <path d="M70 224 H230" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  {sparks}
+  <!-- legs -->
+  <path d="M128 196 L124 212 M172 196 L176 212" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="119" cy="214" rx="10" ry="5"/><ellipse cx="181" cy="214" rx="10" ry="5"/>
+  <!-- lever -->
+  <path d="M213 118 H232 V58" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="210" y="108" width="12" height="22" rx="3"/>
+  <circle cx="232" cy="48" r="12"/><circle cx="228" cy="44" r="3.5" fill="#fff"/>
+  <!-- sign -->
+  <rect x="92" y="10" width="116" height="38" rx="10"/>
+  {bulbs}
+  <text x="150" y="44" text-anchor="middle" class="sign">JACKPOT</text>
+  <!-- body -->
+  <rect x="84" y="46" width="132" height="152" rx="20" fill="#fff" stroke="#000" stroke-width="6"/>
+  <rect x="99" y="60" width="102" height="50" rx="8" fill="#fff" stroke="#000" stroke-width="5"/>
+  <path d="M133 62 V108 M167 62 V108" stroke="#000" stroke-width="3"/>
+  {reels}
+  <!-- face -->
+  <ellipse cx="129" cy="133" rx="7.5" ry="9.5"/><ellipse cx="171" cy="133" rx="7.5" ry="9.5"/>
+  <circle cx="126.5" cy="129.5" r="2.8" fill="#fff"/><circle cx="168.5" cy="129.5" r="2.8" fill="#fff"/>
+  <path d="M106 145 l5 -6 M112 147 l5 -6 M183 145 l5 -6 M189 147 l5 -6" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M138 143 Q150 160 162 143 Z" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- tray, coins spilling -->
+  <rect x="108" y="168" width="84" height="16" rx="5"/>
+  <rect x="116" y="173" width="68" height="5" rx="2" fill="#fff"/>
+  {coins}
+</svg>'''
+
+
+def page(cfg, qr_px):
+    k = cfg.get("shop_coupon") or {}
+    code = (k.get("code") or "").strip()
+    off = re.search(r"\d+%\s*off", k.get("offer") or "", re.I)
+    least = re.search(r"\$\d+", k.get("offer") or "")
+    if code and off:
+        deal = (f'<p class="lucky">Feeling lucky?</p><p class="off">{off.group(0).upper()}</p>'
+                f'<p class="small">your next order{" of " + least.group(0) + "+" if least else ""}</p>'
+                f'<p class="code">CODE {code}</p>')
+    else:
+        deal = '<p class="lucky">Feeling lucky?</p><p class="off">MORE</p><p class="small">cards on eBay + CollX</p>'
+    chips = "".join(chip(16 + 38 * i) for i in range(5))
+    fonts = "file:///" + os.path.abspath(os.path.join(ROOT, "assets", "fonts")).replace("\\", "/")
+    return f'''<!doctype html><meta charset="utf-8"><style>
+@font-face {{ font-family: Anton; src: url("{fonts}/anton.woff2"); }}
+@font-face {{ font-family: Inter; src: url("{fonts}/inter.woff2"); font-weight: 100 900; }}
+html, body {{ margin: 0; background: #fff; }}
+.s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
+      font-family: Inter; text-align: center; overflow: hidden; }}
+.brand {{ margin: 2px 0 0; font: 800 13px Inter; letter-spacing: .2em; }}
+.art {{ display: block; width: 300px; height: 230px; margin: 2px auto 0; }}
+.sign {{ font: 21px Anton; fill: #fff; letter-spacing: .04em; }}
+h1 {{ margin: 2px 0 0; font: 40px/1 Anton; letter-spacing: .01em; }}
+.ask {{ margin: 10px 0 6px; font: 800 18px Inter; }}
+.chips {{ display: block; margin: 0 auto; width: 184px; height: 32px; overflow: visible; }}
+.beat {{ margin: 9px 6px 0; font: 600 15px/1.3 Inter; }}
+.beat b {{ font-weight: 800; }}
+.rule {{ position: absolute; left: {M}px; right: {M}px; top: {H - M - qr_px - 12}px; border-top: 3px dotted #000; }}
+.qr {{ position: absolute; left: {M + 2}px; top: {H - M - qr_px}px; width: {qr_px}px; height: {qr_px}px; }}
+.deal {{ position: absolute; left: {M + qr_px + 10}px; right: {M}px; top: {H - M - qr_px + 2}px; bottom: {M}px;
+        display: flex; flex-direction: column; justify-content: center; }}
+.deal p {{ margin: 0; }}
+.lucky {{ font: 800 15px Inter; }}
+.off {{ font: 50px/1.05 Anton; }}
+.small {{ font: 600 14px Inter; }}
+.code {{ margin-top: 8px !important; padding: 5px 0 6px; background: #000; color: #fff; font: 800 15px Inter;
+         letter-spacing: .08em; }}
+</style>
+<div class="s">
+  <p class="brand">JUANJULIO CARDS</p>
+  {machine()}
+  <h1>YOU PULLED A HIT!</h1>
+  <p class="ask">Love it? Rate me on eBay</p>
+  <svg class="chips" viewBox="0 -16 168 32">{chips}</svg>
+  <p class="beat"><b>Bad beat?</b> Message me first.<br>I'll make it right.</p>
+  <div class="rule"></div>
+  <div class="qr"></div>
+  <div class="deal">{deal}</div>
+</div>'''
+
+
+def render(html):
+    path = os.path.join(OUT, "lucky-sticker.html")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(html)
+    shot = os.path.join(OUT, "lucky-sticker-4x.png")
+    subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=4",
+                    f"--window-size={W},{H}", "--virtual-time-budget=6000", f"--screenshot={shot}",
+                    "file:///" + path.replace("\\", "/")], check=True, capture_output=True)
+    big = Image.open(shot).convert("L").crop((0, 0, W * 4, H * 4))
+    os.remove(shot)
+    # Down to the printer's dots, then pure black and white.
+    return big.resize((W, H), Image.LANCZOS).point(lambda v: 255 if v > 150 else 0).convert("1")
+
+
+def sheet(one):
+    img = Image.new("1", SHEET, 1)
+    for r in range(2):
+        for c in range(2):
+            img.paste(one, (c * W, r * H))
+    d = ImageDraw.Draw(img)
+    for t in range(0, SHEET[1], 14):                          # cut lines between the four, never through one
+        d.line([(W, t), (W, min(t + 7, SHEET[1]))], fill=0, width=2)
+    for t in range(0, SHEET[0], 14):
+        d.line([(t, H), (min(t + 7, SHEET[0]), H)], fill=0, width=2)
+    return img
+
+
+def main():
+    cfg = config()
+    os.makedirs(OUT, exist_ok=True)
+    qr = qr_image(cfg["url"].rstrip("/") + "/shop/thanks/")
+    one = render(page(cfg, qr.width))
+    one.paste(qr, (M + 2, H - M - qr.height))
+    one.save(os.path.join(OUT, "lucky-sticker.png"), dpi=(DPI, DPI))
+    s = sheet(one)
+    s.save(os.path.join(OUT, "lucky-sticker-sheet.png"), dpi=(DPI, DPI))
+    s.convert("L").save(os.path.join(OUT, "lucky-sticker-sheet.pdf"), resolution=DPI)
+    print(os.path.join(OUT, "lucky-sticker-sheet.png"))
+
+
+if __name__ == "__main__":
+    main()

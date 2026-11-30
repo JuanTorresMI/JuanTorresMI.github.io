@@ -44,6 +44,14 @@ Things waiting on a decision or on Juan, so they aren't lost:
   beef (LM_XB405) from the keyless datamart, then MyMarketNews reports (terminal markets, eggs, grain).
   CLAUDE.md, "A new USDA board", is the checklist.
 
+## 2026-11-29 — A "lucky pull" sticker for the envelopes
+
+`scripts/shop-lucky-sticker.py` draws a bigger, friendlier package sticker (2 x 3 in, four to a 4x6 thermal label):
+a slot machine hitting the jackpot, "You pulled a hit!", a feedback ask with five poker chips, "Bad beat? Message me
+first. I'll make it right." and the QR code to `/shop/thanks/` with the `shop_coupon` offer. Gambling themed because
+not every card is MMA. The coupon is for every buyer and sits apart from the feedback ask (eBay forbids rewarding a
+rating). It writes `print/lucky-sticker-sheet.png` and `.pdf`; the small QR stickers (`shop-sticker.py`) still work.
+
 ## 2026-11-27 — Facebook posts link each card's eBay listing; a Meta catalog feed
 
 - The Reels' Facebook copy now links the card's own eBay listing in place of "link in bio" (links work in Facebook
