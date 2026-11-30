@@ -3,13 +3,13 @@
  "license": "U.S. government data, public domain. Credit USDA AMS.",
  "units": "USD per hundredweight (100 lb), live or dressed weight as the basis says",
  "week": {
-  "report_date": "2026-11-23",
-  "start": "2026-11-16",
-  "end": "2026-11-22"
+  "report_date": "2026-11-30",
+  "start": "2026-11-23",
+  "end": "2026-11-29"
  },
  "five_area": {
-  "steer_live_fob": 219.06,
-  "steer_dressed_delivered": 344.03
+  "steer_live_fob": 221.7,
+  "steer_dressed_delivered": 349.44
  },
  "regions": [
   {
@@ -17,8 +17,8 @@
    "name": "5-area",
    "states": "Texas-Oklahoma-New Mexico, Kansas, Nebraska, Colorado and Iowa-Minnesota",
    "report": "LM_CT150",
-   "live_fob": 219.38,
-   "dressed_delivered": 344.15,
+   "live_fob": 221.74,
+   "dressed_delivered": 349.26,
    "page": "https://juantorresmi.github.io/fed-cattle-prices/five-area/"
   },
   {
@@ -44,8 +44,8 @@
    "name": "Nebraska",
    "states": "Nebraska",
    "report": "LM_CT158",
-   "live_fob": 219.75,
-   "dressed_delivered": 344.72,
+   "live_fob": 221.9,
+   "dressed_delivered": 348.76,
    "page": "https://juantorresmi.github.io/fed-cattle-prices/nebraska/"
   },
   {
@@ -53,8 +53,8 @@
    "name": "Western Cornbelt",
    "states": "Iowa, Minnesota and Missouri",
    "report": "LM_CT154",
-   "live_fob": 217.77,
-   "dressed_delivered": 342.48,
+   "live_fob": 220.46,
+   "dressed_delivered": 350.57,
    "page": "https://juantorresmi.github.io/fed-cattle-prices/western-cornbelt/"
   },
   {
@@ -62,7 +62,7 @@
    "name": "Eastern Cornbelt",
    "states": "Michigan, Indiana, Illinois, Wisconsin and Kentucky",
    "report": "LM_CT154",
-   "live_fob": 217.71,
+   "live_fob": 219.38,
    "dressed_delivered": null,
    "page": "https://juantorresmi.github.io/fed-cattle-prices/eastern-cornbelt/"
   },
@@ -71,8 +71,8 @@
    "name": "Northern Plains",
    "states": "Wyoming, Montana, South Dakota and North Dakota",
    "report": "LM_CT154",
-   "live_fob": 218.14,
-   "dressed_delivered": 339.66,
+   "live_fob": 220.97,
+   "dressed_delivered": 349.25,
    "page": "https://juantorresmi.github.io/fed-cattle-prices/northern-plains/"
   },
   {
@@ -80,15 +80,15 @@
    "name": "Northeast",
    "states": "Ohio, Pennsylvania, New York, Virginia, West Virginia and New England",
    "report": "LM_CT154",
-   "live_fob": 215.31,
+   "live_fob": 216.06,
    "dressed_delivered": null,
    "page": "https://juantorresmi.github.io/fed-cattle-prices/northeast/"
   }
  ],
  "latest_day": {
-  "date": "2026-11-27",
-  "steer_live_fob": 220.06,
-  "steer_dressed_delivered": 347.54
+  "date": "2026-11-30",
+  "steer_live_fob": 222.59,
+  "steer_dressed_delivered": 349.47
  },
  "history": [
   "https://juantorresmi.github.io/fed-cattle-prices/fed-cattle-weekly.csv",
