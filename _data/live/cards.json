@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T21:28:26.534Z",
- "checked": "Nov 29, 2026",
+ "updated": "2026-11-30T11:48:45.946Z",
+ "checked": "Nov 30, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
   "score": "11",
@@ -10,11 +10,11 @@
  },
  "stats": {
   "cards": "707",
-  "listed": "669",
-  "listed_all": "2,171",
-  "sold": "26",
-  "revenue": "$175",
-  "profit": "$33",
+  "listed": "668",
+  "listed_all": "2,170",
+  "sold": "27",
+  "revenue": "$177",
+  "profit": "$34",
   "margin": "19%",
   "days": "21 days",
   "sell_through": "4%"
@@ -22,8 +22,8 @@
  "months": [
   {
    "month": "Nov 2026",
-   "sales": "25",
-   "revenue": "$146",
+   "sales": "26",
+   "revenue": "$147",
    "profit": "$31"
   },
   {
@@ -1125,20 +1125,6 @@
    "price": "$0.75",
    "listed": "Oct 24, 2026",
    "ebay": "https://www.ebay.com/itm/800963082147"
-  },
-  {
-   "id": 16,
-   "name": "2025 Topps Chrome UFC #AKA-3 Justin Gaethje",
-   "player": "Justin Gaethje",
-   "set": "2025 Topps Chrome UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/16.webp",
-   "price": "$0.75",
-   "listed": "Oct 24, 2026",
-   "ebay": "https://www.ebay.com/itm/800972588486"
   },
   {
    "id": 99,
@@ -9403,6 +9389,21 @@
  ],
  "sold": [
   {
+   "id": 16,
+   "name": "2025 Topps Chrome UFC #AKA-3 Justin Gaethje",
+   "player": "Justin Gaethje",
+   "set": "2025 Topps Chrome UFC",
+   "parallel": "",
+   "serial": "",
+   "rookie": false,
+   "auto": false,
+   "photo": "/mma-cards/photos/16.webp",
+   "price": "$1.15",
+   "month": "Nov 2026",
+   "days": "",
+   "where": "eBay"
+  },
+  {
    "id": 567,
    "name": "2025 Topps Knockout UFC #UF-2 Alex Pereira, Red",
    "player": "Alex Pereira",
@@ -9794,19 +9795,19 @@
   }
  ],
  "scanner": {
-  "calls": "4,277",
-  "asks": "133,497",
-  "finds": "814",
-  "bought": "12",
+  "calls": "4,443",
+  "asks": "133,109",
+  "finds": "800",
+  "bought": "11",
   "under": "59%",
   "kinds": [
    {
     "what": "underpriced against other listings",
-    "n": "446"
+    "n": "437"
    },
    {
     "what": "under the max for its search",
-    "n": "190"
+    "n": "185"
    },
    {
     "what": "unpriced",
@@ -9814,11 +9815,11 @@
    },
    {
     "what": "a lot cheap per card",
-    "n": "60"
+    "n": "59"
    },
    {
     "what": "lead",
-    "n": "40"
+    "n": "41"
    },
    {
     "what": "maybe",
@@ -9827,6 +9828,102 @@
   ]
  },
  "finds": [
+  {
+   "found": "Nov 16, 2026",
+   "title": "AMANDA RIBAS 2022 PANINI PRIZM UFC BLUE PRIZM AUTO #25/49",
+   "image": "https://i.ebayimg.com/images/g/PMMAAeSwVoZq-rNW/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$5.99",
+   "worth": "$15.79",
+   "under": "62%",
+   "lot": null,
+   "basis": "est. from 2 asks for this card · confidence 2 of 5",
+   "buying": "Buy It Now"
+  },
+  {
+   "found": "Nov 16, 2026",
+   "title": "Topps 2025 Stadium Club UFC Alexander Volkov Chrome Autographs Auto CAS-AVV",
+   "image": "https://i.ebayimg.com/images/g/DCYAAeSwJUVq-pbS/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$11.00",
+   "worth": "$34.72",
+   "under": "68%",
+   "lot": null,
+   "basis": "est. from 2 asks for this card · confidence 2 of 5",
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Nov 16, 2026",
+   "title": "2023 Panini Immaculate UFC Brandon Moreno Premium Memorabilia Auto /99 #PM-BMN",
+   "image": "https://i.ebayimg.com/images/g/7gYAAeSwKFhpuDdA/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$54.96",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Nov 16, 2026",
+   "title": "Bo Nickal Signed/Auto 2023 UFC Panini Prizm Rookie RC Card #103 PSA/DNA",
+   "image": "https://i.ebayimg.com/images/g/dhkAAeSwSO1q8IWL/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$29.50",
+   "worth": "$84.65",
+   "under": "65%",
+   "lot": null,
+   "basis": "est. from 9 asks for this card, 8 asks for similar cards · confidence 3 of 5",
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 16, 2026",
+   "title": "2023 Panini Prizm UFC Joe Pyfer Purple Prizm Rookie RC #/149",
+   "image": "https://i.ebayimg.com/images/g/aDwAAeSwFClq8tAE/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$9.00",
+   "worth": "$26.28",
+   "under": "66%",
+   "lot": null,
+   "basis": "est. from 5 asks for this card, 17 asks for similar cards · confidence 3 of 5",
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 16, 2026",
+   "title": "Topps Midnight UFC 2026 Insomnia Insert IN-25 Diego Lopes MMA /25 PSA 10",
+   "image": "https://i.ebayimg.com/images/g/DsUAAeSwQuhq8zV-/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$88.00",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
+  {
+   "found": "Nov 16, 2026",
+   "title": "125+ Rookie Lot 2025 & 2026 Topps Chrome UFC Perez Auto, Numbered, Negative, USA",
+   "image": "https://i.ebayimg.com/images/g/dYEAAeSweLBq-kYp/s-l225.jpg",
+   "how": "a UFC lot, priced per card",
+   "cost": "$34.00",
+   "worth": null,
+   "under": null,
+   "lot": "125 cards, $0.27 each",
+   "basis": null,
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Nov 15, 2026",
+   "title": "2026 TOPPS CHROME UFC AUTO BLUE REFRACTOR BO NICKAL 33/150 PSA 10 AUTO 10",
+   "image": "https://i.ebayimg.com/images/g/LCQAAeSwop9q6OmJ/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$46.99",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
   {
    "found": "Nov 15, 2026",
    "title": "Joe Pyfer 2025 Topps Show STOPPERS/50 UFC AUTO",
@@ -10090,102 +10187,6 @@
    "lot": null,
    "basis": "est. from 3 asks for this card, 7 asks for similar cards · confidence 3 of 5",
    "buying": "Auction"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "2026 Topps UFC Royalty Israel Adesanya #OT-IA 51/99 Relic",
-   "image": "https://i.ebayimg.com/images/g/nJcAAeSwH~1q91-V/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$29.25",
-   "worth": "$20.00",
-   "under": "-46%",
-   "lot": null,
-   "basis": "est. from 1 sale · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "Topps 2025 Stadium Club UFC Special Forces Ian Machado Garry Black #SF-6 /99",
-   "image": "https://i.ebayimg.com/images/g/CWoAAeSwAVhqefwX/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$13.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "Large 500+ Card Lot Of All Sports MLB, NFL, NBA, UFC, MLS PARALLELS/INSERTS/BASE",
-   "image": "https://i.ebayimg.com/images/g/kzQAAeSwK6FqmtiW/s-l225.jpg",
-   "how": "a UFC lot, priced per card",
-   "cost": "$23.99",
-   "worth": null,
-   "under": null,
-   "lot": "500 cards, $0.05 each",
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "2024 Topps Knockout UFC Brandon Moreno Gold Inside The Octagon 8/8 SSP Bookend!!",
-   "image": "https://i.ebayimg.com/images/g/n-oAAeSw~ZpqyG2X/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$74.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "Topps 2024 Royalty UFC MMA Diego Lopes Benoit Saint-Denis Relic PSP-6 Blue /25",
-   "image": "https://i.ebayimg.com/images/g/5BEAAeSwqMVq0ZQc/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$74.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "2023 Panini Donruss Optic UFC - WHITE SPARKLE Prizm (SP /20) BO NICKAL RC PSA 10",
-   "image": "https://i.ebayimg.com/images/g/TsgAAeSwKpxplUEh/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$70.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 13, 2026",
-   "title": "2026 Topps Chrome UFC Sergei Pavlovich 1986 Auto Blue Refractor /150 #86S-SP MMA",
-   "image": "https://i.ebayimg.com/images/g/hYYAAeSwAnVqG5mz/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$21.99",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Nov 12, 2026",
-   "title": "2024 Topps Chrome UFC Mackenzie Dern UFC Signatures Card Auto /150 REFRACTOR",
-   "image": "https://i.ebayimg.com/images/g/XiIAAeSwpF9q9jFd/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$34.00",
-   "worth": "$53.33",
-   "under": "36%",
-   "lot": null,
-   "basis": "est. from 1 sale of similar cards, 12 asks for similar cards · confidence 2 of 5",
-   "buying": "Best Offer"
   }
  ]
 }
