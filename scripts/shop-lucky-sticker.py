@@ -12,7 +12,7 @@ The coupon is for everyone who buys, never for feedback: eBay forbids rewarding 
 
 Each sticker is for the Rongta thermal printer (203 dpi, one ink). The drawing is an SVG page that Edge
 renders at 4x; it is brought down to the printer's own dots and cut to pure black and white (grey speckles on thermal
-paper), then the QR code is pasted in whole dots so phones read it. Print it from the Rongta app at 100%, 4x6.
+paper; white letters on black fill in on the Rongta, so all the words are black on white), then the QR code is pasted in whole dots so phones read it. Print it from the Rongta app at 100%, 4x6.
 print/ is never committed.
 """
 import os
@@ -94,8 +94,7 @@ def machine():
   <rect x="210" y="108" width="12" height="22" rx="3"/>
   <circle cx="232" cy="48" r="12"/><circle cx="228" cy="44" r="3.5" fill="#fff"/>
   <!-- sign -->
-  <rect x="92" y="10" width="116" height="38" rx="10"/>
-  {bulbs}
+  <rect x="92" y="10" width="116" height="38" rx="10" fill="#fff" stroke="#000" stroke-width="6"/>
   <text x="150" y="45" text-anchor="middle" class="sign">JACKPOT</text>
   <!-- body -->
   <rect x="84" y="46" width="132" height="152" rx="20" fill="#fff" stroke="#000" stroke-width="6"/>
@@ -134,19 +133,19 @@ html, body {{ margin: 0; background: #fff; }}
 .s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
       font-family: Inter; text-align: center; overflow: hidden; }}
 .art {{ display: block; width: 118px; height: 90px; margin: 0 auto; }}
-.sign {{ font: 27px Anton; fill: #fff; letter-spacing: .02em; }}
+.sign {{ font: 26px Anton; fill: #000; letter-spacing: .06em; }}
 h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
-.ask {{ margin: 4px 0 3px; font: 800 11px Inter; }}
+.ask {{ margin: 3px 0 3px; font: 600 12px Inter; }}
 .chips {{ display: block; margin: 0 auto; width: 104px; height: 18px; overflow: visible; }}
-.beat {{ margin: 3px 0 0; font: 600 10px/1.15 Inter; }}
-.beat b {{ font-weight: 800; }}
+.beat {{ margin: 3px 0 0; font: 500 10.5px/1.15 Inter; letter-spacing: .02em; }}
+.beat b {{ font-weight: 700; }}
 .qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
 .deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M}px; top: {H - M - qr_px + 4}px; bottom: {M}px;
         display: flex; flex-direction: column; justify-content: center; }}
 .deal p {{ margin: 0; }}
 .off {{ font: 24px/1 Anton; }}
-.small {{ margin-top: 2px !important; font: 800 10px Inter; }}
-.code {{ margin-top: 5px !important; padding: 3px 0 4px; background: #000; color: #fff; font: 800 11px/1.1 Inter; }}
+.small {{ margin-top: 2px !important; font: 600 10px Inter; letter-spacing: .02em; }}
+.code {{ margin-top: 4px !important; padding: 2px 0 3px; border: 2px solid #000; font: 700 11.5px/1.1 Inter; letter-spacing: .03em; }}
 .code span {{ display: block; font-size: 9px; letter-spacing: .12em; }}
 </style>
 <div class="s">
@@ -171,7 +170,7 @@ def render(html):
     big = Image.open(shot).convert("L").crop((0, 0, W * 4, H * 4))
     os.remove(shot)
     # Down to the printer's dots, then pure black and white.
-    return big.resize((W, H), Image.LANCZOS).point(lambda v: 255 if v > 150 else 0).convert("1")
+    return big.resize((W, H), Image.LANCZOS).point(lambda v: 255 if v > 110 else 0).convert("1")
 
 
 def sheet(one):
