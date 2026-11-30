@@ -151,7 +151,7 @@ h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
 <div class="s">
   {machine()}
   <h1>YOU PULLED A HIT!</h1>
-  <p class="ask">Love it? Rate me on eBay</p>
+  <p class="ask">Love it? Rate me!</p>
   <svg class="chips" viewBox="0 -16 168 32">{chips}</svg>
   <p class="beat">Bad beat? Message me first.</p>
   <div class="qr"></div>
