@@ -82,9 +82,8 @@ def machine():
     side = '<rect x="132" y="12" width="36" height="66" rx="3" fill="none" stroke="#000" stroke-width="3"/>'
     hit = f'<polygon points="{star(150, 44, 21, 9.5)}"/>'
     sparks = "".join(f'<path d="{sparkle(x, y, r)}"/>' for x, y, r in
-                     ((52, 70, 15), (250, 64, 12), (40, 150, 10), (262, 160, 14)))
+                     ((46, 150, 16), (256, 140, 13)))
     return f'''<svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg" class="art">
-  <path d="M80 224 H220" stroke="#000" stroke-width="5" stroke-linecap="round"/>
   {sparks}
   <!-- feet -->
   <ellipse cx="118" cy="214" rx="15" ry="8"/><ellipse cx="182" cy="214" rx="15" ry="8"/>
@@ -102,46 +101,67 @@ def machine():
 </svg>'''
 
 
+# The layout, in printer dots. The sticker is drawn as a trading card (you pulled a hit; the sticker is the card): a
+# rounded frame, the mascot as its picture, the headline as its nameplate and five rarity stars to fill in. A rule
+# splits the front (art, name, rating) from the back (the QR code and the offer), and the card's fine print along the
+# bottom says the house will make it right. One centred column, one type scale: the headline leads, the offer second.
+FRAME = 4            # frame inset from the cut
+QR_TOP = 166         # where the QR code's image starts (its 2-module white border included)
+QR_LEFT = 12
+
+
+def stars_svg(n=5, r=8.5, gap=5):
+    w = n * 2 * r + (n - 1) * gap
+    pts = "".join(f'<polygon points="{star(r + i * (2 * r + gap), r + 0.5, r, r * 0.45)}" fill="#fff" stroke="#000" '
+                  f'stroke-width="2.6" stroke-linejoin="round"/>' for i in range(n))
+    return f'<svg class="stars" viewBox="-2 -2 {w + 4} {2 * r + 5}" width="{w + 4}" height="{2 * r + 5}">{pts}</svg>'
+
+
 def page(cfg, qr_px):
-    # Few words, all big (Nov 29 test prints: anything under about 14 dots came out rough on the thermal printer). The
-    # code and its terms live on /shop/thanks/, where the QR code goes.
+    # Every word is Anton at 14 dots or more: the Nov 29 test prints showed anything smaller, or any white-on-black
+    # lettering, comes out rough on the thermal printer. The code and its terms live on /shop/thanks/.
     k = cfg.get("shop_coupon") or {}
     code = (k.get("code") or "").strip()
     off = re.search(r"(\d+%)\s*off", k.get("offer") or "", re.I)
     if code and off:
-        deal = f'<p class="for">SCAN FOR</p><p class="pct">{off.group(1)}</p><p class="off">OFF</p>'
+        deal = f'<p class="scan">SCAN FOR</p><p class="pct">{off.group(1)}</p><p class="off">OFF</p>'
     else:
-        deal = '<p class="for">SCAN FOR</p><p class="off">MORE</p><p class="off">CARDS</p>'
-    chips = "".join(chip(16 + 38 * i) for i in range(5))
+        deal = '<p class="scan">SCAN FOR</p><p class="off">MORE</p><p class="off">CARDS</p>'
     fonts = "file:///" + os.path.abspath(os.path.join(ROOT, "assets", "fonts")).replace("\\", "/")
-    return f'''<!doctype html><meta charset="utf-8"><style>
+    house_top = QR_TOP + qr_px + 1
+    return f"""<!doctype html><meta charset="utf-8"><style>
 @font-face {{ font-family: Anton; src: url("{fonts}/anton.woff2"); }}
 html, body {{ margin: 0; background: #fff; }}
-.s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
-      font-family: Anton; text-align: center; overflow: hidden; }}
+.s {{ position: relative; width: {W}px; height: {H}px; color: #000; font-family: Anton; text-align: center; overflow: hidden; }}
 .s p {{ margin: 0; }}
-.art {{ display: block; width: 128px; height: 98px; margin: 0 auto; }}
-.sign {{ font: 26px Anton; fill: #000; letter-spacing: .06em; }}
-h1 {{ margin: 2px 0 0; font: 23px/1 Anton; letter-spacing: .01em; }}
-.rate {{ display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 5px; }}
-.ask {{ font: 19px/1 Anton; letter-spacing: .05em; }}
-.chips {{ display: block; width: 103px; height: 18px; overflow: visible; }}
-.house {{ margin-top: 5px !important; font: 15px/1.1 Anton; letter-spacing: .03em; white-space: nowrap; }}
-.qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
-.deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M - 2}px; top: {H - M - qr_px + 4}px; bottom: {M - 2}px;
+.frame {{ position: absolute; inset: {FRAME}px; border: 3px solid #000; border-radius: 12px; }}
+.front {{ position: absolute; left: {FRAME + 3}px; right: {FRAME + 3}px; top: {FRAME + 5}px; }}
+.art {{ display: block; width: 116px; height: 89px; margin: 0 auto; }}
+h1 {{ margin: 1px 0 0; font: 22px/1 Anton; letter-spacing: .01em; }}
+.rate {{ display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 6px; }}
+.ask {{ font: 16px/1 Anton; letter-spacing: .06em; }}
+.stars {{ display: block; }}
+.rule {{ position: absolute; left: {FRAME + 10}px; right: {FRAME + 10}px; top: {QR_TOP - 5}px; border-top: 2px solid #000; }}
+.qr {{ position: absolute; left: {QR_LEFT}px; top: {QR_TOP}px; width: {qr_px}px; height: {qr_px}px; }}
+.deal {{ position: absolute; left: {QR_LEFT + qr_px}px; right: {FRAME + 6}px; top: {QR_TOP}px; height: {qr_px}px;
         display: flex; flex-direction: column; justify-content: center; }}
-.for {{ font: 15px/1 Anton; letter-spacing: .06em; }}
-.pct {{ font: 44px/1 Anton; margin-top: 3px !important; }}
-.off {{ font: 30px/1 Anton; letter-spacing: .04em; }}
+.scan {{ font: 14px/1 Anton; letter-spacing: .08em; }}
+.pct {{ font: 36px/1 Anton; margin-top: 4px !important; }}
+.off {{ font: 22px/1 Anton; letter-spacing: .06em; }}
+.house {{ position: absolute; left: 0; right: 0; top: {house_top}px; font: 14px/1 Anton; letter-spacing: .03em; white-space: nowrap; }}
 </style>
 <div class="s">
-  {machine()}
-  <h1>YOU PULLED A HIT!</h1>
-  <div class="rate"><p class="ask">RATE ME!</p><svg class="chips" viewBox="0 -16 184 32">{chips}</svg></div>
-  <p class="house">THE HOUSE WILL MAKE IT RIGHT</p>
+  <div class="frame"></div>
+  <div class="front">
+    {machine()}
+    <h1>YOU PULLED A HIT!</h1>
+    <div class="rate"><p class="ask">RATE ME</p>{stars_svg()}</div>
+  </div>
+  <div class="rule"></div>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
-</div>'''
+  <p class="house">THE HOUSE WILL MAKE IT RIGHT</p>
+</div>"""
 
 
 def render(html):
@@ -178,7 +198,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     qr = qr_image(cfg["url"].rstrip("/") + "/shop/thanks/")
     one = render(page(cfg, qr.width))
-    one.paste(qr, (M - 2, H - M - qr.height + 4))
+    one.paste(qr, (QR_LEFT, QR_TOP))
     one.save(os.path.join(OUT, "lucky-sticker.png"), dpi=(DPI, DPI))
     s = sheet(one)
     s.save(os.path.join(OUT, "lucky-sticker-sheet.png"), dpi=(DPI, DPI))
