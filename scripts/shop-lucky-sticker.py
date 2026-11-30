@@ -6,7 +6,7 @@ Sixteen to a 4x6 label, each 1 x 1.5 in (Juan: the first, 2 x 3 in, was too big;
 
 Juan asked for "a cute design" that asks buyers to rate him and to reach out, and for it to be gambling themed since not
 every card is MMA. One idea: a box of cards with a face, three cards fanning out of it with the hit in the middle (Juan
-swapped the first slot machine for this), for the pack-ripping "you pulled a hit". Under it: "Rate me!" with five poker chips for stars, "The house will make it right"
+swapped the first slot machine for this), for the pack-ripping "you pulled a hit". Under it: "Rate me" with five stars to fill in, "Problem? I'll make it right"
 (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
 The coupon is for everyone who buys, never for feedback: eBay forbids rewarding a rating, so the two stay apart.
 
@@ -104,7 +104,7 @@ def machine():
 # The layout, in printer dots. The sticker is drawn as a trading card (you pulled a hit; the sticker is the card): a
 # rounded frame, the mascot as its picture, the headline as its nameplate and five rarity stars to fill in. A rule
 # splits the front (art, name, rating) from the back (the QR code and the offer), and the card's fine print along the
-# bottom says the house will make it right. One centred column, one type scale: the headline leads, the offer second.
+# bottom says I'll make it right. One centred column, one type scale: the headline leads, the offer second.
 FRAME = 4            # frame inset from the cut
 QR_TOP = 166         # where the QR code's image starts (its 2-module white border included)
 QR_LEFT = 12
@@ -160,7 +160,7 @@ h1 {{ margin: 1px 0 0; font: 22px/1 Anton; letter-spacing: .01em; }}
   <div class="rule"></div>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
-  <p class="house">THE HOUSE WILL MAKE IT RIGHT</p>
+  <p class="house">PROBLEM? I'LL MAKE IT RIGHT</p>
 </div>"""
 
 

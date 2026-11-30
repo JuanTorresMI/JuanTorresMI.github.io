@@ -49,7 +49,7 @@ Things waiting on a decision or on Juan, so they aren't lost:
 `scripts/shop-lucky-sticker.py` draws a friendlier package sticker (1 x 1.5 in, sixteen to a 4x6 thermal label),
 laid out as a trading card: a rounded frame, a box of cards with a face and the hit fanning out of it as the picture,
 "You pulled a hit!" as the nameplate, "Rate me" with five rarity stars to fill in, then under a rule the QR code to
-`/shop/thanks/` with "Scan for 10% off" (from `shop_coupon`), and "The house will make it right" as the fine print.
+`/shop/thanks/` with "Scan for 10% off" (from `shop_coupon`), and "Problem? I'll make it right" as the fine print.
 After two test prints every word is Anton at 14 dots or more, black on white (small type and white-on-black letters
 came out rough on the thermal printer); the code and its terms are on the thanks page. The coupon is for every buyer
 and sits apart from the rating ask (eBay forbids rewarding a rating). It writes `print/lucky-sticker-sheet.png` and
