@@ -120,10 +120,10 @@ def page(cfg, qr_px):
     least = re.search(r"\$\d+", k.get("offer") or "")
     if code and off:
         deal = (f'<p class="off">{off.group(0).upper()}</p>'
-                f'<p class="small">next order{" " + least.group(0) + "+" if least else ""}</p>'
+                f'<p class="small">NEXT ORDER{" " + least.group(0) + "+" if least else ""}</p>'
                 f'<p class="code"><span>CODE</span>{code}</p>')
     else:
-        deal = '<p class="off">MORE</p><p class="small">cards to see</p>'
+        deal = '<p class="off">MORE</p><p class="small">CARDS TO SEE</p>'
     chips = "".join(chip(16 + 38 * i) for i in range(5))
     fonts = "file:///" + os.path.abspath(os.path.join(ROOT, "assets", "fonts")).replace("\\", "/")
     return f'''<!doctype html><meta charset="utf-8"><style>
@@ -132,28 +132,27 @@ def page(cfg, qr_px):
 html, body {{ margin: 0; background: #fff; }}
 .s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
       font-family: Inter; text-align: center; overflow: hidden; }}
-.art {{ display: block; width: 118px; height: 90px; margin: 0 auto; }}
+.art {{ display: block; width: 112px; height: 86px; margin: 0 auto; }}
 .sign {{ font: 26px Anton; fill: #000; letter-spacing: .06em; }}
 h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
-.ask {{ margin: 3px 0 3px; font: 600 12px Inter; }}
-.chips {{ display: block; margin: 0 auto; width: 104px; height: 18px; overflow: visible; }}
-.beat {{ margin: 3px 0 0; font: 500 10.5px/1.15 Inter; letter-spacing: .02em; }}
-.beat b {{ font-weight: 700; }}
+.ask {{ margin: 3px 0 2px; font: 14px/1 Anton; letter-spacing: .05em; }}
+.chips {{ display: block; margin: 0 auto; width: 98px; height: 17px; overflow: visible; }}
+.beat {{ margin: 3px 0 0; font: 13px/1.1 Anton; letter-spacing: .05em; }}
 .qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
 .deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M}px; top: {H - M - qr_px + 4}px; bottom: {M}px;
         display: flex; flex-direction: column; justify-content: center; }}
 .deal p {{ margin: 0; }}
 .off {{ font: 24px/1 Anton; }}
-.small {{ margin-top: 2px !important; font: 600 10px Inter; letter-spacing: .02em; }}
-.code {{ margin-top: 4px !important; padding: 2px 0 3px; border: 2px solid #000; font: 700 11.5px/1.1 Inter; letter-spacing: .03em; }}
-.code span {{ display: block; font-size: 9px; letter-spacing: .12em; }}
+.small {{ margin-top: 3px !important; font: 12px/1 Anton; letter-spacing: .05em; }}
+.code {{ margin-top: 5px !important; padding: 3px 0 3px; border: 2px solid #000; font: 14px/1.05 Anton; letter-spacing: .06em; }}
+.code span {{ display: block; font-size: 11px; letter-spacing: .14em; }}
 </style>
 <div class="s">
   {machine()}
   <h1>YOU PULLED A HIT!</h1>
-  <p class="ask">Love it? Rate me!</p>
-  <svg class="chips" viewBox="0 -16 168 32">{chips}</svg>
-  <p class="beat"><b>Bad beat?</b> The house will<br>make it right.</p>
+  <p class="ask">LOVE IT? RATE ME!</p>
+  <svg class="chips" viewBox="0 -16 184 32">{chips}</svg>
+  <p class="beat">BAD BEAT? THE HOUSE<br>WILL MAKE IT RIGHT.</p>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
 </div>'''
