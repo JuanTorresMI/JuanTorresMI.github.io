@@ -6,8 +6,8 @@ Sixteen to a 4x6 label, each 1 x 1.5 in (Juan: the first, 2 x 3 in, was too big;
 
 Juan asked for "a cute design" that asks buyers to rate him and to reach out, and for it to be gambling themed since not
 every card is MMA. One idea: a slot machine with a face hitting the jackpot (three stars, coins spilling), for the
-pack-ripping "you pulled a hit". Under it: the feedback ask with five poker chips for stars, "Bad beat? Message me
-first" (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
+pack-ripping "you pulled a hit". Under it: the feedback ask with five poker chips for stars, "Bad beat? The house will
+make it right" (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
 The coupon is for everyone who buys, never for feedback: eBay forbids rewarding a rating, so the two stay apart.
 
 Each sticker is for the Rongta thermal printer (203 dpi, one ink). The drawing is an SVG page that Edge
@@ -96,7 +96,7 @@ def machine():
   <!-- sign -->
   <rect x="92" y="10" width="116" height="38" rx="10"/>
   {bulbs}
-  <text x="150" y="44" text-anchor="middle" class="sign">JACKPOT</text>
+  <text x="150" y="45" text-anchor="middle" class="sign">JACKPOT</text>
   <!-- body -->
   <rect x="84" y="46" width="132" height="152" rx="20" fill="#fff" stroke="#000" stroke-width="6"/>
   <rect x="99" y="60" width="102" height="50" rx="8" fill="#fff" stroke="#000" stroke-width="5"/>
@@ -133,12 +133,13 @@ def page(cfg, qr_px):
 html, body {{ margin: 0; background: #fff; }}
 .s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
       font-family: Inter; text-align: center; overflow: hidden; }}
-.art {{ display: block; width: 132px; height: 101px; margin: 0 auto; }}
-.sign {{ font: 21px Anton; fill: #fff; letter-spacing: .04em; }}
+.art {{ display: block; width: 118px; height: 90px; margin: 0 auto; }}
+.sign {{ font: 27px Anton; fill: #fff; letter-spacing: .02em; }}
 h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
 .ask {{ margin: 4px 0 3px; font: 800 11px Inter; }}
 .chips {{ display: block; margin: 0 auto; width: 104px; height: 18px; overflow: visible; }}
-.beat {{ margin: 4px 0 0; font: 700 10px/1.2 Inter; }}
+.beat {{ margin: 3px 0 0; font: 600 10px/1.15 Inter; }}
+.beat b {{ font-weight: 800; }}
 .qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
 .deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M}px; top: {H - M - qr_px + 4}px; bottom: {M}px;
         display: flex; flex-direction: column; justify-content: center; }}
@@ -153,7 +154,7 @@ h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
   <h1>YOU PULLED A HIT!</h1>
   <p class="ask">Love it? Rate me!</p>
   <svg class="chips" viewBox="0 -16 168 32">{chips}</svg>
-  <p class="beat">Bad beat? Message me first.</p>
+  <p class="beat"><b>Bad beat?</b> The house will<br>make it right.</p>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
 </div>'''
