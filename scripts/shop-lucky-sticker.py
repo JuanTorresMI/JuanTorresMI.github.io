@@ -1,6 +1,8 @@
-"""The "lucky pull" package sticker: a bigger, friendlier sticker for the envelope (Nov 29, 2026), four to a 4x6 label.
+"""The "lucky pull" package sticker: a friendlier sticker for the envelope (Nov 29, 2026).
 
     py -3 scripts/shop-lucky-sticker.py      writes print/lucky-sticker-sheet.png and .pdf, and lucky-sticker.png (one)
+
+Sixteen to a 4x6 label, each 1 x 1.5 in (Juan: the first, 2 x 3 in, was too big; "like 1/4 the size").
 
 Juan asked for "a cute design" that asks buyers to rate him and to reach out, and for it to be gambling themed since not
 every card is MMA. One idea: a slot machine with a face hitting the jackpot (three stars, coins spilling), for the
@@ -8,7 +10,7 @@ pack-ripping "you pulled a hit". Under it: the feedback ask with five poker chip
 first" (heads off a bad rating), and the QR code to /shop/thanks/ with the coupon from `shop_coupon` in _config.yml.
 The coupon is for everyone who buys, never for feedback: eBay forbids rewarding a rating, so the two stay apart.
 
-Each sticker is 2 x 3 in, for the Rongta thermal printer (203 dpi, one ink). The drawing is an SVG page that Edge
+Each sticker is for the Rongta thermal printer (203 dpi, one ink). The drawing is an SVG page that Edge
 renders at 4x; it is brought down to the printer's own dots and cut to pure black and white (grey speckles on thermal
 paper), then the QR code is pasted in whole dots so phones read it. Print it from the Rongta app at 100%, 4x6.
 print/ is never committed.
@@ -24,9 +26,10 @@ from PIL import Image, ImageDraw
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "print")
 DPI = 203
-W, H = 406, 609                  # one sticker, 2 x 3 in, in printer dots (= CSS px here)
-SHEET = (812, 1218)              # 4 x 6 in: 2 across, 2 down
-M = 14                           # margin inside each sticker, room for a wobbly cut
+W, H = 203, 304                  # one sticker, 1 x 1.5 in, in printer dots (= CSS px here)
+SHEET = (812, 1218)              # 4 x 6 in: 4 across, 4 down
+COLS = ROWS = 4
+M = 7                           # margin inside each sticker, room for a wobbly cut
 EDGE = next(p for p in ("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
                         "C:/Program Files/Microsoft/Edge/Application/msedge.exe") if os.path.exists(p))
 
@@ -37,7 +40,7 @@ def config():
 
 
 def qr_image(url):
-    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=4, border=2)
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=3, border=2)
     q.add_data(url)
     q.make(fit=True)
     return q.make_image(fill_color="black", back_color="white").get_image().convert("1")
@@ -117,11 +120,11 @@ def page(cfg, qr_px):
     off = re.search(r"\d+%\s*off", k.get("offer") or "", re.I)
     least = re.search(r"\$\d+", k.get("offer") or "")
     if code and off:
-        deal = (f'<p class="lucky">Feeling lucky?</p><p class="off">{off.group(0).upper()}</p>'
-                f'<p class="small">your next order{" of " + least.group(0) + "+" if least else ""}</p>'
-                f'<p class="code">CODE {code}</p>')
+        deal = (f'<p class="off">{off.group(0).upper()}</p>'
+                f'<p class="small">next order{" " + least.group(0) + "+" if least else ""}</p>'
+                f'<p class="code"><span>CODE</span>{code}</p>')
     else:
-        deal = '<p class="lucky">Feeling lucky?</p><p class="off">MORE</p><p class="small">cards on eBay + CollX</p>'
+        deal = '<p class="off">MORE</p><p class="small">cards to see</p>'
     chips = "".join(chip(16 + 38 * i) for i in range(5))
     fonts = "file:///" + os.path.abspath(os.path.join(ROOT, "assets", "fonts")).replace("\\", "/")
     return f'''<!doctype html><meta charset="utf-8"><style>
@@ -130,33 +133,27 @@ def page(cfg, qr_px):
 html, body {{ margin: 0; background: #fff; }}
 .s {{ position: relative; width: {W}px; height: {H}px; box-sizing: border-box; padding: {M}px; color: #000;
       font-family: Inter; text-align: center; overflow: hidden; }}
-.brand {{ margin: 2px 0 0; font: 800 13px Inter; letter-spacing: .2em; }}
-.art {{ display: block; width: 300px; height: 230px; margin: 2px auto 0; }}
+.art {{ display: block; width: 132px; height: 101px; margin: 0 auto; }}
 .sign {{ font: 21px Anton; fill: #fff; letter-spacing: .04em; }}
-h1 {{ margin: 2px 0 0; font: 40px/1 Anton; letter-spacing: .01em; }}
-.ask {{ margin: 10px 0 6px; font: 800 18px Inter; }}
-.chips {{ display: block; margin: 0 auto; width: 184px; height: 32px; overflow: visible; }}
-.beat {{ margin: 9px 6px 0; font: 600 15px/1.3 Inter; }}
-.beat b {{ font-weight: 800; }}
-.rule {{ position: absolute; left: {M}px; right: {M}px; top: {H - M - qr_px - 12}px; border-top: 3px dotted #000; }}
-.qr {{ position: absolute; left: {M + 2}px; top: {H - M - qr_px}px; width: {qr_px}px; height: {qr_px}px; }}
-.deal {{ position: absolute; left: {M + qr_px + 10}px; right: {M}px; top: {H - M - qr_px + 2}px; bottom: {M}px;
+h1 {{ margin: 1px 0 0; font: 21px/1 Anton; letter-spacing: .01em; }}
+.ask {{ margin: 4px 0 3px; font: 800 11px Inter; }}
+.chips {{ display: block; margin: 0 auto; width: 104px; height: 18px; overflow: visible; }}
+.beat {{ margin: 4px 0 0; font: 700 10px/1.2 Inter; }}
+.qr {{ position: absolute; left: {M - 2}px; top: {H - M - qr_px + 4}px; width: {qr_px}px; height: {qr_px}px; }}
+.deal {{ position: absolute; left: {M + qr_px - 4}px; right: {M}px; top: {H - M - qr_px + 4}px; bottom: {M}px;
         display: flex; flex-direction: column; justify-content: center; }}
 .deal p {{ margin: 0; }}
-.lucky {{ font: 800 15px Inter; }}
-.off {{ font: 50px/1.05 Anton; }}
-.small {{ font: 600 14px Inter; }}
-.code {{ margin-top: 8px !important; padding: 5px 0 6px; background: #000; color: #fff; font: 800 15px Inter;
-         letter-spacing: .08em; }}
+.off {{ font: 24px/1 Anton; }}
+.small {{ margin-top: 2px !important; font: 800 10px Inter; }}
+.code {{ margin-top: 5px !important; padding: 3px 0 4px; background: #000; color: #fff; font: 800 11px/1.1 Inter; }}
+.code span {{ display: block; font-size: 9px; letter-spacing: .12em; }}
 </style>
 <div class="s">
-  <p class="brand">JUANJULIO CARDS</p>
   {machine()}
   <h1>YOU PULLED A HIT!</h1>
   <p class="ask">Love it? Rate me on eBay</p>
   <svg class="chips" viewBox="0 -16 168 32">{chips}</svg>
-  <p class="beat"><b>Bad beat?</b> Message me first.<br>I'll make it right.</p>
-  <div class="rule"></div>
+  <p class="beat">Bad beat? Message me first.</p>
   <div class="qr"></div>
   <div class="deal">{deal}</div>
 </div>'''
@@ -178,14 +175,16 @@ def render(html):
 
 def sheet(one):
     img = Image.new("1", SHEET, 1)
-    for r in range(2):
-        for c in range(2):
+    for r in range(ROWS):
+        for c in range(COLS):
             img.paste(one, (c * W, r * H))
     d = ImageDraw.Draw(img)
-    for t in range(0, SHEET[1], 14):                          # cut lines between the four, never through one
-        d.line([(W, t), (W, min(t + 7, SHEET[1]))], fill=0, width=2)
-    for t in range(0, SHEET[0], 14):
-        d.line([(t, H), (min(t + 7, SHEET[0]), H)], fill=0, width=2)
+    for i in range(1, COLS):                                   # cut lines between them, never through one
+        for t in range(0, ROWS * H, 12):
+            d.line([(i * W, t), (i * W, min(t + 6, ROWS * H))], fill=0, width=1)
+    for i in range(1, ROWS + 1):
+        for t in range(0, SHEET[0], 12):
+            d.line([(t, min(i * H, SHEET[1] - 1)), (min(t + 6, SHEET[0]), min(i * H, SHEET[1] - 1))], fill=0, width=1)
     return img
 
 
@@ -194,7 +193,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     qr = qr_image(cfg["url"].rstrip("/") + "/shop/thanks/")
     one = render(page(cfg, qr.width))
-    one.paste(qr, (M + 2, H - M - qr.height))
+    one.paste(qr, (M - 2, H - M - qr.height + 4))
     one.save(os.path.join(OUT, "lucky-sticker.png"), dpi=(DPI, DPI))
     s = sheet(one)
     s.save(os.path.join(OUT, "lucky-sticker-sheet.png"), dpi=(DPI, DPI))
