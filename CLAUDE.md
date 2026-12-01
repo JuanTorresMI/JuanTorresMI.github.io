@@ -235,7 +235,7 @@ that grows without a trim and a CSV that keeps it.
   repeats a week at most, never within 20 hours of any post, dearest first. A set with 4 or more listed cards with photos (any price) gets a
   collage Reel (`make_set`: up to 12 cards in a grid, the dearest few step forward), one collage every 3 days at most, the same set
   again after 21 days, the most valuable set first; it comes after drops and sales and before new cards (`set-<slug>` in
-  `social_posted.json`; the workflow's `card` input takes `set:<name>`). Behind the card each Reel takes one of `make_reel.THEMES`
+  `social_posted.json`; the workflow's `card` input takes `set:<name>`). Since Dec 1, 2026 the shop is all sports: the posts read the showcase's `for_sale_all` / `sold_all` (every sport, each card's `sport`), each sport has its own hashtags (`SPORT_TAGS`), and fight week, fighter handles and "fights Saturday" stay with MMA cards; `/mma-cards/` keeps its MMA-only `for_sale` / `sold`. Behind the card each Reel takes one of `make_reel.THEMES`
   in turn (glow, octagon, spotlight, comic, retro, holo); the layout and safe areas are the same in all. Every Reel also goes to
   the Facebook Page (`to_facebook`, Pages' Reels API, without the song), since Instagram's "share to Facebook" skips API posts:
   `FB_PAGE_ID` and `FB_PAGE_TOKEN` secrets, else the Instagram token's own Pages; `check` says which. Links work in Facebook

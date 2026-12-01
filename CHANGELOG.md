@@ -44,6 +44,13 @@ Things waiting on a decision or on Juan, so they aren't lost:
   beef (LM_XB405) from the keyless datamart, then MyMarketNews reports (terminal markets, eggs, grain).
   CLAUDE.md, "A new USDA board", is the checklist.
 
+## 2026-12-01 — Instagram and Facebook posts cover every sport
+
+The shop is all sports now (Juan). `scripts/post_listings.py` reads the showcase's new `for_sale_all` / `sold_all`
+(every sport, each card with its `sport`) instead of the MMA-only lists, so set collages and SOLD posts can be baseball,
+basketball, soccer or football too. Each sport has its own hashtags; fight week, fighter handles and "fights Saturday"
+stay with MMA cards; a collage shows each card once (spare copies were repeating). `/mma-cards/` is unchanged.
+
 ## 2026-11-29 — A "you pulled a hit" sticker for the envelopes
 
 `scripts/shop-lucky-sticker.py` draws a friendlier package sticker (1 x 1.5 in, sixteen to a 4x6 thermal label),

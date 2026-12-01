@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cards from the MMA card shop to Instagram as Reels: the card front and back, its name, price, a few hashtags and a song.
+"""Cards from the shop (every sport since Dec 1, 2026) to Instagram as Reels: the card front and back, its name, price, a few hashtags and a song.
 
   python3 scripts/post_listings.py post        posts the next card: a price drop, a sale, a set's collage, the dearest new card, an old one again
   python3 scripts/post_listings.py post "set:2025 Topps Chrome"    posts that set's collage now
@@ -96,10 +96,30 @@ def tag(words):
 HANDLES = os.path.join(ROOT, "_data", "fighter_handles.json")
 QUESTIONS = ["Stash or flip? 👀", "Keep it or sell it?", "Grade it or keep it raw?", "Where does this rank in your PC?", "Who's your favorite fighter to collect?",
              "Would this go in your binder or a top loader?"]
+# Every sport since Dec 1, 2026 (Juan: "rebrand to all sports... we are staying posting all cards"). The shop's feed names each
+# card's sport (the showcase's for_sale_all / sold_all); a card without the field (the site's old MMA-only copy) is MMA. Each
+# sport brings its own hashtags; fight week, fighter handles and "fights Saturday" stay with MMA cards.
+SPORT_TAGS = {"MMA": ["#UFCCards", "#MMACards", "#UFC"], "Baseball": ["#BaseballCards", "#MLB"], "Basketball": ["#BasketballCards", "#NBA"],
+              "Football": ["#FootballCards", "#NFL"], "Soccer": ["#SoccerCards", "#PremierLeague"], "Hockey": ["#HockeyCards", "#NHL"],
+              "Wrestling": ["#WrestlingCards", "#WWE"], "Boxing": ["#BoxingCards", "#Boxing"], "Racing": ["#RacingCards", "#F1"]}
+
+
+def sport_of(c):
+    return c.get("sport") or "" if "sport" in c else "MMA"
+
+
+def is_mma(c):
+    return sport_of(c) == "MMA"
+
+
+def sport_tags(c):
+    return SPORT_TAGS.get(sport_of(c), ["#SportsCards", "#TradingCards"])
 FIGHTS = {}      # folded fighter name: "Fights Saturday vs. Navajo Stirling" (fight_soon fills it each run)
 
 
-def handle_of(player):
+def handle_of(player, c=None):
+    if c is not None and not is_mma(c):
+        return None
     import fight_week
     for name, h in load(HANDLES, {}).items():
         if player and fight_week.same(name, player):
@@ -107,17 +127,20 @@ def handle_of(player):
     return None
 
 
-def fight_soon(player):
+def fight_soon(player, c=None):
     """"Fights Saturday vs. X" when the fighter is on a card in the next few days, else ""."""
+    if c is not None and not is_mma(c):
+        return ""
     import fight_week
     return next((v for k, v in FIGHTS.items() if player and fight_week.same(k, player)), "")
 
 
 def hashtags(c, extra=()):
     low = f"{c.get('name') or ''} {c.get('set') or ''}".lower()
-    tags = ([tag(c["player"])] if c.get("player") else []) + list(extra) + ["#UFCCards"] + [f"#{t}" for p, t in PRODUCTS if p in low][:1]
-    tags += ["#RookieCard"] if c.get("rookie") else ["#Autograph"] if c.get("auto") else ["#MMACards"]
-    return " ".join((tags + ["#TheHobby", "#UFC"])[:5])
+    own = sport_tags(c)
+    tags = ([tag(c["player"])] if c.get("player") else []) + list(extra) + own[:1] + [f"#{t}" for p, t in PRODUCTS if p in low][:1]
+    tags += ["#RookieCard"] if c.get("rookie") else ["#Autograph"] if c.get("auto") else own[1:2]
+    return " ".join(list(dict.fromkeys(tags + ["#TheHobby"] + own[1:]))[:5])
 
 
 def caption(c, was=None, sold=False):
@@ -126,13 +149,15 @@ def caption(c, was=None, sold=False):
     name = c["name"].strip()
     if c.get("player") and c["player"].lower() not in name.lower():
         name = f"{c['player']}: {name}"
-    h = handle_of(c.get("player"))
+    h = handle_of(c.get("player"), c)
     who = f"\n@{h}" if h else ""
-    soon = fight_soon(c.get("player"))
+    soon = fight_soon(c.get("player"), c)
     if sold:
-        return f"SOLD: {name}{who}\nThank you to the buyer. More UFC cards in the shop, link in bio\n\n{hashtags(c)}"
+        more = "UFC cards" if is_mma(c) else f"{sport_of(c).lower()} cards" if sport_of(c) else "cards"
+        return f"SOLD: {name}{who}\nThank you to the buyer. More {more} in the shop, link in bio\n\n{hashtags(c)}"
     price = f"Price drop: was {was}, now {c['price']}" if was else c["price"]
-    ask = f"{soon}: who are you picking?" if soon else QUESTIONS[int(c["id"]) % len(QUESTIONS)] if str(c.get("id", "")).isdigit() else QUESTIONS[0]
+    asks = QUESTIONS if is_mma(c) else [q.replace("fighter", "player") for q in QUESTIONS]
+    ask = f"{soon}: who are you picking?" if soon else asks[int(c["id"]) % len(asks)] if str(c.get("id", "")).isdigit() else asks[0]
     return f"{name}{who}\n{price} · shop link in bio\n\n{ask}\n\n{hashtags(c)}"
 
 
@@ -155,7 +180,8 @@ def caption_fight(g):
 def caption_set(g):
     """A collage's caption: the set, how many, the dearest few with their prices, five hashtags at most."""
     low = g["name"].lower()
-    tags = ["#UFC", "#UFCCards"] + [f"#{t}" for p, t in PRODUCTS if p in low][:1] + ["#MMACards", "#TradingCards"]
+    own = sport_tags(g["cards"][0]) if g.get("cards") else SPORT_TAGS["MMA"]
+    tags = own[:1] + [f"#{t}" for p, t in PRODUCTS if p in low][:1] + own[1:] + ["#TheHobby", "#TradingCards"]
     names = [f"{c.get('player') or c['name']} {c['price'].replace('.00', '')}" for c in g["cards"][:5]]
     more = g["count"] - len(names)
     return (f"{g['name']}: {g['count']} cards for sale\n" + " · ".join(names) + (f" and {more} more" if more > 0 else "") +
@@ -369,7 +395,7 @@ def listings(part="for_sale"):
         with urllib.request.urlopen(urllib.request.Request(f"{showcase_url()}/showcase.json", headers={"User-Agent": "juantorresmi-site"}), timeout=30) as r:
             return [{**c, "player": c.get("player") or lead_name(c["name"]), "set": c.get("set") or "", "parallel": c.get("parallel") or "", "serial": c.get("serial") or "",
                      "auto": c.get("auto") or bool(re.search(r"\b(auto|autograph|signature)", c["name"], re.I)),
-                     "price": f"${c['price'] / 100:,.2f}" if c.get("price") else ""} for c in json.load(r)[part]]
+                     "price": f"${c['price'] / 100:,.2f}" if c.get("price") else ""} for c in (lambda d: d.get(f"{part}_all", d[part]))(json.load(r))]
     except Exception as e:
         print(f"Using the site's copy of the shop ({e})")
         return load(CARDS, {}).get(part, [])
@@ -443,8 +469,10 @@ def set_key(name):
 def collage(name, cards):
     """A set's collage, as one post: what next_up returns for it. The cards shown are the dearest 4, 6, 9 or 12."""
     group = sorted([c for c in cards if c.get("photo") and priced(c) and set_of(c) == name], key=worth, reverse=True)
-    shown = max([k for k in (4, 6, 9, 12) if k <= len(group)], default=0)
-    return {"id": set_key(name), "name": name, "set": name, "player": "", "price": "", "cards": group[:shown], "count": len(group)}
+    # Spare copies are cards of their own: the collage shows each card once (a bulk set had four of one player in a row).
+    once = list({c["name"]: c for c in reversed(group)}.values())[::-1]
+    shown = max([k for k in (4, 6, 9, 12) if k <= len(once)], default=0)
+    return {"id": set_key(name), "name": name, "set": name, "player": "", "price": "", "cards": once[:shown], "count": len(group)}
 
 
 def sets_due(cards, posted):
@@ -474,7 +502,7 @@ def fight_posts(cards, posted, force=None):
         print(f"No UFC schedule this run ({e})")
         return []
     today = datetime.now(fight_week.ET).date()
-    ready = [{**c, "_worth": worth(c)} for c in cards if c.get("photo") and priced(c)]
+    ready = [{**c, "_worth": worth(c)} for c in cards if c.get("photo") and priced(c) and is_mma(c)]
     out = []
     for e in sorted(evs, key=lambda e: e["when"]):
         days = (e["day"] - today).days
@@ -628,9 +656,10 @@ def draw(c, why, was, folder, film, cue, theme, stills=None):
             raise RuntimeError(f"Only {len(items)} photos for {c['name']}")
         sub = f"{len(items)} CARDS FOR SALE" if c["count"] == len(items) else f"{c['count']} CARDS  ·  THE TOP {len(items)}"
         title = re.sub(r"\s*UFC$", "", c["name"]).upper()
-        return make_reel.make_set(title, f"UFC  ·  {sub}", items, film, c["count"], cue=cue, theme=theme, stills=stills)
+        label = "UFC" if is_mma(c["cards"][0]) else (sport_of(c["cards"][0]) or "CARDS").upper()
+        return make_reel.make_set(title, f"{label}  ·  {sub}", items, film, c["count"], cue=cue, theme=theme, stills=stills)
     front, back = photos_of(c, folder)
-    make_reel.make(c, front, back, film, cue=cue, stills=stills, was=was, words=WORDS.get(why), theme=theme, soon=fight_soon(c.get("player")))
+    make_reel.make(c, front, back, film, cue=cue, stills=stills, was=was, words=WORDS.get(why), theme=theme, soon=fight_soon(c.get("player"), c))
 
 
 def caption_of(c, was, why):

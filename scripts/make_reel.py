@@ -487,7 +487,7 @@ def make(card, front_path, back_path, out, cue=0.0, stills=None, was=None, words
     front = prep(raw)
     # A front kept whole (a slab or a case on a pale backdrop) keeps its back whole too, so the two sides match.
     back = prep(cutout(back_path) if "backdrop" in raw.info else Image.open(back_path).convert("RGB")) if back_path else None
-    name = (card.get("player") or "").upper() or "UFC CARD"
+    name = (card.get("player") or "").upper() or ("UFC CARD" if card.get("sport", "MMA") == "MMA" else "CARD")
     run = run_of(card)
     price_now = float(re.sub(r"[^\d.]", "", card.get("price") or "0") or 0)
     off = round((1 - price_now / float(re.sub(r"[^\d.]", "", was))) * 100) if was else 0
@@ -642,7 +642,7 @@ def make_set(title, sub, items, out, count, cue=0.0, theme="glow", stills=None):
         pics.append({"im": im, "big": big, "shade": shade.filter(ImageFilter.GaussianBlur(14)), "cx": x0 + c * (cw + gap) + cw / 2, "cy": y0 + r * (ch + gap) + ch / 2,
                      "name": (card.get("player") or "").upper(), "price": (card.get("price") or "").replace(".00", "")})
     year = title.split()[0]
-    bd = Backdrop(theme, cutout(items[0][1]), color, year if year.isdigit() else "UFC")
+    bd = Backdrop(theme, cutout(items[0][1]), color, year if year.isdigit() else "UFC" if items[0][0].get("sport", "MMA") == "MMA" else "CARDS")
     n_items = len(items)
     step = min(0.45, 3.2 / max(n_items - 1, 1))
     lands = [0.5 + i * step for i in range(n_items)]
