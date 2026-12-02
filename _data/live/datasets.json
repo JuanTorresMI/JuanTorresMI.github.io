@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-02T11:50:52+00:00",
- "rows": 815520,
- "rows_fmt": "815,520",
+ "generated": "2026-12-02T18:31:55+00:00",
+ "rows": 815627,
+ "rows_fmt": "815,627",
  "files": 33,
- "all_rows_fmt": "1,548,997",
+ "all_rows_fmt": "1,549,730",
  "all_files": 59,
  "datasets": [
   {
    "slug": "usda-hog-prices",
-   "rows": 114530,
-   "rows_fmt": "114,530",
+   "rows": 114553,
+   "rows_fmt": "114,553",
    "first": "2020-01-02",
-   "newest": "2026-12-01",
+   "newest": "2026-12-02",
    "files": [
     {
      "rows": 63432,
@@ -57,9 +57,9 @@
      "size": "0.7 MB"
     },
     {
-     "rows": 14096,
+     "rows": 14104,
      "first": "2020-01-02",
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -77,18 +77,18 @@
       "loineye_area",
       "avg_lean_percent"
      ],
-     "bytes": 1590795,
+     "bytes": 1591694,
      "file": "slaughtered-barrows-gilts",
      "url": "/data/usda-hog-prices/slaughtered-barrows-gilts.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "14,096",
+     "rows_fmt": "14,104",
      "size": "1.6 MB"
     },
     {
-     "rows": 1762,
+     "rows": 1763,
      "first": "2020-01-02",
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -100,45 +100,45 @@
       "wtd_avg_base",
       "wtd_avg_net_price"
      ],
-     "bytes": 108188,
+     "bytes": 108249,
      "file": "hog-carcass-measurements",
      "url": "/data/usda-hog-prices/hog-carcass-measurements.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "1,762",
+     "rows_fmt": "1,763",
      "size": "0.1 MB"
     },
     {
-     "rows": 24668,
+     "rows": 24682,
      "first": "2020-01-02",
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "columns": [
       "report_date",
       "for_date_begin",
       "delivery_date",
       "head_count"
      ],
-     "bytes": 975982,
+     "bytes": 976537,
      "file": "scheduled-swine-14-day",
      "url": "/data/usda-hog-prices/scheduled-swine-14-day.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "24,668",
+     "rows_fmt": "24,682",
      "size": "1.0 MB"
     }
    ]
   },
   {
    "slug": "usda-sow-boar-prices",
-   "rows": 128100,
-   "rows_fmt": "128,100",
+   "rows": 128184,
+   "rows_fmt": "128,184",
    "first": "2020-12-07",
-   "newest": "2026-12-01",
+   "newest": "2026-12-02",
    "files": [
     {
-     "rows": 128100,
+     "rows": 128184,
      "first": "2020-12-07",
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "columns": [
       "section",
       "report_date",
@@ -152,12 +152,12 @@
       "avg_weight",
       "total_head"
      ],
-     "bytes": 17226342,
+     "bytes": 17237663,
      "file": "sow-boar-prices-by-region",
      "url": "/data/usda-sow-boar-prices/sow-boar-prices-by-region.csv",
      "report": 3452,
      "code": "LM_HG234",
-     "rows_fmt": "128,100",
+     "rows_fmt": "128,184",
      "size": "17.2 MB"
     }
    ]
@@ -1367,10 +1367,10 @@
   },
   {
    "slug": "fed-cattle-prices",
-   "rows": 88839,
-   "rows_fmt": "88,839",
+   "rows": 88842,
+   "rows_fmt": "88,842",
    "first": "2020-01-02",
-   "newest": "2026-11-30",
+   "newest": "2026-12-02",
    "files": [
     {
      "file": "fed-cattle-weekly",
@@ -1403,10 +1403,10 @@
     {
      "file": "fed-cattle-5-area-daily",
      "url": "/fed-cattle-prices/fed-cattle-5-area-daily.csv",
-     "rows": 33095,
-     "rows_fmt": "33,095",
+     "rows": 33098,
+     "rows_fmt": "33,098",
      "first": "2020-01-02",
-     "newest": "2026-11-30",
+     "newest": "2026-12-02",
      "columns": [
       "date",
       "class",
@@ -1421,25 +1421,25 @@
       "price_high",
       "weighted_average"
      ],
-     "bytes": 2313895,
+     "bytes": 2314083,
      "size": "2.3 MB"
     }
    ]
   },
   {
    "slug": "reefer-rates",
-   "rows": 31356,
-   "rows_fmt": "31,356",
+   "rows": 31432,
+   "rows_fmt": "31,432",
    "first": "2021-04-19",
-   "newest": "2026-11-23",
+   "newest": "2026-11-30",
    "files": [
     {
      "file": "usda-reefer-truck-rates",
      "url": "/reefer-rates/usda-reefer-truck-rates.csv",
-     "rows": 31356,
-     "rows_fmt": "31,356",
+     "rows": 31432,
+     "rows_fmt": "31,432",
      "first": "2021-04-19",
-     "newest": "2026-11-23",
+     "newest": "2026-11-30",
      "columns": [
       "week_of",
       "origin_district",
@@ -1451,23 +1451,23 @@
       "change_pct",
       "truck_availability"
      ],
-     "bytes": 2599590,
+     "bytes": 2606701,
      "size": "2.6 MB"
     }
    ]
   },
   {
    "slug": "border-truck-waits",
-   "rows": 111221,
-   "rows_fmt": "111,221",
+   "rows": 111420,
+   "rows_fmt": "111,420",
    "first": "2026-09-13",
    "newest": "2026-12-02",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 40410,
-     "rows_fmt": "40,410",
+     "rows": 40604,
+     "rows_fmt": "40,604",
      "first": "2026-09-13",
      "newest": "2026-12-02",
      "columns": [
@@ -1479,14 +1479,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 1539366,
+     "bytes": 1546785,
      "size": "1.5 MB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6093,
-     "rows_fmt": "6,093",
+     "rows": 6098,
+     "rows_fmt": "6,098",
      "first": "",
      "newest": "",
      "columns": [
@@ -1501,7 +1501,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 461861,
+     "bytes": 462329,
      "size": "0.5 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 206243,
-   "rows_fmt": "206,243",
+   "rows": 206591,
+   "rows_fmt": "206,591",
    "first": "2026-09-13",
    "newest": "2026-12-02",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 74808,
-     "rows_fmt": "74,808",
+     "rows": 75138,
+     "rows_fmt": "75,138",
      "first": "2026-09-13",
      "newest": "2026-12-02",
      "columns": [
@@ -1554,14 +1554,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 3469113,
+     "bytes": 3484365,
      "size": "3.5 MB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19620,
-     "rows_fmt": "19,620",
+     "rows": 19638,
+     "rows_fmt": "19,638",
      "first": "",
      "newest": "",
      "columns": [
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1593520,
+     "bytes": 1595191,
      "size": "1.6 MB"
     },
     {
