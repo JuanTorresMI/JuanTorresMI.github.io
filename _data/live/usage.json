@@ -1,32 +1,32 @@
 {
  "ready": true,
- "generated": "2026-12-03T18:47:11.000Z",
- "checked": "Dec 3, 1 PM (Michigan time)",
+ "generated": "2026-12-03T20:47:11.000Z",
+ "checked": "Dec 3, 3 PM (Michigan time)",
  "today": "Dec 3, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "1,880",
-   "left": "98,120",
+   "used": "1,950",
+   "left": "98,050",
    "limit": "100,000 a day",
    "pct": "1.9%",
    "w": 1.9
   },
   {
    "what": "Database rows read",
-   "used": "36,486,650",
+   "used": "47,887,639",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "730%",
+   "pct": "958%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "33,400",
-   "left": "66,600",
+   "used": "37,246",
+   "left": "62,754",
    "limit": "100,000 a day",
-   "pct": "33%",
-   "w": 33.4
+   "pct": "37%",
+   "w": 37.2
   },
   {
    "what": "Database storage, as Cloudflare counts it",
@@ -38,30 +38,30 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "179 ms",
-   "left": "over by 169 ms",
+   "used": "185 ms",
+   "left": "over by 175 ms",
    "limit": "10 ms a run",
-   "pct": "1790%",
+   "pct": "1849%",
    "w": 100
   },
   {
    "what": "CPU, the slowest 1% of runs",
-   "used": "444 ms",
-   "left": "over by 434 ms",
+   "used": "779 ms",
+   "left": "over by 769 ms",
    "limit": "10 ms a run",
-   "pct": "4443%",
+   "pct": "7791%",
    "w": 100
   }
  ],
  "days": [
   {
    "day": "Thu, Dec 3",
-   "requests": "1,880",
+   "requests": "1,950",
    "errors": "0",
-   "rows_read": "36,486,650",
-   "rows_written": "33,400",
-   "cpu50": "179 ms",
-   "cpu": "444 ms"
+   "rows_read": "47,887,639",
+   "rows_written": "37,246",
+   "cpu50": "185 ms",
+   "cpu": "779 ms"
   },
   {
    "day": "Wed, Dec 2",
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "1,880",
-  "requests_left": "98,120",
-  "rows_read": "36,486,650",
-  "rows_written": "33,400",
+  "requests": "1,950",
+  "requests_left": "98,050",
+  "rows_read": "47,887,639",
+  "rows_written": "37,246",
   "size": "129 MB",
-  "cpu": "179 ms"
+  "cpu": "185 ms"
  },
  "errors_30": "0",
  "cpu_over": true,
