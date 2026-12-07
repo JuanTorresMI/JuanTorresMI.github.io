@@ -137,11 +137,13 @@ facebook_url: "https://www.facebook.com/profile.php?id=1436824466179904"
 collx_rating:
   stars: "5.0"
   reviews: "4 reviews"
+# Ended Dec 7, 2026 (SHOPJULIO): with no code the thanks page and stickers say thank you instead, and the cart page
+# shows a code only when Meta's checkout passes one.
 shop_coupon:
-  code: "SHOPJULIO"
+  code: ""
   url: ""
-  offer: "10% off orders of $10 or more"
-  ends: "Jan 1, 2027"
+  offer: ""
+  ends: ""
 # The private Card Tracker (its own repo, JuanTorresMI/card-tracker), linked from the home page's Dev tools; it sits behind Cloudflare Access.
 card_tracker_url: https://ledger-q7m3.5342543fsd.workers.dev/
 # The family label on /watching/.

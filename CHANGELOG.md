@@ -44,6 +44,14 @@ Things waiting on a decision or on Juan, so they aren't lost:
   beef (LM_XB405) from the keyless datamart, then MyMarketNews reports (terminal markets, eggs, grain).
   CLAUDE.md, "A new USDA board", is the checklist.
 
+## 2026-12-07 — The shop coupon is gone
+
+SHOPJULIO (10% off $10 or more) was ended on eBay, and `shop_coupon` in `_config.yml` is empty, so `/shop/thanks/` and
+`/shop/cart/` no longer show a code and new stickers say thank you instead of "Scan for 10% off". The store's own deals
+do the job: on Dec 7 a public coupon turned out to be the only offer eBay showed on a listing, hiding the order discounts
+and Buy 1, get 1 free (card-tracker README, "The deal's coupon"). The thanks page's "up to 15% off" is now "up to 20%",
+the deal's deepest tier.
+
 ## 2026-12-01 — Instagram and Facebook posts cover every sport
 
 The shop is all sports now (Juan). `scripts/post_listings.py` reads the showcase's new `for_sale_all` / `sold_all`
