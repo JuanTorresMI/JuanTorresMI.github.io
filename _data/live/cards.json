@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:32:31.689Z",
+ "updated": "2026-12-10T21:19:37.632Z",
  "checked": "Dec 10, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
@@ -10,21 +10,21 @@
  },
  "stats": {
   "cards": "792",
-  "listed": "730",
-  "listed_all": "3,362",
-  "sold": "49",
-  "revenue": "$262",
-  "profit": "$62",
+  "listed": "729",
+  "listed_all": "3,376",
+  "sold": "50",
+  "revenue": "$278",
+  "profit": "$66",
   "margin": "24%",
-  "days": "27 days",
+  "days": "28 days",
   "sell_through": "6%"
  },
  "months": [
   {
    "month": "Dec 2026",
-   "sales": "22",
-   "revenue": "$81",
-   "profit": "$28"
+   "sales": "23",
+   "revenue": "$97",
+   "profit": "$33"
   },
   {
    "month": "Nov 2026",
@@ -319,20 +319,6 @@
    "price": "$19.87",
    "listed": "Nov 5, 2026",
    "ebay": "https://www.ebay.com/itm/800970339151"
-  },
-  {
-   "id": 703,
-   "name": "2022 Panini Prizm UFC #CS-BMR Brandon Moreno, Auto",
-   "player": "Brandon Moreno",
-   "set": "2022 Panini Prizm UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": true,
-   "photo": "/mma-cards/photos/703.webp",
-   "price": "$19.79",
-   "listed": "Nov 8, 2026",
-   "ebay": "https://www.ebay.com/itm/801023887799"
   },
   {
    "id": 873,
@@ -10263,6 +10249,21 @@
  ],
  "sold": [
   {
+   "id": 703,
+   "name": "2022 Panini Prizm UFC #CS-BMR Brandon Moreno, Auto",
+   "player": "Brandon Moreno",
+   "set": "2022 Panini Prizm UFC",
+   "parallel": "",
+   "serial": "",
+   "rookie": false,
+   "auto": true,
+   "photo": "/mma-cards/photos/703.webp",
+   "price": "$16.00",
+   "month": "Dec 2026",
+   "days": "40 days",
+   "where": "CollX"
+  },
+  {
    "id": 331,
    "name": "2025 Stadium Club UFC #36 Charles Oliveira",
    "player": "Charles Oliveira",
@@ -10846,37 +10847,22 @@
    "month": "Nov 2026",
    "days": "20 days",
    "where": "eBay"
-  },
-  {
-   "id": 17,
-   "name": "2025 Topps Chrome UFC #YTQ-8 Diego Lopes",
-   "player": "Diego Lopes",
-   "set": "2025 Topps Chrome UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/17.webp",
-   "price": "$2.39",
-   "month": "Nov 2026",
-   "days": "",
-   "where": "eBay"
   }
  ],
  "scanner": {
   "calls": "4,109",
-  "asks": "91,255",
-  "finds": "537",
+  "asks": "91,344",
+  "finds": "539",
   "bought": "5",
   "under": "55%",
   "kinds": [
    {
     "what": "underpriced against other listings",
-    "n": "284"
+    "n": "283"
    },
    {
     "what": "lead",
-    "n": "123"
+    "n": "126"
    },
    {
     "what": "unpriced",
@@ -10897,6 +10883,18 @@
   ]
  },
  "finds": [
+  {
+   "found": "Nov 26, 2026",
+   "title": "2026 Topps Chrome UFC Ramazan Temirov Base Auto #BAV-RV RC Rookie Flyweight",
+   "image": "https://i.ebayimg.com/images/g/GmQAAeSwBllrCJgo/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$8.00",
+   "worth": "$16.03",
+   "under": "50%",
+   "lot": null,
+   "basis": "est. from 2 sales · confidence 4 of 5",
+   "buying": "Best Offer"
+  },
   {
    "found": "Nov 26, 2026",
    "title": "Panini 2022 Donruss UFC Nate Diaz Signature Series Autograph #SS-NDZ Card",
@@ -11243,18 +11241,6 @@
    "under": "40%",
    "lot": null,
    "basis": "est. from 1 sale, 32 asks for this card, 2 sales of similar cards, 41 asks for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 23, 2026",
-   "title": "Topps UFC Freedom 250 2026 Henry Cejudo #11-A Hard Signed Auto /50 MMA",
-   "image": "https://i.ebayimg.com/images/g/cPgAAeSw3x9rA5AB/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$63.99",
-   "worth": "$128.49",
-   "under": "50%",
-   "lot": null,
-   "basis": "est. from 1 ask for this card, 1 sale of similar cards, 5 asks for similar cards · confidence 3 of 5",
    "buying": "Best Offer"
   }
  ]
