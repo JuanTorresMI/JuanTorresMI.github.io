@@ -101,7 +101,8 @@ QUESTIONS = ["Stash or flip? 👀", "Keep it or sell it?", "Grade it or keep it 
 # sport brings its own hashtags; fight week, fighter handles and "fights Saturday" stay with MMA cards.
 SPORT_TAGS = {"MMA": ["#UFCCards", "#MMACards", "#UFC"], "Baseball": ["#BaseballCards", "#MLB"], "Basketball": ["#BasketballCards", "#NBA"],
               "Football": ["#FootballCards", "#NFL"], "Soccer": ["#SoccerCards", "#PremierLeague"], "Hockey": ["#HockeyCards", "#NHL"],
-              "Wrestling": ["#WrestlingCards", "#WWE"], "Boxing": ["#BoxingCards", "#Boxing"], "Racing": ["#RacingCards", "#F1"]}
+              "Wrestling": ["#WrestlingCards", "#WWE"], "Boxing": ["#BoxingCards", "#Boxing"], "Racing": ["#RacingCards", "#F1"],
+              "Pokemon": ["#PokemonCards", "#PokemonTCG"]}
 
 
 def sport_of(c):
