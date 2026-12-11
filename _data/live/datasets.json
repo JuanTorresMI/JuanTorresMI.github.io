@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11T06:50:27+00:00",
+ "generated": "2026-12-11T07:34:05+00:00",
  "rows": 818842,
  "rows_fmt": "818,842",
  "files": 33,
- "all_rows_fmt": "1,568,654",
+ "all_rows_fmt": "1,568,684",
  "all_files": 59,
  "datasets": [
   {
@@ -1458,16 +1458,16 @@
   },
   {
    "slug": "border-truck-waits",
-   "rows": 116429,
-   "rows_fmt": "116,429",
+   "rows": 116440,
+   "rows_fmt": "116,440",
    "first": "2026-09-13",
    "newest": "2026-12-11",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 45587,
-     "rows_fmt": "45,587",
+     "rows": 45598,
+     "rows_fmt": "45,598",
      "first": "2026-09-13",
      "newest": "2026-12-11",
      "columns": [
@@ -1479,7 +1479,7 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 1735011,
+     "bytes": 1735418,
      "size": "1.7 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 215966,
-   "rows_fmt": "215,966",
+   "rows": 215985,
+   "rows_fmt": "215,985",
    "first": "2026-09-13",
    "newest": "2026-12-11",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 84575,
-     "rows_fmt": "84,575",
+     "rows": 84594,
+     "rows_fmt": "84,594",
      "first": "2026-09-13",
      "newest": "2026-12-11",
      "columns": [
@@ -1554,7 +1554,7 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 3917048,
+     "bytes": 3917892,
      "size": "3.9 MB"
     },
     {
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1590931,
+     "bytes": 1590930,
      "size": "1.6 MB"
     },
     {
