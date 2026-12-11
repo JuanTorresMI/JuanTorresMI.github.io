@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:32:10.589Z",
+ "updated": "2026-12-11T11:48:43.641Z",
  "checked": "Dec 11, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
@@ -10,21 +10,21 @@
  },
  "stats": {
   "cards": "792",
-  "listed": "729",
-  "listed_all": "3,375",
-  "sold": "50",
-  "revenue": "$278",
-  "profit": "$66",
-  "margin": "24%",
-  "days": "28 days",
-  "sell_through": "6%"
+  "listed": "727",
+  "listed_all": "3,373",
+  "sold": "52",
+  "revenue": "$280",
+  "profit": "$64",
+  "margin": "23%",
+  "days": "27 days",
+  "sell_through": "7%"
  },
  "months": [
   {
    "month": "Dec 2026",
-   "sales": "23",
-   "revenue": "$97",
-   "profit": "$33"
+   "sales": "25",
+   "revenue": "$98",
+   "profit": "$30"
   },
   {
    "month": "Nov 2026",
@@ -1033,20 +1033,6 @@
    "price": "$1.08",
    "listed": "Nov 3, 2026",
    "ebay": "https://www.ebay.com/itm/800970695887"
-  },
-  {
-   "id": 2632,
-   "name": "2026 Topps Chrome UFC #175 Julianna Peña, Prism Refractor",
-   "player": "Julianna Peña",
-   "set": "2026 Topps Chrome UFC",
-   "parallel": "Prism Refractor",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/2632.webp",
-   "price": "$1.07",
-   "listed": "Dec 7, 2026",
-   "ebay": "https://www.ebay.com/itm/801016811161"
   },
   {
    "id": 673,
@@ -10205,20 +10191,6 @@
    "ebay": "https://www.ebay.com/itm/801024322004"
   },
   {
-   "id": 3322,
-   "name": "2022 Panini Select UFC #87 Julianna Pena",
-   "player": "Julianna Pena",
-   "set": "2022 Panini Select UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/3322.webp",
-   "price": "$0.32",
-   "listed": "Dec 9, 2026",
-   "ebay": "https://www.ebay.com/itm/801024322290"
-  },
-  {
    "id": 3354,
    "name": "2022 Panini Select UFC #34 Andre Muniz, RC",
    "player": "Andre Muniz",
@@ -10248,6 +10220,36 @@
   }
  ],
  "sold": [
+  {
+   "id": 2632,
+   "name": "2026 Topps Chrome UFC #175 Julianna Peña, Prism Refractor",
+   "player": "Julianna Peña",
+   "set": "2026 Topps Chrome UFC",
+   "parallel": "Prism Refractor",
+   "serial": "",
+   "rookie": false,
+   "auto": false,
+   "photo": "/mma-cards/photos/2632.webp",
+   "price": "$0.56",
+   "month": "Dec 2026",
+   "days": "14 days",
+   "where": "eBay"
+  },
+  {
+   "id": 3322,
+   "name": "2022 Panini Select UFC #87 Julianna Pena",
+   "player": "Julianna Pena",
+   "set": "2022 Panini Select UFC",
+   "parallel": "",
+   "serial": "",
+   "rookie": false,
+   "auto": false,
+   "photo": "/mma-cards/photos/3322.webp",
+   "price": "$0.51",
+   "month": "Dec 2026",
+   "days": "30 days",
+   "where": "eBay"
+  },
   {
    "id": 703,
    "name": "2022 Panini Prizm UFC #CS-BMR Brandon Moreno, Auto",
@@ -10816,36 +10818,6 @@
    "price": "$0.99",
    "month": "Nov 2026",
    "days": "8 days",
-   "where": "eBay"
-  },
-  {
-   "id": 21,
-   "name": "2025 Topps Chrome UFC #TRM-3 Alexander Volkanovski",
-   "player": "Alexander Volkanovski",
-   "set": "2025 Topps Chrome UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/21.webp",
-   "price": "$1.71",
-   "month": "Nov 2026",
-   "days": "",
-   "where": "eBay"
-  },
-  {
-   "id": 387,
-   "name": "2025 Stadium Club UFC #58 Tatsuro Taira",
-   "player": "Tatsuro Taira",
-   "set": "2025 Stadium Club UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/387.webp",
-   "price": "$1.21",
-   "month": "Nov 2026",
-   "days": "20 days",
    "where": "eBay"
   }
  ],
