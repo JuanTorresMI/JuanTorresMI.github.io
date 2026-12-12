@@ -52,7 +52,7 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Thursday,23,0.0,2,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,3,10.0,1,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,4,10.0,1,30,2026-12-12
-070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,6,10.0,2,30,2026-12-12
+070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,6,10.0,3,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,8,0.0,1,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,12,0.0,1,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,16,0.0,1,30,2026-12-12
@@ -62,8 +62,8 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Friday,23,2.5,4,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,3,10.0,1,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,4,0.0,1,30,2026-12-12
-070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,5,0.0,1,30,2026-12-12
-070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,6,10.0,1,30,2026-12-12
+070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,5,5.0,2,30,2026-12-12
+070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,6,10.0,2,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,9,0.0,1,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,14,0.0,2,30,2026-12-12
 070801,canada,Alexandria Bay – Thousand Islands Bridge,car,standard,Saturday,15,0.0,2,30,2026-12-12
@@ -221,12 +221,12 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 300401,canada,Blaine – Pacific Highway,car,standard,Friday,20,11.0,5,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Friday,21,3.8,4,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Friday,22,3.3,3,30,2026-12-12
-300401,canada,Blaine – Pacific Highway,car,standard,Friday,23,3.8,4,30,2026-12-12
+300401,canada,Blaine – Pacific Highway,car,standard,Friday,23,3.0,5,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Saturday,0,5.0,1,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Saturday,1,5.0,1,30,2026-12-12
-300401,canada,Blaine – Pacific Highway,car,standard,Saturday,2,3.8,4,30,2026-12-12
+300401,canada,Blaine – Pacific Highway,car,standard,Saturday,2,4.0,5,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Saturday,3,3.3,3,30,2026-12-12
-300401,canada,Blaine – Pacific Highway,car,standard,Saturday,4,3.3,3,30,2026-12-12
+300401,canada,Blaine – Pacific Highway,car,standard,Saturday,4,3.8,4,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Saturday,5,3.3,3,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Saturday,6,5.0,4,30,2026-12-12
 300401,canada,Blaine – Pacific Highway,car,standard,Saturday,7,16.3,4,30,2026-12-12
@@ -505,12 +505,12 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 300402,canada,Blaine – Peace Arch,car,standard,Friday,20,17.0,5,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Friday,21,3.8,4,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Friday,22,1.7,3,30,2026-12-12
-300402,canada,Blaine – Peace Arch,car,standard,Friday,23,1.3,4,30,2026-12-12
+300402,canada,Blaine – Peace Arch,car,standard,Friday,23,1.0,5,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Saturday,0,5.0,1,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Saturday,1,5.0,1,30,2026-12-12
-300402,canada,Blaine – Peace Arch,car,standard,Saturday,2,3.8,4,30,2026-12-12
+300402,canada,Blaine – Peace Arch,car,standard,Saturday,2,4.0,5,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Saturday,3,3.3,3,30,2026-12-12
-300402,canada,Blaine – Peace Arch,car,standard,Saturday,4,3.3,3,30,2026-12-12
+300402,canada,Blaine – Peace Arch,car,standard,Saturday,4,3.8,4,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Saturday,5,5.0,3,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Saturday,6,5.0,4,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,standard,Saturday,7,22.5,4,30,2026-12-12
@@ -642,7 +642,7 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 300402,canada,Blaine – Peace Arch,car,SENTRI,Friday,20,0.0,5,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,SENTRI,Friday,21,0.0,4,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,SENTRI,Friday,22,1.7,3,30,2026-12-12
-300402,canada,Blaine – Peace Arch,car,SENTRI,Friday,23,0.0,4,30,2026-12-12
+300402,canada,Blaine – Peace Arch,car,SENTRI,Friday,23,0.0,5,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,SENTRI,Saturday,6,3.8,4,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,SENTRI,Saturday,7,3.8,4,30,2026-12-12
 300402,canada,Blaine – Peace Arch,car,SENTRI,Saturday,8,6.3,4,30,2026-12-12
@@ -800,12 +800,12 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Friday,22,0.6,8,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Friday,23,3.6,10,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,0,7.4,10,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,1,4.0,9,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,2,0.0,8,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,3,0.0,8,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,4,0.0,8,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,5,0.0,8,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,6,0.7,9,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,1,3.6,10,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,2,0.0,10,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,3,0.0,10,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,4,0.0,10,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,5,0.0,10,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,6,0.5,11,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,7,1.1,7,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,8,5.0,8,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,standard,Saturday,9,9.4,8,30,2026-12-12
@@ -860,7 +860,7 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Friday,6,0.0,4,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Friday,7,0.0,6,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Friday,8,0.0,2,30,2026-12-12
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Saturday,6,0.0,5,30,2026-12-12
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Saturday,6,0.0,6,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Saturday,7,0.0,2,30,2026-12-12
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,car,SENTRI,Saturday,8,0.0,1,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Monday,0,8.8,8,30,2026-12-12
@@ -984,12 +984,12 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Friday,22,27.8,9,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Friday,23,24.2,10,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,0,7.7,10,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,1,8.4,9,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,2,2.8,8,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,3,2.9,8,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,4,3.8,8,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,5,6.1,8,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,6,9.8,9,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,1,7.8,10,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,2,2.7,10,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,3,2.6,10,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,4,3.9,10,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,5,9.0,10,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,6,10.5,11,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,7,6.7,6,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,8,16.3,8,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,standard,Saturday,9,6.8,8,30,2026-12-12
@@ -1124,8 +1124,8 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Friday,21,1.1,10,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Friday,22,2.6,8,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Friday,23,5.5,2,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,5,0.0,3,30,2026-12-12
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,6,0.0,8,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,5,1.8,4,30,2026-12-12
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,6,0.3,10,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,7,0.7,6,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,8,2.3,8,30,2026-12-12
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,car,SENTRI,Saturday,9,0.5,8,30,2026-12-12
@@ -1282,12 +1282,12 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Friday,22,16.3,9,30,2026-12-12
 090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Friday,23,4.2,10,30,2026-12-12
 090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,0,8.0,10,30,2026-12-12
-090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,1,8.1,9,30,2026-12-12
-090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,2,1.9,8,30,2026-12-12
-090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,3,2.1,8,30,2026-12-12
-090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,4,2.6,8,30,2026-12-12
-090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,5,1.5,8,30,2026-12-12
-090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,6,2.8,9,30,2026-12-12
+090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,1,7.5,10,30,2026-12-12
+090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,2,2.5,10,30,2026-12-12
+090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,3,2.6,10,30,2026-12-12
+090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,4,2.3,10,30,2026-12-12
+090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,5,1.3,10,30,2026-12-12
+090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,6,2.5,11,30,2026-12-12
 090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,7,4.1,7,30,2026-12-12
 090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,8,7.5,8,30,2026-12-12
 090102,canada,Buffalo/Niagara Falls – Rainbow Bridge,car,standard,Saturday,9,6.1,8,30,2026-12-12
@@ -1821,9 +1821,9 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 071201,canada,Champlain,car,standard,Saturday,1,0.0,1,30,2026-12-12
 071201,canada,Champlain,car,standard,Saturday,2,0.0,4,30,2026-12-12
 071201,canada,Champlain,car,standard,Saturday,3,0.0,4,30,2026-12-12
-071201,canada,Champlain,car,standard,Saturday,4,0.0,3,30,2026-12-12
-071201,canada,Champlain,car,standard,Saturday,5,2.5,2,30,2026-12-12
-071201,canada,Champlain,car,standard,Saturday,6,6.3,4,30,2026-12-12
+071201,canada,Champlain,car,standard,Saturday,4,0.0,4,30,2026-12-12
+071201,canada,Champlain,car,standard,Saturday,5,3.3,3,30,2026-12-12
+071201,canada,Champlain,car,standard,Saturday,6,7.0,5,30,2026-12-12
 071201,canada,Champlain,car,standard,Saturday,7,6.3,4,30,2026-12-12
 071201,canada,Champlain,car,standard,Saturday,8,10.0,3,30,2026-12-12
 071201,canada,Champlain,car,standard,Saturday,9,10.0,4,30,2026-12-12
@@ -1935,7 +1935,7 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 071201,canada,Champlain,car,SENTRI,Friday,17,0.0,5,30,2026-12-12
 071201,canada,Champlain,car,SENTRI,Friday,18,1.0,5,30,2026-12-12
 071201,canada,Champlain,car,SENTRI,Friday,19,0.0,5,30,2026-12-12
-071201,canada,Champlain,car,SENTRI,Saturday,6,0.0,3,30,2026-12-12
+071201,canada,Champlain,car,SENTRI,Saturday,6,0.0,4,30,2026-12-12
 071201,canada,Champlain,car,SENTRI,Saturday,7,0.0,4,30,2026-12-12
 071201,canada,Champlain,car,SENTRI,Saturday,8,0.0,3,30,2026-12-12
 071201,canada,Champlain,car,SENTRI,Saturday,9,0.0,4,30,2026-12-12
@@ -2187,11 +2187,11 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 380001,canada,Detroit – Ambassador Bridge,car,standard,Friday,23,1.0,5,30,2026-12-12
 380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,0,1.0,5,30,2026-12-12
 380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,1,0.0,5,30,2026-12-12
-380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,2,0.0,4,30,2026-12-12
-380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,3,0.0,4,30,2026-12-12
-380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,4,0.0,4,30,2026-12-12
-380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,5,0.0,3,30,2026-12-12
-380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,6,1.3,4,30,2026-12-12
+380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,2,0.0,5,30,2026-12-12
+380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,3,0.0,5,30,2026-12-12
+380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,4,0.0,5,30,2026-12-12
+380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,5,0.0,4,30,2026-12-12
+380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,6,1.0,5,30,2026-12-12
 380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,7,3.8,4,30,2026-12-12
 380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,8,2.5,4,30,2026-12-12
 380001,canada,Detroit – Ambassador Bridge,car,standard,Saturday,9,3.8,4,30,2026-12-12
@@ -2444,11 +2444,11 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Friday,23,1.4,5,30,2026-12-12
 380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,0,0.0,5,30,2026-12-12
 380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,1,0.0,5,30,2026-12-12
-380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,2,0.0,4,30,2026-12-12
-380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,3,0.0,4,30,2026-12-12
-380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,4,0.0,4,30,2026-12-12
-380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,5,0.0,3,30,2026-12-12
-380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,6,3.0,4,30,2026-12-12
+380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,2,0.0,5,30,2026-12-12
+380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,3,0.0,5,30,2026-12-12
+380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,4,0.0,5,30,2026-12-12
+380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,5,0.0,4,30,2026-12-12
+380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,6,2.4,5,30,2026-12-12
 380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,7,3.8,4,30,2026-12-12
 380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,8,3.8,4,30,2026-12-12
 380102,canada,Detroit – Gordie Howe International Bridge,car,standard,Saturday,9,5.0,4,30,2026-12-12
@@ -2765,11 +2765,11 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 380002,canada,Detroit – Windsor Tunnel,car,standard,Friday,23,0.0,5,30,2026-12-12
 380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,0,3.0,5,30,2026-12-12
 380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,1,0.4,5,30,2026-12-12
-380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,2,0.0,4,30,2026-12-12
-380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,3,0.0,4,30,2026-12-12
-380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,4,0.0,4,30,2026-12-12
-380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,5,0.0,4,30,2026-12-12
-380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,6,2.5,4,30,2026-12-12
+380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,2,0.0,5,30,2026-12-12
+380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,3,0.0,5,30,2026-12-12
+380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,4,0.0,5,30,2026-12-12
+380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,5,0.0,5,30,2026-12-12
+380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,6,2.0,5,30,2026-12-12
 380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,7,2.5,4,30,2026-12-12
 380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,8,2.5,4,30,2026-12-12
 380002,canada,Detroit – Windsor Tunnel,car,standard,Saturday,9,5.0,4,30,2026-12-12
@@ -3198,12 +3198,12 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 010601,canada,Houlton,car,standard,Friday,23,0.3,3,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,0,0.2,5,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,1,0.0,2,30,2026-12-12
-010601,canada,Houlton,car,standard,Saturday,2,0.0,1,30,2026-12-12
+010601,canada,Houlton,car,standard,Saturday,2,0.0,2,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,3,0.3,3,30,2026-12-12
-010601,canada,Houlton,car,standard,Saturday,4,0.0,1,30,2026-12-12
-010601,canada,Houlton,car,standard,Saturday,5,0.5,4,30,2026-12-12
+010601,canada,Houlton,car,standard,Saturday,4,0.0,2,30,2026-12-12
+010601,canada,Houlton,car,standard,Saturday,5,0.4,5,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,6,0.0,1,30,2026-12-12
-010601,canada,Houlton,car,standard,Saturday,7,1.0,4,30,2026-12-12
+010601,canada,Houlton,car,standard,Saturday,7,0.8,5,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,8,1.0,1,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,9,1.5,4,30,2026-12-12
 010601,canada,Houlton,car,standard,Saturday,10,5.7,3,30,2026-12-12
@@ -3331,10 +3331,10 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 360401,canada,International Falls,car,standard,Thursday,21,0.0,2,30,2026-12-12
 360401,canada,International Falls,car,standard,Thursday,22,0.0,4,30,2026-12-12
 360401,canada,International Falls,car,standard,Thursday,23,0.0,5,30,2026-12-12
-360401,canada,International Falls,car,standard,Friday,2,0.0,3,30,2026-12-12
-360401,canada,International Falls,car,standard,Friday,3,0.0,4,30,2026-12-12
-360401,canada,International Falls,car,standard,Friday,4,0.0,4,30,2026-12-12
-360401,canada,International Falls,car,standard,Friday,5,0.0,4,30,2026-12-12
+360401,canada,International Falls,car,standard,Friday,2,0.0,4,30,2026-12-12
+360401,canada,International Falls,car,standard,Friday,3,0.0,5,30,2026-12-12
+360401,canada,International Falls,car,standard,Friday,4,0.0,5,30,2026-12-12
+360401,canada,International Falls,car,standard,Friday,5,0.0,5,30,2026-12-12
 360401,canada,International Falls,car,standard,Friday,6,0.0,5,30,2026-12-12
 360401,canada,International Falls,car,standard,Friday,7,0.0,2,30,2026-12-12
 360401,canada,International Falls,car,standard,Friday,8,0.0,4,30,2026-12-12
@@ -3354,10 +3354,10 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 360401,canada,International Falls,car,standard,Friday,22,0.0,4,30,2026-12-12
 360401,canada,International Falls,car,standard,Friday,23,0.0,5,30,2026-12-12
 360401,canada,International Falls,car,standard,Saturday,2,0.0,3,30,2026-12-12
-360401,canada,International Falls,car,standard,Saturday,3,0.0,3,30,2026-12-12
-360401,canada,International Falls,car,standard,Saturday,4,0.0,2,30,2026-12-12
+360401,canada,International Falls,car,standard,Saturday,3,0.0,4,30,2026-12-12
+360401,canada,International Falls,car,standard,Saturday,4,0.0,3,30,2026-12-12
 360401,canada,International Falls,car,standard,Saturday,5,0.0,3,30,2026-12-12
-360401,canada,International Falls,car,standard,Saturday,6,0.0,3,30,2026-12-12
+360401,canada,International Falls,car,standard,Saturday,6,0.0,4,30,2026-12-12
 360401,canada,International Falls,car,standard,Saturday,7,0.0,3,30,2026-12-12
 360401,canada,International Falls,car,standard,Saturday,8,0.0,3,30,2026-12-12
 360401,canada,International Falls,car,standard,Saturday,9,0.0,1,30,2026-12-12
@@ -3505,11 +3505,11 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 010401,canada,Jackman,car,standard,Friday,22,0.0,2,30,2026-12-12
 010401,canada,Jackman,car,standard,Friday,23,0.0,2,30,2026-12-12
 010401,canada,Jackman,car,standard,Saturday,2,0.0,5,30,2026-12-12
-010401,canada,Jackman,car,standard,Saturday,3,0.0,2,30,2026-12-12
-010401,canada,Jackman,car,standard,Saturday,4,0.0,3,30,2026-12-12
+010401,canada,Jackman,car,standard,Saturday,3,0.0,3,30,2026-12-12
+010401,canada,Jackman,car,standard,Saturday,4,0.0,4,30,2026-12-12
 010401,canada,Jackman,car,standard,Saturday,5,0.0,3,30,2026-12-12
 010401,canada,Jackman,car,standard,Saturday,6,0.0,4,30,2026-12-12
-010401,canada,Jackman,car,standard,Saturday,7,0.0,4,30,2026-12-12
+010401,canada,Jackman,car,standard,Saturday,7,0.0,5,30,2026-12-12
 010401,canada,Jackman,car,standard,Saturday,8,0.0,3,30,2026-12-12
 010401,canada,Jackman,car,standard,Saturday,9,0.0,2,30,2026-12-12
 010401,canada,Jackman,car,standard,Saturday,10,0.0,4,30,2026-12-12
@@ -3622,7 +3622,7 @@ port_number,border,crossing,mode,lane,weekday,hour_local,average_wait_min,readin
 302301,canada,Lynden,car,standard,Friday,20,5.0,3,30,2026-12-12
 302301,canada,Lynden,car,standard,Friday,21,5.0,4,30,2026-12-12
 302301,canada,Lynden,car,standard,Friday,22,5.0,4,30,2026-12-12
-302301,canada,Lynden,car,standard,Friday,23,5.0,4,30,2026-12-12
+302301,canada,Lynden,car,standard,Friday,23,5.0,5,30,2026-12-12
 302301,canada,Lynden,car,standard,Saturday,8,21.3,4,30,2026-12-12
 302301,canada,Lynden,car,standard,Saturday,9,7.5,4,30,2026-12-12
 302301,canada,Lynden,car,standard,Saturday,10,10.0,2,30,2026-12-12
@@ -3854,12 +3854,12 @@ L01901,canada,Madawaska,car,standard,Friday,22,0.5,4,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Friday,23,0.8,4,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,0,0.5,4,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,1,0.3,3,30,2026-12-12
-L01901,canada,Madawaska,car,standard,Saturday,2,0.0,1,30,2026-12-12
+L01901,canada,Madawaska,car,standard,Saturday,2,0.0,2,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,3,0.0,3,30,2026-12-12
-L01901,canada,Madawaska,car,standard,Saturday,4,1.0,2,30,2026-12-12
-L01901,canada,Madawaska,car,standard,Saturday,5,0.3,4,30,2026-12-12
+L01901,canada,Madawaska,car,standard,Saturday,4,0.7,3,30,2026-12-12
+L01901,canada,Madawaska,car,standard,Saturday,5,0.2,5,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,6,0.5,2,30,2026-12-12
-L01901,canada,Madawaska,car,standard,Saturday,7,1.0,4,30,2026-12-12
+L01901,canada,Madawaska,car,standard,Saturday,7,0.8,5,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,8,0.0,1,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,9,0.0,4,30,2026-12-12
 L01901,canada,Madawaska,car,standard,Saturday,10,4.0,3,30,2026-12-12
@@ -3990,10 +3990,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 070401,canada,Massena,car,standard,Friday,2,0.0,3,30,2026-12-12
 070401,canada,Massena,car,standard,Friday,3,0.0,2,30,2026-12-12
 070401,canada,Massena,car,standard,Friday,4,0.0,2,30,2026-12-12
-070401,canada,Massena,car,standard,Friday,5,0.0,4,30,2026-12-12
-070401,canada,Massena,car,standard,Friday,6,0.0,3,30,2026-12-12
-070401,canada,Massena,car,standard,Friday,7,0.0,4,30,2026-12-12
-070401,canada,Massena,car,standard,Friday,8,0.0,4,30,2026-12-12
+070401,canada,Massena,car,standard,Friday,5,0.0,5,30,2026-12-12
+070401,canada,Massena,car,standard,Friday,6,0.0,4,30,2026-12-12
+070401,canada,Massena,car,standard,Friday,7,0.0,5,30,2026-12-12
+070401,canada,Massena,car,standard,Friday,8,0.0,5,30,2026-12-12
 070401,canada,Massena,car,standard,Friday,9,0.0,2,30,2026-12-12
 070401,canada,Massena,car,standard,Friday,10,0.0,1,30,2026-12-12
 070401,canada,Massena,car,standard,Friday,11,0.0,1,30,2026-12-12
@@ -4012,9 +4012,9 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 070401,canada,Massena,car,standard,Saturday,2,0.0,5,30,2026-12-12
 070401,canada,Massena,car,standard,Saturday,3,0.0,3,30,2026-12-12
 070401,canada,Massena,car,standard,Saturday,4,0.0,1,30,2026-12-12
-070401,canada,Massena,car,standard,Saturday,5,0.0,3,30,2026-12-12
-070401,canada,Massena,car,standard,Saturday,6,0.0,2,30,2026-12-12
-070401,canada,Massena,car,standard,Saturday,7,0.0,2,30,2026-12-12
+070401,canada,Massena,car,standard,Saturday,5,0.0,4,30,2026-12-12
+070401,canada,Massena,car,standard,Saturday,6,0.0,3,30,2026-12-12
+070401,canada,Massena,car,standard,Saturday,7,0.0,3,30,2026-12-12
 070401,canada,Massena,car,standard,Saturday,8,0.0,4,30,2026-12-12
 070401,canada,Massena,car,standard,Saturday,10,0.0,3,30,2026-12-12
 070401,canada,Massena,car,standard,Saturday,11,0.0,1,30,2026-12-12
@@ -4070,7 +4070,7 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 021101,canada,Norton,car,standard,Wednesday,23,0.0,2,30,2026-12-12
 021101,canada,Norton,car,standard,Thursday,8,0.0,4,30,2026-12-12
 021101,canada,Norton,car,standard,Thursday,23,0.0,3,30,2026-12-12
-021101,canada,Norton,car,standard,Friday,8,0.0,4,30,2026-12-12
+021101,canada,Norton,car,standard,Friday,8,0.0,5,30,2026-12-12
 021101,canada,Norton,car,standard,Friday,20,0.0,1,30,2026-12-12
 021101,canada,Norton,car,standard,Friday,23,0.0,3,30,2026-12-12
 021101,canada,Norton,car,standard,Saturday,8,0.0,4,30,2026-12-12
@@ -4180,8 +4180,8 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,3,0.0,4,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,4,0.0,3,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,5,0.0,4,30,2026-12-12
-070101,canada,Ogdensburg,car,standard,Friday,6,0.0,3,30,2026-12-12
-070101,canada,Ogdensburg,car,standard,Friday,7,0.0,4,30,2026-12-12
+070101,canada,Ogdensburg,car,standard,Friday,6,0.0,4,30,2026-12-12
+070101,canada,Ogdensburg,car,standard,Friday,7,0.0,5,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,8,0.0,4,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,9,0.0,1,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,10,0.0,1,30,2026-12-12
@@ -4197,11 +4197,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,22,0.0,2,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Friday,23,0.0,5,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Saturday,2,0.0,2,30,2026-12-12
-070101,canada,Ogdensburg,car,standard,Saturday,3,0.0,1,30,2026-12-12
+070101,canada,Ogdensburg,car,standard,Saturday,3,0.0,2,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Saturday,4,0.0,4,30,2026-12-12
-070101,canada,Ogdensburg,car,standard,Saturday,5,0.0,3,30,2026-12-12
+070101,canada,Ogdensburg,car,standard,Saturday,5,0.0,4,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Saturday,6,0.0,4,30,2026-12-12
-070101,canada,Ogdensburg,car,standard,Saturday,7,0.0,3,30,2026-12-12
+070101,canada,Ogdensburg,car,standard,Saturday,7,0.0,4,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Saturday,8,0.0,2,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Saturday,10,0.0,1,30,2026-12-12
 070101,canada,Ogdensburg,car,standard,Saturday,11,0.0,2,30,2026-12-12
@@ -4503,10 +4503,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,0,0.0,1,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,1,0.0,5,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,2,0.0,2,30,2026-12-12
-380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,3,0.0,3,30,2026-12-12
+380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,3,0.0,4,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,4,0.0,4,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,5,0.0,2,30,2026-12-12
-380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,6,0.0,4,30,2026-12-12
+380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,6,0.0,5,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,7,0.0,3,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,8,0.0,3,30,2026-12-12
 380201,canada,Port Huron – Bluewater Bridge,car,standard,Saturday,9,13.3,3,30,2026-12-12
@@ -4771,9 +4771,9 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,2,0.0,5,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,3,0.0,3,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,4,0.0,2,30,2026-12-12
-380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,5,0.0,3,30,2026-12-12
+380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,5,0.0,4,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,6,0.0,4,30,2026-12-12
-380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,7,0.0,3,30,2026-12-12
+380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,7,0.0,4,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,8,0.0,2,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,9,0.0,4,30,2026-12-12
 380301,canada,Sault Ste. Marie – International Bridge - SSM,car,standard,Saturday,10,0.0,3,30,2026-12-12
@@ -5010,11 +5010,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 331001,canada,Sweetgrass,car,standard,Friday,21,8.0,5,30,2026-12-12
 331001,canada,Sweetgrass,car,standard,Friday,22,2.0,5,30,2026-12-12
 331001,canada,Sweetgrass,car,standard,Friday,23,2.0,5,30,2026-12-12
-331001,canada,Sweetgrass,car,standard,Saturday,0,0.3,3,30,2026-12-12
-331001,canada,Sweetgrass,car,standard,Saturday,1,0.0,3,30,2026-12-12
-331001,canada,Sweetgrass,car,standard,Saturday,2,0.0,3,30,2026-12-12
-331001,canada,Sweetgrass,car,standard,Saturday,3,0.0,3,30,2026-12-12
-331001,canada,Sweetgrass,car,standard,Saturday,4,0.0,3,30,2026-12-12
+331001,canada,Sweetgrass,car,standard,Saturday,0,0.3,4,30,2026-12-12
+331001,canada,Sweetgrass,car,standard,Saturday,1,0.0,4,30,2026-12-12
+331001,canada,Sweetgrass,car,standard,Saturday,2,0.0,4,30,2026-12-12
+331001,canada,Sweetgrass,car,standard,Saturday,3,0.0,4,30,2026-12-12
+331001,canada,Sweetgrass,car,standard,Saturday,4,0.0,4,30,2026-12-12
 331001,canada,Sweetgrass,car,standard,Saturday,5,0.0,2,30,2026-12-12
 331001,canada,Sweetgrass,car,standard,Saturday,6,0.0,3,30,2026-12-12
 331001,canada,Sweetgrass,car,standard,Saturday,7,0.0,3,30,2026-12-12
@@ -5402,11 +5402,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 535501,mexico,Brownsville – B&M,car,standard,Friday,22,20.0,3,30,2026-12-12
 535501,mexico,Brownsville – B&M,car,standard,Friday,23,3.3,3,30,2026-12-12
 535501,mexico,Brownsville – B&M,car,standard,Saturday,0,5.0,1,30,2026-12-12
-535501,mexico,Brownsville – B&M,car,standard,Saturday,1,10.0,1,30,2026-12-12
-535501,mexico,Brownsville – B&M,car,standard,Saturday,2,5.0,1,30,2026-12-12
-535501,mexico,Brownsville – B&M,car,standard,Saturday,3,5.0,1,30,2026-12-12
-535501,mexico,Brownsville – B&M,car,standard,Saturday,4,5.0,1,30,2026-12-12
-535501,mexico,Brownsville – B&M,car,standard,Saturday,5,17.5,2,30,2026-12-12
+535501,mexico,Brownsville – B&M,car,standard,Saturday,1,12.5,2,30,2026-12-12
+535501,mexico,Brownsville – B&M,car,standard,Saturday,2,25.0,2,30,2026-12-12
+535501,mexico,Brownsville – B&M,car,standard,Saturday,3,25.0,2,30,2026-12-12
+535501,mexico,Brownsville – B&M,car,standard,Saturday,4,40.0,2,30,2026-12-12
+535501,mexico,Brownsville – B&M,car,standard,Saturday,5,31.7,3,30,2026-12-12
 535501,mexico,Brownsville – B&M,car,standard,Saturday,6,26.7,3,30,2026-12-12
 535501,mexico,Brownsville – B&M,car,standard,Saturday,7,23.3,3,30,2026-12-12
 535501,mexico,Brownsville – B&M,car,standard,Saturday,8,25.0,3,30,2026-12-12
@@ -5839,10 +5839,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,standard,Friday,22,12.0,5,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,standard,Friday,23,3.0,5,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,standard,Saturday,0,5.0,1,30,2026-12-12
-535504,mexico,Brownsville – Gateway,car,standard,Saturday,1,12.5,2,30,2026-12-12
-535504,mexico,Brownsville – Gateway,car,standard,Saturday,3,5.0,1,30,2026-12-12
-535504,mexico,Brownsville – Gateway,car,standard,Saturday,4,5.0,1,30,2026-12-12
-535504,mexico,Brownsville – Gateway,car,standard,Saturday,5,16.7,3,30,2026-12-12
+535504,mexico,Brownsville – Gateway,car,standard,Saturday,1,13.3,3,30,2026-12-12
+535504,mexico,Brownsville – Gateway,car,standard,Saturday,2,45.0,1,30,2026-12-12
+535504,mexico,Brownsville – Gateway,car,standard,Saturday,3,47.5,2,30,2026-12-12
+535504,mexico,Brownsville – Gateway,car,standard,Saturday,4,17.5,2,30,2026-12-12
+535504,mexico,Brownsville – Gateway,car,standard,Saturday,5,27.5,4,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,standard,Saturday,6,18.3,3,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,standard,Saturday,7,16.7,3,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,standard,Saturday,8,16.7,3,30,2026-12-12
@@ -5992,7 +5993,7 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,Ready,Saturday,0,30.0,1,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,Ready,Saturday,1,20.0,2,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,Ready,Saturday,2,12.5,2,30,2026-12-12
-535504,mexico,Brownsville – Gateway,car,Ready,Saturday,3,3.3,3,30,2026-12-12
+535504,mexico,Brownsville – Gateway,car,Ready,Saturday,3,25.0,4,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,Ready,Saturday,4,0.0,1,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,Ready,Saturday,5,17.5,4,30,2026-12-12
 535504,mexico,Brownsville – Gateway,car,Ready,Saturday,6,25.0,4,30,2026-12-12
@@ -6156,10 +6157,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Friday,23,1.0,5,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,0,2.5,2,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,1,0.0,1,30,2026-12-12
-535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,2,0.0,1,30,2026-12-12
+535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,2,0.0,2,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,3,0.0,2,30,2026-12-12
-535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,4,0.0,1,30,2026-12-12
-535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,5,1.0,2,30,2026-12-12
+535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,4,0.0,2,30,2026-12-12
+535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,5,0.7,3,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,6,3.3,3,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,7,8.8,4,30,2026-12-12
 535504,mexico,Brownsville – Gateway,pedestrian,standard,Saturday,8,12.5,4,30,2026-12-12
@@ -7637,10 +7638,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Friday,22,27.5,4,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Friday,23,32.5,2,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Saturday,0,40.0,1,30,2026-12-12
-250302,mexico,Calexico – West,car,standard,Saturday,1,12.5,2,30,2026-12-12
-250302,mexico,Calexico – West,car,standard,Saturday,2,10.0,3,30,2026-12-12
+250302,mexico,Calexico – West,car,standard,Saturday,1,11.7,3,30,2026-12-12
+250302,mexico,Calexico – West,car,standard,Saturday,2,11.3,4,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Saturday,3,30.0,2,30,2026-12-12
-250302,mexico,Calexico – West,car,standard,Saturday,4,23.3,3,30,2026-12-12
+250302,mexico,Calexico – West,car,standard,Saturday,4,21.3,4,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Saturday,5,28.3,3,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Saturday,6,36.7,3,30,2026-12-12
 250302,mexico,Calexico – West,car,standard,Saturday,7,36.3,4,30,2026-12-12
@@ -7805,10 +7806,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Friday,22,5.0,4,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Friday,23,5.0,2,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Saturday,0,5.0,1,30,2026-12-12
-250302,mexico,Calexico – West,car,SENTRI,Saturday,1,5.0,2,30,2026-12-12
-250302,mexico,Calexico – West,car,SENTRI,Saturday,2,5.0,3,30,2026-12-12
+250302,mexico,Calexico – West,car,SENTRI,Saturday,1,5.0,3,30,2026-12-12
+250302,mexico,Calexico – West,car,SENTRI,Saturday,2,5.0,4,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Saturday,3,5.0,2,30,2026-12-12
-250302,mexico,Calexico – West,car,SENTRI,Saturday,4,5.0,3,30,2026-12-12
+250302,mexico,Calexico – West,car,SENTRI,Saturday,4,5.0,4,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Saturday,5,6.7,3,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Saturday,6,5.0,3,30,2026-12-12
 250302,mexico,Calexico – West,car,SENTRI,Saturday,7,5.0,4,30,2026-12-12
@@ -7973,10 +7974,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Friday,22,27.5,4,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Friday,23,32.5,2,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Saturday,0,30.0,1,30,2026-12-12
-250302,mexico,Calexico – West,car,Ready,Saturday,1,12.5,2,30,2026-12-12
-250302,mexico,Calexico – West,car,Ready,Saturday,2,10.0,3,30,2026-12-12
+250302,mexico,Calexico – West,car,Ready,Saturday,1,11.7,3,30,2026-12-12
+250302,mexico,Calexico – West,car,Ready,Saturday,2,11.3,4,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Saturday,3,30.0,2,30,2026-12-12
-250302,mexico,Calexico – West,car,Ready,Saturday,4,21.7,3,30,2026-12-12
+250302,mexico,Calexico – West,car,Ready,Saturday,4,20.0,4,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Saturday,5,28.3,3,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Saturday,6,170.0,3,30,2026-12-12
 250302,mexico,Calexico – West,car,Ready,Saturday,7,36.3,4,30,2026-12-12
@@ -8141,10 +8142,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Friday,22,10.0,4,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Friday,23,5.0,2,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Saturday,0,5.0,1,30,2026-12-12
-250302,mexico,Calexico – West,pedestrian,standard,Saturday,1,12.5,2,30,2026-12-12
-250302,mexico,Calexico – West,pedestrian,standard,Saturday,2,21.7,3,30,2026-12-12
+250302,mexico,Calexico – West,pedestrian,standard,Saturday,1,11.7,3,30,2026-12-12
+250302,mexico,Calexico – West,pedestrian,standard,Saturday,2,18.8,4,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Saturday,3,45.0,2,30,2026-12-12
-250302,mexico,Calexico – West,pedestrian,standard,Saturday,4,31.7,3,30,2026-12-12
+250302,mexico,Calexico – West,pedestrian,standard,Saturday,4,25.0,4,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Saturday,5,6.7,3,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Saturday,6,26.7,3,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,standard,Saturday,7,15.0,4,30,2026-12-12
@@ -8309,10 +8310,10 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Friday,22,10.0,4,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Friday,23,5.0,2,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Saturday,0,5.0,1,30,2026-12-12
-250302,mexico,Calexico – West,pedestrian,Ready,Saturday,1,12.5,2,30,2026-12-12
-250302,mexico,Calexico – West,pedestrian,Ready,Saturday,2,21.7,3,30,2026-12-12
+250302,mexico,Calexico – West,pedestrian,Ready,Saturday,1,11.7,3,30,2026-12-12
+250302,mexico,Calexico – West,pedestrian,Ready,Saturday,2,18.8,4,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Saturday,3,45.0,2,30,2026-12-12
-250302,mexico,Calexico – West,pedestrian,Ready,Saturday,4,31.7,3,30,2026-12-12
+250302,mexico,Calexico – West,pedestrian,Ready,Saturday,4,25.0,4,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Saturday,5,6.7,3,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Saturday,6,26.7,3,30,2026-12-12
 250302,mexico,Calexico – West,pedestrian,Ready,Saturday,7,15.0,4,30,2026-12-12
@@ -8476,9 +8477,9 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240601,mexico,Columbus,car,standard,Friday,21,4.4,5,30,2026-12-12
 240601,mexico,Columbus,car,standard,Friday,22,4.4,5,30,2026-12-12
 240601,mexico,Columbus,car,standard,Friday,23,4.0,5,30,2026-12-12
-240601,mexico,Columbus,car,standard,Saturday,0,0.0,1,30,2026-12-12
+240601,mexico,Columbus,car,standard,Saturday,0,0.0,2,30,2026-12-12
 240601,mexico,Columbus,car,standard,Saturday,1,1.0,3,30,2026-12-12
-240601,mexico,Columbus,car,standard,Saturday,2,0.8,4,30,2026-12-12
+240601,mexico,Columbus,car,standard,Saturday,2,0.6,5,30,2026-12-12
 240601,mexico,Columbus,car,standard,Saturday,3,1.5,2,30,2026-12-12
 240601,mexico,Columbus,car,standard,Saturday,4,1.7,3,30,2026-12-12
 240601,mexico,Columbus,car,standard,Saturday,5,2.0,4,30,2026-12-12
@@ -8646,9 +8647,9 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Friday,21,1.2,5,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Friday,22,1.6,5,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Friday,23,1.2,5,30,2026-12-12
-240601,mexico,Columbus,pedestrian,standard,Saturday,0,0.0,1,30,2026-12-12
+240601,mexico,Columbus,pedestrian,standard,Saturday,0,0.0,2,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Saturday,1,0.7,3,30,2026-12-12
-240601,mexico,Columbus,pedestrian,standard,Saturday,2,0.5,4,30,2026-12-12
+240601,mexico,Columbus,pedestrian,standard,Saturday,2,0.4,5,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Saturday,3,1.0,2,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Saturday,4,0.7,3,30,2026-12-12
 240601,mexico,Columbus,pedestrian,standard,Saturday,5,0.5,4,30,2026-12-12
@@ -8807,12 +8808,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Friday,21,11.7,3,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Friday,22,6.2,5,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Friday,23,5.0,3,30,2026-12-12
-230201,mexico,Del Rio,car,standard,Saturday,0,2.5,2,30,2026-12-12
+230201,mexico,Del Rio,car,standard,Saturday,0,3.3,3,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,1,0.0,1,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,2,0.0,1,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,3,0.0,2,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,4,0.0,1,30,2026-12-12
-230201,mexico,Del Rio,car,standard,Saturday,5,0.0,2,30,2026-12-12
+230201,mexico,Del Rio,car,standard,Saturday,5,1.7,3,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,6,1.7,3,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,7,13.3,3,30,2026-12-12
 230201,mexico,Del Rio,car,standard,Saturday,8,35.0,2,30,2026-12-12
@@ -9081,12 +9082,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Friday,21,11.7,3,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Friday,22,6.2,5,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Friday,23,5.0,3,30,2026-12-12
-230201,mexico,Del Rio,car,Ready,Saturday,0,2.5,2,30,2026-12-12
+230201,mexico,Del Rio,car,Ready,Saturday,0,3.3,3,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,1,0.0,1,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,2,1.0,2,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,3,0.7,3,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,4,1.0,2,30,2026-12-12
-230201,mexico,Del Rio,car,Ready,Saturday,5,0.7,3,30,2026-12-12
+230201,mexico,Del Rio,car,Ready,Saturday,5,1.8,4,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,6,1.7,3,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,7,13.3,3,30,2026-12-12
 230201,mexico,Del Rio,car,Ready,Saturday,8,35.0,2,30,2026-12-12
@@ -9242,12 +9243,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,standard,Friday,20,24.0,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,standard,Friday,21,21.0,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,standard,Friday,22,5.0,5,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,standard,Friday,23,3.7,3,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,0,1.0,1,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,1,1.0,3,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,2,1.0,3,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,3,1.0,3,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,4,1.0,3,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,standard,Friday,23,4.0,4,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,0,1.0,2,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,1,1.0,4,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,2,1.0,4,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,3,1.0,4,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,4,1.0,4,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,5,5.3,3,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,6,6.5,4,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,standard,Saturday,7,7.5,4,30,2026-12-12
@@ -9378,7 +9379,7 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Friday,20,2.6,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Friday,21,2.6,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Friday,22,2.6,5,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Friday,23,1.0,2,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Friday,23,1.0,3,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Saturday,5,1.0,1,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Saturday,6,1.0,3,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),car,SENTRI,Saturday,7,1.3,4,30,2026-12-12
@@ -9542,12 +9543,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Friday,20,2.6,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Friday,21,2.6,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Friday,22,2.6,5,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Friday,23,1.3,4,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,0,1.0,1,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,1,1.0,3,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,2,1.0,4,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,3,1.0,4,30,2026-12-12
-260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,4,1.0,4,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Friday,23,1.2,5,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,0,1.0,2,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,1,1.0,4,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,2,1.0,5,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,3,1.0,5,30,2026-12-12
+260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,4,1.0,5,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,5,1.0,4,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,6,1.0,4,30,2026-12-12
 260101,mexico,Douglas (Raul Hector Castro),pedestrian,standard,Saturday,7,1.3,4,30,2026-12-12
@@ -9851,11 +9852,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,standard,Friday,22,49.0,5,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,standard,Friday,23,64.0,5,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,0,62.5,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,1,47.5,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,2,25.0,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,3,22.8,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,4,26.5,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,5,36.3,4,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,1,44.0,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,2,22.0,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,3,22.2,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,4,22.2,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,5,33.0,5,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,6,51.7,3,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,7,56.3,4,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,standard,Saturday,8,60.0,4,30,2026-12-12
@@ -10019,11 +10020,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Friday,22,5.0,5,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Friday,23,1.0,4,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,0,1.0,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,1,1.0,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,2,1.0,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,3,1.0,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,4,1.0,4,30,2026-12-12
-230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,5,1.0,4,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,1,1.0,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,2,1.0,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,3,1.0,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,4,1.0,5,30,2026-12-12
+230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,5,1.0,5,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,6,1.0,3,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,7,3.0,4,30,2026-12-12
 230302,mexico,Eagle Pass – Bridge II,car,SENTRI,Saturday,8,3.0,4,30,2026-12-12
@@ -10190,11 +10191,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Friday,21,63.3,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Friday,22,54.0,5,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Friday,23,41.8,5,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,0,37.5,2,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,1,21.7,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,2,19.3,4,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,3,6.3,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,4,8.0,2,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,0,28.3,3,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,1,21.3,4,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,2,19.4,5,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,3,9.8,4,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,4,13.7,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,5,22.8,4,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,6,45.0,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,standard,Saturday,7,53.3,3,30,2026-12-12
@@ -10355,11 +10356,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Friday,21,59.3,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Friday,22,38.3,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Friday,23,26.0,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,0,36.5,2,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,1,20.3,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,2,17.3,4,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,3,5.3,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,4,6.5,2,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,0,26.0,3,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,1,19.0,4,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,2,16.8,5,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,3,7.8,4,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,4,11.0,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,5,20.0,4,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,6,38.3,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),car,Ready,Saturday,7,49.0,3,30,2026-12-12
@@ -10521,11 +10522,11 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Friday,21,8.5,2,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Friday,22,7.5,4,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Friday,23,5.3,4,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,0,2.5,2,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,1,2.7,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,2,7.3,4,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,3,2.7,3,30,2026-12-12
-240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,4,1.5,2,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,0,2.3,3,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,1,4.5,4,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,2,6.8,5,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,3,2.5,4,30,2026-12-12
+240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,4,1.7,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,5,1.8,4,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,6,2.7,3,30,2026-12-12
 240201,mexico,El Paso – Bridge of the Americas (BOTA),pedestrian,standard,Saturday,7,2.7,3,30,2026-12-12
@@ -10776,12 +10777,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Friday,20,65.0,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Friday,21,42.2,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Friday,22,31.7,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Friday,23,32.3,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,0,15.0,1,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,1,5.5,2,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,2,3.0,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,3,2.5,2,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,4,16.0,2,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Friday,23,28.0,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,0,10.0,2,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,1,4.7,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,2,3.0,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,3,5.0,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,4,15.7,3,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,5,24.0,3,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,6,20.7,3,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,standard,Saturday,7,48.3,3,30,2026-12-12
@@ -10943,12 +10944,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Friday,20,1.4,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Friday,21,1.0,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Friday,22,1.5,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Friday,23,2.0,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,0,1.0,1,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,1,0.3,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,2,1.3,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,3,1.0,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,4,0.3,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Friday,23,1.8,5,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,0,1.0,2,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,1,0.5,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,2,1.2,5,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,3,1.0,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,4,0.5,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,5,0.5,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,6,0.3,3,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,SENTRI,Saturday,7,0.3,3,30,2026-12-12
@@ -11111,12 +11112,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Friday,20,62.2,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Friday,21,37.4,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Friday,22,28.0,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Friday,23,31.7,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,0,10.0,1,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,1,3.3,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,2,2.0,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,3,1.7,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,4,13.7,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Friday,23,26.3,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,0,6.5,2,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,1,2.8,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,2,1.8,5,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,3,3.3,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,4,12.8,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,5,17.5,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,6,6.7,3,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),car,Ready,Saturday,7,43.3,3,30,2026-12-12
@@ -11279,11 +11280,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Friday,20,6.4,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Friday,21,2.8,5,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Friday,22,1.0,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Friday,23,1.0,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,1,1.0,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,2,0.5,4,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,3,0.3,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,4,0.7,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Friday,23,1.0,5,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,0,5.0,1,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,1,1.5,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,2,1.0,5,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,3,1.0,4,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,4,1.3,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,5,0.5,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,6,5.0,3,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,standard,Saturday,7,5.3,3,30,2026-12-12
@@ -11435,11 +11437,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Friday,20,7.0,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Friday,21,3.0,4,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Friday,22,1.0,3,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Friday,23,1.0,2,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,1,1.0,1,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,2,0.5,2,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,3,1.0,1,30,2026-12-12
-240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,4,0.0,1,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Friday,23,1.0,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,0,3.0,1,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,1,1.0,2,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,2,0.7,3,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,3,1.0,2,30,2026-12-12
+240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,4,0.5,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,5,0.5,2,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,6,5.0,1,30,2026-12-12
 240202,mexico,El Paso – Paso Del Norte (PDN),pedestrian,Ready,Saturday,7,3.0,1,30,2026-12-12
@@ -11568,7 +11571,7 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240204,mexico,El Paso – Stanton DCL,car,SENTRI,Friday,20,2.2,5,30,2026-12-12
 240204,mexico,El Paso – Stanton DCL,car,SENTRI,Friday,21,1.4,5,30,2026-12-12
 240204,mexico,El Paso – Stanton DCL,car,SENTRI,Friday,22,1.5,4,30,2026-12-12
-240204,mexico,El Paso – Stanton DCL,car,SENTRI,Friday,23,1.0,4,30,2026-12-12
+240204,mexico,El Paso – Stanton DCL,car,SENTRI,Friday,23,1.0,5,30,2026-12-12
 240204,mexico,El Paso – Stanton DCL,car,SENTRI,Saturday,6,0.3,3,30,2026-12-12
 240204,mexico,El Paso – Stanton DCL,car,SENTRI,Saturday,7,0.7,3,30,2026-12-12
 240204,mexico,El Paso – Stanton DCL,car,SENTRI,Saturday,8,1.0,4,30,2026-12-12
@@ -11724,12 +11727,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Friday,20,5.4,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Friday,21,3.4,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Friday,22,3.0,4,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,SENTRI,Friday,23,6.8,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,SENTRI,Friday,23,6.4,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,0,3.0,2,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,1,3.0,4,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,2,3.7,3,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,3,3.7,3,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,4,4.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,1,3.4,5,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,2,4.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,3,4.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,4,4.2,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,5,3.0,4,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,6,3.0,4,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,SENTRI,Saturday,7,4.0,4,30,2026-12-12
@@ -11892,12 +11895,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Friday,20,53.0,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Friday,21,46.0,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Friday,22,37.5,4,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,Ready,Friday,23,31.3,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,Ready,Friday,23,33.0,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Saturday,0,37.5,2,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,Ready,Saturday,1,15.0,4,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,Ready,Saturday,2,13.3,3,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,Ready,Saturday,3,6.7,3,30,2026-12-12
-240203,mexico,El Paso – Ysleta,car,Ready,Saturday,4,16.5,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,Ready,Saturday,1,14.0,5,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,Ready,Saturday,2,11.3,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,Ready,Saturday,3,6.3,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,car,Ready,Saturday,4,14.2,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Saturday,5,30.0,4,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Saturday,6,50.0,4,30,2026-12-12
 240203,mexico,El Paso – Ysleta,car,Ready,Saturday,7,61.3,4,30,2026-12-12
@@ -12060,12 +12063,12 @@ L01901,canada,Madawaska,car,standard,Sunday,23,0.0,2,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Friday,20,4.4,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Friday,21,2.6,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Friday,22,2.0,4,30,2026-12-12
-240203,mexico,El Paso – Ysleta,pedestrian,standard,Friday,23,2.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,pedestrian,standard,Friday,23,2.6,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,0,3.0,2,30,2026-12-12
-240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,1,3.0,4,30,2026-12-12
-240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,2,3.7,3,30,2026-12-12
-240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,3,3.7,3,30,2026-12-12
-240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,4,3.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,1,3.4,5,30,2026-12-12
+240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,2,4.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,3,4.0,4,30,2026-12-12
+240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,4,3.4,5,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,5,3.0,4,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,6,3.0,4,30,2026-12-12
 240203,mexico,El Paso – Ysleta,pedestrian,standard,Saturday,7,3.0,4,30,2026-12-12
@@ -12632,10 +12635,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Friday,22,40.0,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Friday,23,38.8,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,0,42.5,2,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,1,30.0,1,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,1,30.0,2,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,2,30.0,3,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,3,35.0,2,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,4,25.0,3,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,3,30.0,3,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,4,23.8,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,5,35.0,3,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,6,36.3,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,standard,Saturday,7,41.3,4,30,2026-12-12
@@ -12932,10 +12935,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Friday,22,35.0,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Friday,23,36.3,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,0,37.5,2,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,1,25.0,1,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,1,25.0,2,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,2,26.0,3,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,3,30.0,2,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,4,21.0,3,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,3,25.0,3,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,4,19.5,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,5,30.0,3,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,6,31.3,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,car,Ready,Saturday,7,36.3,4,30,2026-12-12
@@ -13098,10 +13101,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Friday,22,1.8,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Friday,23,0.5,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,0,1.0,2,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,1,5.0,1,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,1,2.5,2,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,2,1.7,3,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,3,1.0,2,30,2026-12-12
-230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,4,2.3,3,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,3,0.7,3,30,2026-12-12
+230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,4,1.8,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,5,4.0,3,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,6,11.8,4,30,2026-12-12
 230501,mexico,Hidalgo/Pharr – Hidalgo,pedestrian,standard,Saturday,7,16.5,4,30,2026-12-12
@@ -13391,8 +13394,8 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230401,mexico,Laredo – Bridge I,car,SENTRI,Friday,22,0.0,4,30,2026-12-12
 230401,mexico,Laredo – Bridge I,car,SENTRI,Friday,23,0.0,5,30,2026-12-12
 230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,0,0.0,3,30,2026-12-12
-230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,1,0.0,2,30,2026-12-12
-230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,2,0.0,1,30,2026-12-12
+230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,1,0.0,3,30,2026-12-12
+230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,2,0.0,2,30,2026-12-12
 230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,3,0.0,2,30,2026-12-12
 230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,4,0.0,2,30,2026-12-12
 230401,mexico,Laredo – Bridge I,car,SENTRI,Saturday,5,0.0,2,30,2026-12-12
@@ -13688,8 +13691,8 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230401,mexico,Laredo – Bridge I,pedestrian,Ready,Friday,22,0.0,4,30,2026-12-12
 230401,mexico,Laredo – Bridge I,pedestrian,Ready,Friday,23,0.0,5,30,2026-12-12
 230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,0,0.0,3,30,2026-12-12
-230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,1,0.0,2,30,2026-12-12
-230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,2,0.0,1,30,2026-12-12
+230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,1,0.0,3,30,2026-12-12
+230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,2,0.0,2,30,2026-12-12
 230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,3,0.0,2,30,2026-12-12
 230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,4,0.0,2,30,2026-12-12
 230401,mexico,Laredo – Bridge I,pedestrian,Ready,Saturday,5,0.0,3,30,2026-12-12
@@ -13854,8 +13857,8 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,standard,Friday,22,13.8,4,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,standard,Friday,23,6.0,5,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,standard,Saturday,0,0.0,3,30,2026-12-12
-230402,mexico,Laredo – Bridge II,car,standard,Saturday,1,5.0,2,30,2026-12-12
-230402,mexico,Laredo – Bridge II,car,standard,Saturday,2,0.0,1,30,2026-12-12
+230402,mexico,Laredo – Bridge II,car,standard,Saturday,1,11.7,3,30,2026-12-12
+230402,mexico,Laredo – Bridge II,car,standard,Saturday,2,7.5,2,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,standard,Saturday,3,0.0,2,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,standard,Saturday,4,0.0,3,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,standard,Saturday,5,10.0,3,30,2026-12-12
@@ -14020,8 +14023,8 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,Ready,Friday,22,11.3,4,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,Ready,Friday,23,4.0,5,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,Ready,Saturday,0,0.0,3,30,2026-12-12
-230402,mexico,Laredo – Bridge II,car,Ready,Saturday,1,2.5,2,30,2026-12-12
-230402,mexico,Laredo – Bridge II,car,Ready,Saturday,2,0.0,1,30,2026-12-12
+230402,mexico,Laredo – Bridge II,car,Ready,Saturday,1,8.3,3,30,2026-12-12
+230402,mexico,Laredo – Bridge II,car,Ready,Saturday,2,5.0,2,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,Ready,Saturday,3,0.0,2,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,Ready,Saturday,4,0.0,3,30,2026-12-12
 230402,mexico,Laredo – Bridge II,car,Ready,Saturday,5,6.7,3,30,2026-12-12
@@ -15091,12 +15094,12 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 260401,mexico,Nogales – Deconcini,car,standard,Friday,20,15.0,5,30,2026-12-12
 260401,mexico,Nogales – Deconcini,car,standard,Friday,21,13.0,5,30,2026-12-12
 260401,mexico,Nogales – Deconcini,car,standard,Friday,22,10.0,5,30,2026-12-12
-260401,mexico,Nogales – Deconcini,car,standard,Friday,23,23.8,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,car,standard,Saturday,0,23.3,3,30,2026-12-12
-260401,mexico,Nogales – Deconcini,car,standard,Saturday,1,6.3,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,car,standard,Saturday,2,3.8,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,car,standard,Saturday,3,7.5,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,car,standard,Saturday,4,12.5,4,30,2026-12-12
+260401,mexico,Nogales – Deconcini,car,standard,Friday,23,24.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,car,standard,Saturday,0,22.5,4,30,2026-12-12
+260401,mexico,Nogales – Deconcini,car,standard,Saturday,1,6.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,car,standard,Saturday,2,4.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,car,standard,Saturday,3,12.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,car,standard,Saturday,4,19.0,5,30,2026-12-12
 260401,mexico,Nogales – Deconcini,car,standard,Saturday,5,10.0,2,30,2026-12-12
 260401,mexico,Nogales – Deconcini,car,standard,Saturday,6,26.3,4,30,2026-12-12
 260401,mexico,Nogales – Deconcini,car,standard,Saturday,7,27.5,4,30,2026-12-12
@@ -15378,12 +15381,12 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 260401,mexico,Nogales – Deconcini,pedestrian,standard,Friday,20,0.0,5,30,2026-12-12
 260401,mexico,Nogales – Deconcini,pedestrian,standard,Friday,21,0.0,5,30,2026-12-12
 260401,mexico,Nogales – Deconcini,pedestrian,standard,Friday,22,1.0,5,30,2026-12-12
-260401,mexico,Nogales – Deconcini,pedestrian,standard,Friday,23,6.3,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,0,3.3,3,30,2026-12-12
-260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,1,0.0,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,2,0.0,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,3,0.0,4,30,2026-12-12
-260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,4,0.0,4,30,2026-12-12
+260401,mexico,Nogales – Deconcini,pedestrian,standard,Friday,23,5.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,0,6.3,4,30,2026-12-12
+260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,1,1.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,2,0.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,3,0.0,5,30,2026-12-12
+260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,4,0.0,5,30,2026-12-12
 260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,5,0.0,2,30,2026-12-12
 260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,6,2.5,4,30,2026-12-12
 260401,mexico,Nogales – Deconcini,pedestrian,standard,Saturday,7,1.3,4,30,2026-12-12
@@ -15825,10 +15828,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Friday,19,92.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Friday,20,84.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Friday,22,53.0,5,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,car,standard,Friday,23,65.0,2,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,car,standard,Friday,23,53.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,0,36.7,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,1,28.3,3,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,2,27.3,3,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,2,21.8,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,3,6.5,2,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,4,22.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,standard,Saturday,5,45.0,2,30,2026-12-12
@@ -15964,7 +15967,7 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,SENTRI,Friday,19,20.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,SENTRI,Friday,20,16.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,SENTRI,Friday,22,9.0,5,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,car,SENTRI,Friday,23,2.5,2,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,car,SENTRI,Friday,23,1.7,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,SENTRI,Saturday,4,5.0,2,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,SENTRI,Saturday,5,13.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,SENTRI,Saturday,6,12.5,4,30,2026-12-12
@@ -16123,10 +16126,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Friday,19,92.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Friday,20,84.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Friday,22,55.0,5,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,car,Ready,Friday,23,60.0,2,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,car,Ready,Friday,23,48.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,0,51.7,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,1,26.7,3,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,2,27.3,3,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,2,21.8,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,3,6.5,2,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,4,22.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,car,Ready,Saturday,5,48.3,3,30,2026-12-12
@@ -16290,10 +16293,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Friday,19,25.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Friday,20,21.0,5,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Friday,22,0.0,5,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Friday,23,5.0,2,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Friday,23,3.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,0,3.3,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,1,1.7,3,30,2026-12-12
-250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,2,1.7,3,30,2026-12-12
+250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,2,1.3,4,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,3,0.0,2,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,4,1.7,3,30,2026-12-12
 250601,mexico,Otay Mesa – Passenger,pedestrian,standard,Saturday,5,13.3,3,30,2026-12-12
@@ -16438,10 +16441,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,1,0.0,2,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,2,0.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,3,0.0,3,30,2026-12-12
-240301,mexico,Presidio,car,standard,Friday,4,5.0,2,30,2026-12-12
+240301,mexico,Presidio,car,standard,Friday,4,3.3,3,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,5,1.3,4,30,2026-12-12
-240301,mexico,Presidio,car,standard,Friday,6,0.0,4,30,2026-12-12
-240301,mexico,Presidio,car,standard,Friday,7,8.3,3,30,2026-12-12
+240301,mexico,Presidio,car,standard,Friday,6,0.0,5,30,2026-12-12
+240301,mexico,Presidio,car,standard,Friday,7,6.3,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,8,10.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,9,10.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Friday,10,15.0,4,30,2026-12-12
@@ -16462,9 +16465,9 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,1,0.0,2,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,2,0.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,3,0.0,3,30,2026-12-12
-240301,mexico,Presidio,car,standard,Saturday,4,0.0,3,30,2026-12-12
+240301,mexico,Presidio,car,standard,Saturday,4,0.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,5,0.0,4,30,2026-12-12
-240301,mexico,Presidio,car,standard,Saturday,6,1.3,4,30,2026-12-12
+240301,mexico,Presidio,car,standard,Saturday,6,1.0,5,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,7,3.3,3,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,8,5.0,4,30,2026-12-12
 240301,mexico,Presidio,car,standard,Saturday,9,5.0,4,30,2026-12-12
@@ -16605,10 +16608,10 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,1,0.0,2,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,2,0.0,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,3,0.0,3,30,2026-12-12
-240301,mexico,Presidio,pedestrian,standard,Friday,4,5.0,2,30,2026-12-12
+240301,mexico,Presidio,pedestrian,standard,Friday,4,3.3,3,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,5,1.3,4,30,2026-12-12
-240301,mexico,Presidio,pedestrian,standard,Friday,6,0.0,4,30,2026-12-12
-240301,mexico,Presidio,pedestrian,standard,Friday,7,0.0,3,30,2026-12-12
+240301,mexico,Presidio,pedestrian,standard,Friday,6,0.0,5,30,2026-12-12
+240301,mexico,Presidio,pedestrian,standard,Friday,7,0.0,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,8,3.8,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,9,2.5,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Friday,10,2.5,4,30,2026-12-12
@@ -16629,9 +16632,9 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,1,0.0,2,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,2,0.0,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,3,0.0,3,30,2026-12-12
-240301,mexico,Presidio,pedestrian,standard,Saturday,4,0.0,3,30,2026-12-12
+240301,mexico,Presidio,pedestrian,standard,Saturday,4,0.0,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,5,0.0,4,30,2026-12-12
-240301,mexico,Presidio,pedestrian,standard,Saturday,6,0.0,4,30,2026-12-12
+240301,mexico,Presidio,pedestrian,standard,Saturday,6,0.0,5,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,7,0.0,3,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,8,1.3,4,30,2026-12-12
 240301,mexico,Presidio,pedestrian,standard,Saturday,9,0.0,4,30,2026-12-12
@@ -17512,11 +17515,11 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 260801,mexico,San Luis,car,standard,Friday,21,23.8,4,30,2026-12-12
 260801,mexico,San Luis,car,standard,Friday,22,18.0,5,30,2026-12-12
 260801,mexico,San Luis,car,standard,Friday,23,22.0,5,30,2026-12-12
-260801,mexico,San Luis,car,standard,Saturday,0,5.0,3,30,2026-12-12
-260801,mexico,San Luis,car,standard,Saturday,1,6.7,3,30,2026-12-12
-260801,mexico,San Luis,car,standard,Saturday,2,11.7,3,30,2026-12-12
-260801,mexico,San Luis,car,standard,Saturday,3,18.8,4,30,2026-12-12
-260801,mexico,San Luis,car,standard,Saturday,4,23.8,4,30,2026-12-12
+260801,mexico,San Luis,car,standard,Saturday,0,5.0,4,30,2026-12-12
+260801,mexico,San Luis,car,standard,Saturday,1,6.3,4,30,2026-12-12
+260801,mexico,San Luis,car,standard,Saturday,2,11.3,4,30,2026-12-12
+260801,mexico,San Luis,car,standard,Saturday,3,18.0,5,30,2026-12-12
+260801,mexico,San Luis,car,standard,Saturday,4,19.4,5,30,2026-12-12
 260801,mexico,San Luis,car,standard,Saturday,5,36.3,4,30,2026-12-12
 260801,mexico,San Luis,car,standard,Saturday,6,47.5,4,30,2026-12-12
 260801,mexico,San Luis,car,standard,Saturday,7,32.5,4,30,2026-12-12
@@ -17680,11 +17683,11 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 260801,mexico,San Luis,car,SENTRI,Friday,21,6.3,4,30,2026-12-12
 260801,mexico,San Luis,car,SENTRI,Friday,22,5.0,5,30,2026-12-12
 260801,mexico,San Luis,car,SENTRI,Friday,23,7.0,5,30,2026-12-12
-260801,mexico,San Luis,car,SENTRI,Saturday,0,5.0,3,30,2026-12-12
-260801,mexico,San Luis,car,SENTRI,Saturday,1,5.0,3,30,2026-12-12
-260801,mexico,San Luis,car,SENTRI,Saturday,2,5.0,3,30,2026-12-12
-260801,mexico,San Luis,car,SENTRI,Saturday,3,5.0,4,30,2026-12-12
-260801,mexico,San Luis,car,SENTRI,Saturday,4,5.0,4,30,2026-12-12
+260801,mexico,San Luis,car,SENTRI,Saturday,0,5.0,4,30,2026-12-12
+260801,mexico,San Luis,car,SENTRI,Saturday,1,5.0,4,30,2026-12-12
+260801,mexico,San Luis,car,SENTRI,Saturday,2,5.0,4,30,2026-12-12
+260801,mexico,San Luis,car,SENTRI,Saturday,3,5.0,5,30,2026-12-12
+260801,mexico,San Luis,car,SENTRI,Saturday,4,5.0,5,30,2026-12-12
 260801,mexico,San Luis,car,SENTRI,Saturday,5,5.0,4,30,2026-12-12
 260801,mexico,San Luis,car,SENTRI,Saturday,6,5.0,4,30,2026-12-12
 260801,mexico,San Luis,car,SENTRI,Saturday,7,5.0,4,30,2026-12-12
@@ -17852,11 +17855,11 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 260801,mexico,San Luis,pedestrian,standard,Friday,21,5.0,4,30,2026-12-12
 260801,mexico,San Luis,pedestrian,standard,Friday,22,5.0,5,30,2026-12-12
 260801,mexico,San Luis,pedestrian,standard,Friday,23,5.0,5,30,2026-12-12
-260801,mexico,San Luis,pedestrian,standard,Saturday,0,5.0,3,30,2026-12-12
-260801,mexico,San Luis,pedestrian,standard,Saturday,1,5.0,3,30,2026-12-12
-260801,mexico,San Luis,pedestrian,standard,Saturday,2,10.0,3,30,2026-12-12
-260801,mexico,San Luis,pedestrian,standard,Saturday,3,10.0,4,30,2026-12-12
-260801,mexico,San Luis,pedestrian,standard,Saturday,4,16.3,4,30,2026-12-12
+260801,mexico,San Luis,pedestrian,standard,Saturday,0,5.0,4,30,2026-12-12
+260801,mexico,San Luis,pedestrian,standard,Saturday,1,5.0,4,30,2026-12-12
+260801,mexico,San Luis,pedestrian,standard,Saturday,2,8.8,4,30,2026-12-12
+260801,mexico,San Luis,pedestrian,standard,Saturday,3,10.0,5,30,2026-12-12
+260801,mexico,San Luis,pedestrian,standard,Saturday,4,16.0,5,30,2026-12-12
 260801,mexico,San Luis,pedestrian,standard,Saturday,5,20.0,3,30,2026-12-12
 260801,mexico,San Luis,pedestrian,standard,Saturday,6,33.8,4,30,2026-12-12
 260801,mexico,San Luis,pedestrian,standard,Saturday,7,5.0,4,30,2026-12-12
@@ -18769,7 +18772,7 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Friday,13,1.0,3,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Friday,14,5.0,1,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Friday,21,0.0,5,30,2026-12-12
-250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Friday,23,0.0,4,30,2026-12-12
+250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Friday,23,0.0,5,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Saturday,5,0.0,4,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Saturday,7,1.0,1,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,standard,Saturday,8,1.0,1,30,2026-12-12
@@ -18850,7 +18853,7 @@ l24501,mexico,Fort Hancock,pedestrian,standard,Sunday,17,0.0,4,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Friday,13,1.0,3,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Friday,14,5.0,1,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Friday,21,0.0,5,30,2026-12-12
-250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Friday,23,0.0,4,30,2026-12-12
+250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Friday,23,0.0,5,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Saturday,5,0.0,4,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Saturday,7,1.0,1,30,2026-12-12
 250409,mexico,San Ysidro – Cross Border Express,pedestrian,Ready,Saturday,8,1.0,1,30,2026-12-12
