@@ -59,6 +59,33 @@ image_alt: "jjulio. detroit / trap / hyperpop / alt."
   </aside>
 
   <div class="main">
+    {%- comment %}
+      The next song (`upcoming` in the data file). The site is built on a UTC clock, so it picks the
+      state by UTC; music.js then sets it by the visitor's own midnight, both ways, and hides the box
+      a week after the release.
+    {% endcomment -%}
+    {%- assign u = m.upcoming -%}
+    {%- if u and u.title -%}
+    {%- assign now_s = site.time | date: '%s' | plus: 0 -%}
+    {%- assign rel_s = u.date | date: '%s' | plus: 0 -%}
+    {%- assign end_s = rel_s | plus: 691200 -%}
+    {%- if now_s < end_s -%}
+    {%- assign soon = u.date | date: '%b %-d' | downcase | prepend: 'new song · ' -%}
+    <section class="box drop" id="drop" data-date="{{ u.date | date: '%Y-%m-%d' }}" data-soon="{{ soon }}">
+      <h2><span id="drop-label">{% if now_s >= rel_s %}out now{% else %}{{ soon }}{% endif %}</span></h2>
+      <div class="drop-body">
+        <a href="{{ u.link }}" tabindex="-1" aria-hidden="true"><img src="{{ u.cover }}" alt="Cover of {{ u.title | escape }}" width="400" height="400"></a>
+        <div class="drop-text">
+          <p class="drop-title">{{ u.title }}</p>
+          {%- if u.credit %}<p class="drop-meta">{{ u.credit }}</p>{% endif %}
+          <p class="drop-count" id="drop-count" hidden></p>
+          <a class="drop-go" id="drop-go" href="{{ u.link }}">{% if now_s >= rel_s %}listen now{% else %}pre-save on spotify{% endif %}</a>
+        </div>
+      </div>
+    </section>
+    {%- endif -%}
+    {%- endif %}
+
     {%- if m.about and m.about != "" %}
     <section class="box about">
       <h2>about me</h2>

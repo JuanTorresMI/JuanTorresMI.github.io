@@ -79,6 +79,22 @@ ol, ul { padding: 0; list-style: none; }
 .about-text { font-size: 16px; line-height: 1.7; color: var(--text-2); white-space: pre-line; }
 .about-text p + p { margin-top: 0.9em; }
 
+/* the next song: cover, countdown, pre-save */
+.drop { border-color: var(--line-2); }
+.drop > h2 { color: var(--ice); }
+.drop-body { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 20px; align-items: center; }
+.drop-body img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); background: #0d0e12; }
+.drop-title { font-weight: 500; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em; }
+.drop-meta { margin-top: 4px; font: 400 12px/1.5 var(--mono); color: var(--muted); }
+.drop-count { margin-top: 12px; font: 400 26px/1 var(--mono); letter-spacing: 0.04em; color: var(--text); font-variant-numeric: tabular-nums; }
+.drop-go { display: inline-block; margin-top: 16px; padding: 12px 20px; background: var(--text); color: var(--bg); text-decoration: none; font: 400 12px/1 var(--mono); letter-spacing: 0.12em; transition: background 0.2s; }
+.drop-go:hover { background: var(--ice); }
+@media (max-width: 520px) {
+  .drop-body { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; }
+  .drop-title { font-size: 22px; }
+  .drop-count { font-size: 20px; }
+}
+
 /* latest */
 .latest-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
 .latest-title { font-weight: 500; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em; }

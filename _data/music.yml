@@ -19,7 +19,19 @@
 # (sped up, slowed) shown as small links under the track.
 # To add a platform, add it to `platforms`: it becomes a link on the page and a sameAs in the
 # structured data.
+#
+# `upcoming` is the next song, before it's out: a box at the top of the page with its cover, a
+# countdown to midnight on `date` in the visitor's own time zone (when the stores release it) and a
+# button to `link`, the HyperFollow page (pre-save before, listen after). On the day it says "out
+# now"; 7 days later the box goes away on its own. For the next song, replace the block; delete it
+# for none. `cover` is a copy in music/ (DistroKid's own links are signed and may change).
 artist: jjulio
+upcoming:
+  title: I'll try
+  credit: feat. s0lemn
+  date: 2026-12-17
+  link: https://distrokid.com/hyperfollow/jjulio/ill-try-feat-s0lemn
+  cover: /music/ill-try.jpg
 tags: [detroit, trap, hyperpop, alt]
 spotify_id: 4BfPXv7KeLlZQK8wCaSkl4
 about: ""
