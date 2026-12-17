@@ -44,6 +44,17 @@ Things waiting on a decision or on Juan, so they aren't lost:
   beef (LM_XB405) from the keyless datamart, then MyMarketNews reports (terminal markets, eggs, grain).
   CLAUDE.md, "A new USDA board", is the checklist.
 
+## 2026-12-17 — A second order sticker
+
+`scripts/shop-order-sticker.py` draws the next envelope sticker, the same size and printer rules as the "you pulled a
+hit" one (1 x 1.5 in, sixteen to a 4x6 label, 203 dpi, Anton at 14 dots or more) with what that one missed: the shop's
+name on top; "Scan for deals & more" (the store's own deal on `/shop/thanks/`) in place of a coupon that can end, and
+never beside the rating ask; and "Problem? Message me first" instead of "I'll make it right". Its QR code is the short
+`HTTPS://JUANTORRESMI.GITHUB.IO/T/` (new redirect stub to `/shop/thanks/`, uppercase for QR's alphanumeric mode):
+version 2 at 4 dots a module, against version 4 at 3 dots before. In a decoding test on the printer's own dots it read
+in all six conditions (clean, ink spread, blur, both, a small photo, an 8° tilt); the old code failed both blurred
+ones. Both sticker scripts now render through Playwright and Edge, since Edge's own `--screenshot` stopped writing files.
+
 ## 2026-12-16 — A pre-save box on the music page
 
 `/music/` shows the next song before it's out: its cover, a countdown to midnight on the release day

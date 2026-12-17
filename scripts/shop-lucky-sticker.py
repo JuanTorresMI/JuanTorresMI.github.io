@@ -169,9 +169,15 @@ def render(html):
     with open(path, "w", encoding="utf-8") as f:
         f.write(html)
     shot = os.path.join(OUT, "lucky-sticker-4x.png")
-    subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=4",
-                    f"--window-size={W},{H}", "--virtual-time-budget=6000", f"--screenshot={shot}",
-                    "file:///" + path.replace("\\", "/")], check=True, capture_output=True)
+    # Playwright driving the installed Edge (Dec 17, 2026: Edge's own --screenshot stopped writing a file).
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(channel="msedge")
+        pg = b.new_page(viewport={"width": W, "height": H}, device_scale_factor=4)
+        pg.goto("file:///" + path.replace("\\", "/"))
+        pg.evaluate("document.fonts.ready")
+        pg.screenshot(path=shot)
+        b.close()
     big = Image.open(shot).convert("L").crop((0, 0, W * 4, H * 4))
     os.remove(shot)
     # Down to the printer's dots, then pure black and white.
