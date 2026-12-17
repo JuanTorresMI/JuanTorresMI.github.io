@@ -44,6 +44,15 @@ Things waiting on a decision or on Juan, so they aren't lost:
   beef (LM_XB405) from the keyless datamart, then MyMarketNews reports (terminal markets, eggs, grain).
   CLAUDE.md, "A new USDA board", is the checklist.
 
+## 2026-12-16 — A pre-save box on the music page
+
+`/music/` shows the next song before it's out: its cover, a countdown to midnight on the release day
+in the visitor's own time zone, and a button to the HyperFollow page ("pre-save on spotify", then
+"listen now"). It says "out now" on the day and hides itself a week later. The song is `upcoming` in
+`_data/music.yml`; first up, "I'll try" (feat. s0lemn), Dec 17. A Spotify pre-save built into the page
+itself would need Spotify sign-in, stored tokens and Spotify's approval for more than a few users;
+HyperFollow already does that part.
+
 ## 2026-12-07 — The shop coupon is gone
 
 SHOPJULIO (10% off $10 or more) was ended on eBay, and `shop_coupon` in `_config.yml` is empty, so `/shop/thanks/` and

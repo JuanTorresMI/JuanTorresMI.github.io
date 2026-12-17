@@ -3,6 +3,29 @@
    (worker/src/music.js). Anything that fails leaves the page as the site built it. Everything
    from outside is written with textContent, never as HTML. */
 (() => {
+  /* ---------------- the next song ---------------- */
+  // Stores release at midnight where the listener is, so the countdown runs to the visitor's own
+  // midnight. The page was built on a UTC clock, so this sets the box both ways, not just forward.
+  const drop = document.getElementById("drop");
+  if (drop) {
+    const [y, mo, d] = drop.dataset.date.split("-").map(Number);
+    const at = new Date(y, mo - 1, d).getTime(), end = new Date(y, mo - 1, d + 7).getTime();
+    const label = document.getElementById("drop-label"), count = document.getElementById("drop-count"), go = document.getElementById("drop-go");
+    const pad = (n) => String(n).padStart(2, "0");
+    let timer = 0;
+    const tick = () => {
+      const now = Date.now();
+      if (now >= end) { drop.hidden = true; clearInterval(timer); return; }
+      if (now >= at) { label.textContent = "out now"; go.textContent = "listen now"; count.hidden = true; clearInterval(timer); return; }
+      label.textContent = drop.dataset.soon; go.textContent = "pre-save on spotify";
+      const s = Math.floor((at - now) / 1000), days = Math.floor(s / 86400);
+      count.textContent = (days ? days + "d " : "") + pad(Math.floor(s / 3600) % 24) + ":" + pad(Math.floor(s / 60) % 60) + ":" + pad(s % 60);
+      count.hidden = false;
+    };
+    tick();
+    if (!drop.hidden && Date.now() < at) timer = setInterval(tick, 1000);
+  }
+
   const main = document.querySelector("main[data-worker]");
   const base = main && main.dataset.worker ? main.dataset.worker.replace(/\/+$/, "") + "/music" : null;
   if (!base) return;
