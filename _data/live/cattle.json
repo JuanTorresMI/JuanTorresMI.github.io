@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:54:24+00:00",
+ "generated": "2026-12-18T21:19:20+00:00",
  "latest_week": "2026-12-14",
  "week": "week of Dec 7, 2026",
  "week_es": "semana del 7 dic 2026",
@@ -7,9 +7,9 @@
  "week_end": "Dec 13, 2026",
  "week_start_es": "7 dic 2026",
  "week_end_es": "13 dic 2026",
- "latest_day": "2026-12-17",
- "day": "Thu, Dec 17",
- "day_es": "jue 17 dic",
+ "latest_day": "2026-12-18",
+ "day": "Fri, Dec 18",
+ "day_es": "vie 18 dic",
  "first": "Dec 30, 2019",
  "first_es": "30 dic 2019",
  "first_iso": "2020-01-06",
@@ -20,13 +20,13 @@
   "dressed": "$332.61",
   "dressed_chg": "−$11.53",
   "head": "45,455",
-  "day_live": "$209.05",
-  "day_dressed": "$327.88",
-  "day": "Thu, Dec 17",
-  "day_es": "jue 17 dic"
+  "day_live": "$211.17",
+  "day_dressed": "$327.26",
+  "day": "Fri, Dec 18",
+  "day_es": "vie 18 dic"
  },
- "summary": "In the week of Dec 7 to Dec 13, 2026, packers paid $211.46 per hundredweight for live steers in the 5-area market (−$6.93 from the week before) and $332.61 for dressed steers, delivered (−$11.53). USDA counted 45,455 head of steers and heifers bought on negotiated cash deals that week. So far this week, the latest daily report (Thursday, December 17) has live steers at $209.05 and dressed at $327.88.",
- "summary_es": "En la semana del 7 dic al 13 dic 2026, los empacadores pagaron $211.46 por quintal (cwt) por novillos en pie en el mercado de 5 áreas (−$6.93 frente a la semana anterior) y $332.61 por novillos en canal, entregados (−$11.53). El USDA contó 45,455 cabezas de novillos y vaquillas compradas en tratos negociados de contado esa semana. En lo que va de esta semana, el último reporte diario (jueves 17 de diciembre) tiene los novillos en pie a $209.05 y en canal a $327.88.",
+ "summary": "In the week of Dec 7 to Dec 13, 2026, packers paid $211.46 per hundredweight for live steers in the 5-area market (−$6.93 from the week before) and $332.61 for dressed steers, delivered (−$11.53). USDA counted 45,455 head of steers and heifers bought on negotiated cash deals that week. So far this week, the latest daily report (Friday, December 18) has live steers at $211.17 and dressed at $327.26.",
+ "summary_es": "En la semana del 7 dic al 13 dic 2026, los empacadores pagaron $211.46 por quintal (cwt) por novillos en pie en el mercado de 5 áreas (−$6.93 frente a la semana anterior) y $332.61 por novillos en canal, entregados (−$11.53). El USDA contó 45,455 cabezas de novillos y vaquillas compradas en tratos negociados de contado esa semana. En lo que va de esta semana, el último reporte diario (viernes 18 de diciembre) tiene los novillos en pie a $211.17 y en canal a $327.26.",
  "steer_live": {
   "current": true,
   "iso": "2026-12-14",
@@ -231,6 +231,15 @@
  },
  "days": [
   {
+   "day": "Fri, Dec 18",
+   "day_es": "vie 18 dic",
+   "live": "$211.17",
+   "live_head": "7,098",
+   "dressed": "$327.26",
+   "dressed_head": "4,659",
+   "head": "19,475"
+  },
+  {
    "day": "Thu, Dec 17",
    "day_es": "jue 17 dic",
    "live": "$209.05",
@@ -310,15 +319,6 @@
    "dressed": "$341.82",
    "dressed_head": "2,210",
    "head": "7,306"
-  },
-  {
-   "day": "Thu, Dec 3",
-   "day_es": "jue 3 dic",
-   "live": "$218.15",
-   "live_head": "11,074",
-   "dressed": "$345.14",
-   "dressed_head": "11,587",
-   "head": "35,121"
   }
  ],
  "regions": [
@@ -1031,8 +1031,8 @@
    "file": "fed-cattle-5-area-daily.csv",
    "label": "The 5-area daily report, every business day since 2020",
    "label_es": "El reporte diario de 5 áreas, cada día hábil desde 2020",
-   "rows": "33,301",
-   "kb": "2,274"
+   "rows": "33,329",
+   "kb": "2,276"
   }
  ],
  "tool": {
