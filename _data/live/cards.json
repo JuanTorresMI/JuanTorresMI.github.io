@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T21:19:21.209Z",
- "checked": "Dec 18, 2026",
+ "updated": "2026-12-19T11:48:53.603Z",
+ "checked": "Dec 19, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
   "score": "28",
@@ -10,10 +10,10 @@
  },
  "stats": {
   "cards": "792",
-  "listed": "724",
-  "listed_all": "3,817",
-  "sold": "56",
-  "revenue": "$395",
+  "listed": "723",
+  "listed_all": "3,816",
+  "sold": "57",
+  "revenue": "$397",
   "profit": "$96",
   "margin": "24%",
   "days": "28 days",
@@ -22,8 +22,8 @@
  "months": [
   {
    "month": "Dec 2026",
-   "sales": "29",
-   "revenue": "$198",
+   "sales": "30",
+   "revenue": "$199",
    "profit": "$62"
   },
   {
@@ -2251,20 +2251,6 @@
    "price": "$0.61",
    "listed": "Nov 6, 2026",
    "ebay": "https://www.ebay.com/itm/800970730306"
-  },
-  {
-   "id": 700,
-   "name": "2023 Panini Prizm UFC #9 Aljamain Sterling",
-   "player": "Aljamain Sterling",
-   "set": "2023 Panini Prizm UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/700.webp",
-   "price": "$0.61",
-   "listed": "Nov 6, 2026",
-   "ebay": "https://www.ebay.com/itm/800970730410"
   },
   {
    "id": 2629,
@@ -10179,6 +10165,21 @@
  ],
  "sold": [
   {
+   "id": 700,
+   "name": "2023 Panini Prizm UFC #9 Aljamain Sterling",
+   "player": "Aljamain Sterling",
+   "set": "2023 Panini Prizm UFC",
+   "parallel": "",
+   "serial": "",
+   "rookie": false,
+   "auto": false,
+   "photo": "/mma-cards/photos/700.webp",
+   "price": "$1.01",
+   "month": "Dec 2026",
+   "days": "56 days",
+   "where": "eBay"
+  },
+  {
    "id": 3472,
    "name": "Uros Medic 2026 Champions Collection UFC Red Ink On Card Auto PSA Certified",
    "player": "Uros Medic",
@@ -10762,53 +10763,62 @@
    "month": "Nov 2026",
    "days": "25 days",
    "where": "CollX"
-  },
-  {
-   "id": 704,
-   "name": "2026 Topps Chrome UFC #93 Ian Machado Garry, Refractor",
-   "player": "Ian Machado Garry",
-   "set": "2026 Topps Chrome UFC",
-   "parallel": "Refractor",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/704.webp",
-   "price": "$19.00",
-   "month": "Nov 2026",
-   "days": "14 days",
-   "where": "CollX"
   }
  ],
  "scanner": {
   "calls": "4,100",
-  "asks": "79,447",
-  "finds": "527",
+  "asks": "81,307",
+  "finds": "526",
   "bought": "3",
   "under": "54%",
   "kinds": [
    {
     "what": "underpriced against other listings",
-    "n": "271"
+    "n": "270"
    },
    {
     "what": "lead",
-    "n": "185"
+    "n": "191"
    },
    {
     "what": "unpriced",
-    "n": "46"
+    "n": "42"
    },
    {
     "what": "a lot cheap per card",
-    "n": "13"
+    "n": "12"
    },
    {
     "what": "under the max for its search",
-    "n": "12"
+    "n": "11"
    }
   ]
  },
  "finds": [
+  {
+   "found": "Dec 5, 2026",
+   "title": "2026 Leaf Metal Max Holloway Gold Auto 1/1 UFC 671",
+   "image": "https://i.ebayimg.com/images/g/FGUAAeSwsmVrE4mc/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$73.99",
+   "worth": "$143.89",
+   "under": "49%",
+   "lot": null,
+   "basis": "est. from 2 asks for this card, 3 asks for similar cards · confidence 3 of 5",
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Dec 5, 2026",
+   "title": "Topps 2025 Stadium Club UFC Autographs BCA-ANS Amanda Nunes Auto Insert",
+   "image": "https://i.ebayimg.com/images/g/ki4AAeSwrSFrE4CS/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$24.00",
+   "worth": "$37.69",
+   "under": "36%",
+   "lot": null,
+   "basis": "est. from 1 ask for this card, 1 sale of similar cards, 8 asks for similar cards · confidence 3 of 5",
+   "buying": "Best Offer"
+  },
   {
    "found": "Dec 4, 2026",
    "title": "Topps 2025 Stadium Club UFC Islam Makhachev Special Forces Green /50 #SF-17",
@@ -10979,6 +10989,18 @@
   },
   {
    "found": "Dec 1, 2026",
+   "title": "2023 Panini Prizm UFC - Prizm #116 Rinat Fakhretdinov Red 25 /199 (RC). C17386",
+   "image": "https://i.ebayimg.com/images/g/B1wAAeSwVZNrDu2K/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$7.50",
+   "worth": "$18.80",
+   "under": "60%",
+   "lot": null,
+   "basis": "est. from 3 asks for this card, 4 asks for similar cards · confidence 3 of 5",
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Dec 1, 2026",
    "title": "Topps UFC 2026 Royalty Collection Esteban Ribovics RA-ER Auto /99",
    "image": "https://i.ebayimg.com/images/g/bGkAAeSw7gZrDlTk/s-l225.jpg",
    "how": "the any-UFC sweep",
@@ -10999,6 +11021,18 @@
    "under": "52%",
    "lot": null,
    "basis": "est. from 2 asks for this card, 1 sale of similar cards · confidence 2 of 5",
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Dec 1, 2026",
+   "title": "Topps 2025 Stadium Club UFC Diego Lopes Lone Star Signatures Auto /25 LSS-DL",
+   "image": "https://i.ebayimg.com/images/g/rlEAAeSwag5rDgRp/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$129.00",
+   "worth": "$218.74",
+   "under": "41%",
+   "lot": null,
+   "basis": "est. from 4 asks for this card, 4 asks for similar cards · confidence 3 of 5",
    "buying": "Best Offer"
   },
   {
@@ -11119,54 +11153,6 @@
    "under": "40%",
    "lot": null,
    "basis": "est. from 3 asks for this card, 3 asks for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 28, 2026",
-   "title": "Topps 2026 Knockout UFC Rose Namajunas Tier 1 Dual Relic Auto TOA-RN /299",
-   "image": "https://i.ebayimg.com/images/g/7noAAeSwLf5rCjFj/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$19.00",
-   "worth": "$29.25",
-   "under": "35%",
-   "lot": null,
-   "basis": "est. from 3 asks for this card, 9 asks for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 27, 2026",
-   "title": "Carlos Prates Topps 2026 Stadium Club UFC The Aftermath Insert Red Parallel SP",
-   "image": "https://i.ebayimg.com/images/g/XTMAAeSweIZrCalG/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$12.00",
-   "worth": "$33.51",
-   "under": "64%",
-   "lot": null,
-   "basis": "est. from 1 sale of similar cards, 14 asks for similar cards · confidence 2 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 27, 2026",
-   "title": "2024 Topps Chrome UFC Chrome Veteran Autographs Maycee Barber #CVA-MBA Auto",
-   "image": "https://i.ebayimg.com/images/g/aYoAAeSwLjJrCO47/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$11.00",
-   "worth": "$21.47",
-   "under": "49%",
-   "lot": null,
-   "basis": "est. from 1 ask for this card, 1 sale of similar cards, your price for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Nov 26, 2026",
-   "title": "2021 Panini Select UFC - Premier Level Khamzat Chimaev Red Disco Prizm /199 (RC)",
-   "image": "https://i.ebayimg.com/images/g/HPgAAeSwI2xrCJyE/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$16.85",
-   "worth": "$30.59",
-   "under": "45%",
-   "lot": null,
-   "basis": "est. from 6 asks for this card, 13 asks for similar cards · confidence 3 of 5",
    "buying": "Best Offer"
   }
  ]
