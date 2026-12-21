@@ -359,6 +359,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-10-05,2026-09-28,2026-10-04,eastern-cornbelt,cash,all,dressed_delivered,total,163,64,960,960,960,353,353,353
 2026-10-12,2026-10-05,2026-10-11,eastern-cornbelt,cash,all,dressed_delivered,total,34,61.40,903,903,903,353,353,353
 2026-12-07,2026-11-30,2026-12-06,eastern-cornbelt,cash,all,dressed_delivered,total,76,64,928,928,928,345,345,345
+2026-12-21,2026-12-14,2026-12-20,eastern-cornbelt,cash,all,dressed_delivered,total,35,62,992,992,992,325,325,325
 2020-01-06,2019-12-30,2020-01-05,eastern-cornbelt,cash,all,dressed_fob,total,295,63.70,832,960,894,195,197,195.99
 2020-01-13,2020-01-06,2020-01-12,eastern-cornbelt,cash,all,dressed_fob,total,253,63.50,857,921,870,196,197,196.29
 2020-01-20,2020-01-13,2020-01-19,eastern-cornbelt,cash,all,dressed_fob,total,394,62.90,857,928,898,195,197,195.91
@@ -669,6 +670,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-23,2026-11-16,2026-11-22,eastern-cornbelt,cash,all,dressed_fob,total,33,63.50,1016,1016,1016,340,340,340
 2026-11-30,2026-11-23,2026-11-29,eastern-cornbelt,cash,all,dressed_fob,total,205,63.90,984,992,991,343,344,343.17
 2026-12-14,2026-12-07,2026-12-13,eastern-cornbelt,cash,all,dressed_fob,total,34,63.50,984,984,984,327,327,327
+2026-12-21,2026-12-14,2026-12-20,eastern-cornbelt,cash,all,dressed_fob,total,57,64,1008,1008,1008,323,323,323
 2020-01-06,2019-12-30,2020-01-05,eastern-cornbelt,cash,all,live_delivered,total,1109,63,1225,1550,1424,118,126.50,124.72
 2020-01-13,2020-01-06,2020-01-12,eastern-cornbelt,cash,all,live_delivered,total,607,62.90,1275,1550,1430,120,128,125.85
 2020-01-20,2020-01-13,2020-01-19,eastern-cornbelt,cash,all,live_delivered,total,305,63.10,1250,1525,1367,120,127,125.06
@@ -1383,6 +1385,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,eastern-cornbelt,cash,all,live_fob,total,1322,63.20,1250,1650,1513,211,222,219.38
 2026-12-07,2026-11-30,2026-12-06,eastern-cornbelt,cash,all,live_fob,total,1433,63,1200,1550,1426,209,223,218.15
 2026-12-14,2026-12-07,2026-12-13,eastern-cornbelt,cash,all,live_fob,total,885,63.40,1250,1650,1439,205,214,210.05
+2026-12-21,2026-12-14,2026-12-20,eastern-cornbelt,cash,all,live_fob,total,1175,63.20,1325,1650,1516,200,210,206.40
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,all,dressed_delivered,total,23823,,738,1024,891,193,200,198.74
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,all,dressed_delivered,total,21366,,713,1027,915,196,200,199.67
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,all,dressed_delivered,total,20349,,729,1037,910,197,200,198.92
@@ -1746,6 +1749,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,all,dressed_delivered,total,14488,,806,1108,1007,340,355,349.26
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,all,dressed_delivered,total,20957,,819,1113,1020,335,355,344.07
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,all,dressed_delivered,total,19480,,824,1138,1022,325,340,332.60
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,all,dressed_delivered,total,16586,,797,1148,1022,324,330,327.76
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,all,dressed_fob,total,521,,828,997,953,197,198,197.40
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,all,dressed_fob,total,1343,,914,1003,955,197,199,198.35
 2020-01-27,2020-01-20,2020-01-26,five-area,cash,all,dressed_fob,total,919,,810,977,918,197,199,198.43
@@ -2097,6 +2101,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,all,dressed_fob,total,3700,,887,1080,1037,345,348,346.96
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,all,dressed_fob,total,3376,,857,1080,1036,342,348,346.78
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,all,dressed_fob,total,1837,,869,1083,1011,325,344,331.77
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,all,dressed_fob,total,1447,,976,1080,1059,315,328,326.99
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,all,live_delivered,total,2316,,1275,1537,1412,122,127.50,125.19
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,all,live_delivered,total,3177,,1225,1500,1381,123,127,126.31
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,all,live_delivered,total,2995,,1275,1550,1437,121,127,125.49
@@ -2460,6 +2465,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,all,live_delivered,total,476,,1325,1600,1454,219,222,221.13
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,all,live_delivered,total,233,,1250,1675,1536,214.25,227,219.49
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,all,live_delivered,total,196,,1450,1625,1499,211,212,211.51
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,all,live_delivered,total,816,,1350,1675,1589,208,214,210.82
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,all,live_fob,total,43546,,1180,1650,1427,121,127,124.14
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,all,live_fob,total,32036,,1140,1650,1421,122,127,124.39
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,all,live_fob,total,49797,,1125,1635,1395,121,127,124.01
@@ -2823,6 +2829,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,all,live_fob,total,21523,,1250,1750,1545,215,224,221.74
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,all,live_fob,total,36811,,1250,1785,1550,210,222,218.52
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,all,live_fob,total,23942,,1220,1825,1534,206,216,211.74
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,all,live_fob,total,25371,,1250,1785,1565,205,214,210.11
 2022-09-12,2022-09-05,2022-09-11,five-area,cash,heifer,dressed_delivered,0to35,66,,896,896,896,227,227,227
 2020-02-17,2020-02-10,2020-02-16,five-area,cash,heifer,dressed_delivered,35to65,44,,733,733,733,190,190,190
 2020-05-25,2020-05-18,2020-05-24,five-area,cash,heifer,dressed_delivered,35to65,154,,760,760,760,180,180,180
@@ -3135,6 +3142,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-16,2026-11-09,2026-11-15,five-area,cash,heifer,dressed_delivered,65to80,135,,832,832,832,338,338,338
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,dressed_delivered,65to80,198,,882,928,896,348,348,348
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,heifer,dressed_delivered,65to80,40,,896,896,896,335,335,335
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,dressed_delivered,65to80,80,,914,914,914,325,325,325
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,heifer,dressed_delivered,over80,5700,,769,914,825,195,200,198.89
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,heifer,dressed_delivered,over80,4113,,713,986,842,197,200,199.72
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,heifer,dressed_delivered,over80,4012,,729,915,840,198,200,198.57
@@ -3498,6 +3506,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,dressed_delivered,over80,2871,,857,1056,916,345,355,348.84
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,heifer,dressed_delivered,over80,4035,,819,1024,918,340,348,343.75
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,heifer,dressed_delivered,over80,4187,,835,1016,937,330,335,332.97
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,dressed_delivered,over80,3338,,856,1072,957,325,330,327.69
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,heifer,dressed_delivered,total,7597,,754,914,824,195,200,198.90
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,heifer,dressed_delivered,total,4791,,713,986,837,197,200,199.76
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,heifer,dressed_delivered,total,4283,,729,915,840,198,200,198.60
@@ -3861,6 +3870,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,dressed_delivered,total,3069,,857,1056,915,345,355,348.79
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,heifer,dressed_delivered,total,4035,,819,1024,918,340,348,343.75
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,heifer,dressed_delivered,total,4227,,835,1016,937,330,335,332.99
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,dressed_delivered,total,3418,,856,1072,956,325,330,327.63
 2020-05-04,2020-04-27,2020-05-03,five-area,cash,heifer,dressed_fob,65to80,36,,791,791,791,150,150,150
 2021-05-10,2021-05-03,2021-05-09,five-area,cash,heifer,dressed_fob,65to80,128,,794,794,794,186,186,186
 2021-05-24,2021-05-17,2021-05-23,five-area,cash,heifer,dressed_fob,65to80,457,,745,762,753,189,189,189
@@ -4727,6 +4737,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-10-26,2026-10-19,2026-10-25,five-area,cash,heifer,live_delivered,over80,35,,1325,1325,1325,226,226,226
 2026-11-23,2026-11-16,2026-11-22,five-area,cash,heifer,live_delivered,over80,76,,1300,1350,1325,216,216.50,216.25
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,live_delivered,over80,157,,1325,1400,1370,219,222,220.79
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,live_delivered,over80,78,,1450,1480,1467,209,209,209
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,heifer,live_delivered,total,1188,,1350,1400,1378,125,127,125.07
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,heifer,live_delivered,total,1747,,1225,1375,1327,123,127,126.06
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,heifer,live_delivered,total,1084,,1350,1400,1365,124.50,126.10,124.85
@@ -5060,6 +5071,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-10-26,2026-10-19,2026-10-25,five-area,cash,heifer,live_delivered,total,35,,1325,1325,1325,226,226,226
 2026-11-23,2026-11-16,2026-11-22,five-area,cash,heifer,live_delivered,total,76,,1300,1350,1325,216,216.50,216.25
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,live_delivered,total,157,,1325,1400,1370,219,222,220.79
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,live_delivered,total,78,,1450,1480,1467,209,209,209
 2020-02-10,2020-02-03,2020-02-09,five-area,cash,heifer,live_fob,0to35,305,,1250,1250,1250,121,121,121
 2021-02-08,2021-02-01,2021-02-07,five-area,cash,heifer,live_fob,0to35,212,,1300,1300,1300,114,114,114
 2021-11-22,2021-11-15,2021-11-21,five-area,cash,heifer,live_fob,0to35,151,,1300,1300,1300,133,133,133
@@ -5715,6 +5727,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,live_fob,65to80,632,,1320,1425,1365,224,224,224
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,heifer,live_fob,65to80,1855,,1250,1480,1363,220,220,220
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,heifer,live_fob,65to80,1114,,1300,1460,1338,215,216,215.88
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,live_fob,65to80,884,,1275,1438,1359,214,214,214
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,heifer,live_fob,over80,9120,,1180,1500,1348,122,125,124.03
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,heifer,live_fob,over80,3145,,1250,1475,1330,124,126,124.51
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,heifer,live_fob,over80,8071,,1200,1475,1336,122,127,124.08
@@ -6078,6 +6091,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,live_fob,over80,4952,,1250,1575,1415,220,224,222.03
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,heifer,live_fob,over80,8665,,1285,1600,1423,215,222,218.62
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,heifer,live_fob,over80,6466,,1300,1560,1425,208,216,211.94
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,live_fob,over80,6886,,1275,1675,1458,205,214,209.57
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,heifer,live_fob,total,11542,,1180,1500,1334,122,125,124.01
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,heifer,live_fob,total,6450,,1140,1520,1301,124,126,124.36
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,heifer,live_fob,total,13761,,1125,1475,1299,122,127,124.03
@@ -6441,6 +6455,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,heifer,live_fob,total,5624,,1250,1575,1409,220,224,222.24
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,heifer,live_fob,total,10520,,1250,1600,1412,215,222,218.86
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,heifer,live_fob,total,7637,,1220,1560,1411,208,216,212.54
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,heifer,live_fob,total,7770,,1275,1675,1447,205,214,210.08
 2020-06-08,2020-06-01,2020-06-07,five-area,cash,mixed,dressed_delivered,0to35,242,,908,908,908,178,178,178
 2022-01-24,2022-01-17,2022-01-23,five-area,cash,mixed,dressed_delivered,0to35,40,,778,778,778,218,218,218
 2023-03-20,2023-03-13,2023-03-19,five-area,cash,mixed,dressed_delivered,0to35,30,,879,879,879,264,264,264
@@ -6477,6 +6492,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-04-20,2026-04-13,2026-04-19,five-area,cash,mixed,dressed_delivered,35to65,90,,788,788,788,388,388,388
 2026-10-05,2026-09-28,2026-10-04,five-area,cash,mixed,dressed_delivered,35to65,47,,939,939,939,345,345,345
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,dressed_delivered,35to65,49,,875,875,875,348,348,348
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,dressed_delivered,35to65,170,,797,797,797,328,328,328
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,dressed_delivered,65to80,633,,775,905,842,198,200,199.27
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,dressed_delivered,65to80,96,,826,862,854,200,200,200
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,dressed_delivered,65to80,878,,790,924,880,198,200,199
@@ -6795,6 +6811,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-23,2026-11-16,2026-11-22,five-area,cash,mixed,dressed_delivered,65to80,312,,866,992,899,345,345,345
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,dressed_delivered,65to80,83,,928,928,928,348,348,348
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,dressed_delivered,65to80,73,,824,824,824,340,340,340
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,dressed_delivered,65to80,67,,984,984,984,328,328,328
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,dressed_delivered,over80,2561,,738,980,870,193,200,198.88
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,dressed_delivered,over80,2338,,759,1000,858,197,200,199.05
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,dressed_delivered,over80,3312,,763,967,856,197,200,198.93
@@ -7158,6 +7175,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,dressed_delivered,over80,1338,,864,1024,943,340,355,349.06
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,dressed_delivered,over80,1548,,896,1072,973,340,355,344.18
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,dressed_delivered,over80,2241,,851,1056,971,330,336.50,331.52
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,dressed_delivered,over80,1294,,908,1087,1005,324,328,327.88
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,dressed_delivered,total,3194,,738,980,864,193,200,198.95
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,dressed_delivered,total,2474,,759,1000,858,197,200,199.10
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,dressed_delivered,total,4190,,763,967,861,197,200,198.94
@@ -7521,6 +7539,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,dressed_delivered,total,1470,,864,1024,940,340,355,348.96
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,dressed_delivered,total,1548,,896,1072,973,340,355,344.18
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,dressed_delivered,total,2314,,824,1056,967,330,340,331.79
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,dressed_delivered,total,1531,,797,1087,981,324,328,327.90
 2021-07-05,2021-06-28,2021-07-04,five-area,cash,mixed,dressed_fob,0to35,204,,851,984,916,200,200,200
 2025-11-10,2025-11-03,2025-11-09,five-area,cash,mixed,dressed_fob,35to65,29,,912,912,912,358,358,358
 2025-12-08,2025-12-01,2025-12-07,five-area,cash,mixed,dressed_fob,35to65,75,,853,853,853,340,340,340
@@ -7721,6 +7740,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-23,2026-11-16,2026-11-22,five-area,cash,mixed,dressed_fob,over80,108,,870,900,889,335,340,336.76
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,dressed_fob,over80,298,,953,984,977,342,348,346.87
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,dressed_fob,over80,79,,899,1016,992,335,340,336.01
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,dressed_fob,over80,80,,976,1008,992,315,315,315
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,dressed_fob,total,12,,828,828,828,198,198,198
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,dressed_fob,total,70,,921,921,921,197,197,197
 2020-01-27,2020-01-20,2020-01-26,five-area,cash,mixed,dressed_fob,total,218,,810,977,893,197,199,197.80
@@ -7909,6 +7929,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-23,2026-11-16,2026-11-22,five-area,cash,mixed,dressed_fob,total,108,,870,900,889,335,340,336.76
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,dressed_fob,total,298,,953,984,977,342,348,346.87
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,dressed_fob,total,95,,869,1016,972,335,340,336.68
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,dressed_fob,total,80,,976,1008,992,315,315,315
 2020-05-18,2020-05-11,2020-05-17,five-area,cash,mixed,live_delivered,35to65,78,,1300,1300,1300,120,120,120
 2020-06-01,2020-05-25,2020-05-31,five-area,cash,mixed,live_delivered,35to65,80,,1300,1300,1300,120,120,120
 2020-06-08,2020-06-01,2020-06-07,five-area,cash,mixed,live_delivered,35to65,74,,1325,1450,1388,114,114,114
@@ -8367,6 +8388,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,live_delivered,over80,282,,1375,1600,1485,220,222,221.34
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,live_delivered,over80,128,,1250,1600,1483,218,220,219.24
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,live_delivered,over80,158,,1450,1525,1468,211.50,212,211.63
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,live_delivered,over80,151,,1350,1525,1461,208,214,209.97
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,live_delivered,total,184,,1275,1425,1348,123,126,124.35
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,live_delivered,total,237,,1300,1475,1364,125,127,126.26
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,live_delivered,total,146,,1275,1450,1362,121,126,124.38
@@ -8725,6 +8747,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,live_delivered,total,282,,1375,1600,1485,220,222,221.34
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,live_delivered,total,128,,1250,1600,1483,218,220,219.24
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,live_delivered,total,158,,1450,1525,1468,211.50,212,211.63
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,live_delivered,total,151,,1350,1525,1461,208,214,209.97
 2020-01-27,2020-01-20,2020-01-26,five-area,cash,mixed,live_fob,0to35,50,,1115,1115,1115,124,124,124
 2021-04-05,2021-03-29,2021-04-04,five-area,cash,mixed,live_fob,0to35,59,,1350,1350,1350,117,117,117
 2022-03-14,2022-03-07,2022-03-13,five-area,cash,mixed,live_fob,0to35,45,,1210,1210,1210,137,137,137
@@ -9031,6 +9054,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-16,2026-11-09,2026-11-15,five-area,cash,mixed,live_fob,35to65,171,,1425,1425,1425,218,218,218
 2026-11-23,2026-11-16,2026-11-22,five-area,cash,mixed,live_fob,35to65,105,,1425,1425,1425,222,222,222
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,live_fob,35to65,168,,1225,1600,1407,215,216,215.53
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,live_fob,35to65,67,,1575,1575,1575,212,212,212
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,live_fob,65to80,2187,,1225,1450,1316,124,124,124
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,live_fob,65to80,2804,,1145,1395,1280,124,126,124.03
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,live_fob,65to80,4723,,1210,1520,1342,123,124,123.75
@@ -9382,6 +9406,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,live_fob,65to80,74,,1275,1450,1391,218,224,221.97
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,live_fob,65to80,320,,1350,1600,1447,218,220,219.40
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,live_fob,65to80,356,,1300,1520,1426,216,216,216
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,live_fob,65to80,496,,1360,1528,1428,212,214,213.75
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,live_fob,over80,4134,,1230,1550,1349,121,126,124.13
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,live_fob,over80,1913,,1250,1525,1401,122,126,124.12
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,live_fob,over80,3298,,1230,1500,1363,121,126,124.11
@@ -9745,6 +9770,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,live_fob,over80,2085,,1325,1675,1509,215,224,220.68
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,live_fob,over80,3858,,1310,1650,1503,210,222,218.29
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,live_fob,over80,1656,,1300,1650,1468,206,216,209.06
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,live_fob,over80,2527,,1375,1650,1547,205,214,209.24
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,mixed,live_fob,total,6706,,1185,1550,1336,121,126,124.08
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,mixed,live_fob,total,4879,,1145,1525,1326,122,126,124.06
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,mixed,live_fob,total,9490,,1150,1520,1339,121,126,123.92
@@ -10108,6 +10134,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,mixed,live_fob,total,2159,,1275,1675,1505,215,224,220.73
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,mixed,live_fob,total,4178,,1310,1650,1499,210,222,218.37
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,mixed,live_fob,total,2180,,1225,1650,1457,206,216,210.69
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,mixed,live_fob,total,3090,,1360,1650,1529,205,214,210.03
 2020-05-11,2020-05-04,2020-05-10,five-area,cash,steer,dressed_delivered,0to35,80,,829,829,829,170,170,170
 2020-06-01,2020-05-25,2020-05-31,five-area,cash,steer,dressed_delivered,0to35,38,,924,924,924,185,185,185
 2020-06-15,2020-06-08,2020-06-14,five-area,cash,steer,dressed_delivered,0to35,40,,937,937,937,166,166,166
@@ -10563,6 +10590,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,dressed_delivered,65to80,198,,938,993,981,348,348,348
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,dressed_delivered,65to80,171,,995,1097,1066,341,343,341.60
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,dressed_delivered,65to80,554,,1016,1030,1023,332,335,334.39
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,dressed_delivered,65to80,50,,992,992,992,328,328,328
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,steer,dressed_delivered,over80,9469,,818,1024,948,195,200,198.70
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,steer,dressed_delivered,over80,10872,,806,1027,956,196,200,199.67
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,steer,dressed_delivered,over80,10735,,809,1037,957,198,200,199.05
@@ -10926,6 +10954,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,dressed_delivered,over80,9751,,806,1108,1047,345,355,349.47
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,dressed_delivered,over80,15203,,921,1113,1051,335,355,344.17
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,dressed_delivered,over80,12385,,835,1138,1062,325,335,332.53
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,dressed_delivered,over80,11587,,800,1148,1048,325,330,327.77
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,steer,dressed_delivered,total,13032,,818,1024,937,193,200,198.60
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,steer,dressed_delivered,total,14101,,806,1027,951,196,200,199.74
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,steer,dressed_delivered,total,11876,,809,1037,953,198,200,199.04
@@ -11289,6 +11318,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,dressed_delivered,total,9949,,806,1108,1046,345,355,349.44
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,dressed_delivered,total,15374,,921,1113,1051,335,355,344.14
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,dressed_delivered,total,12939,,835,1138,1060,325,335,332.61
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,dressed_delivered,total,11637,,800,1148,1047,325,330,327.77
 2020-08-24,2020-08-17,2020-08-23,five-area,cash,steer,dressed_fob,0to35,36,,896,896,896,168,168,168
 2026-04-06,2026-03-30,2026-04-05,five-area,cash,steer,dressed_fob,35to65,138,,895,946,921,380,389,384.43
 2021-01-11,2021-01-04,2021-01-10,five-area,cash,steer,dressed_fob,65to80,35,,854,854,854,173,173,173
@@ -11653,6 +11683,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,dressed_fob,over80,2864,,979,1080,1064,345,348,346.94
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,dressed_fob,over80,2925,,889,1080,1050,342,348,346.87
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,dressed_fob,over80,1474,,953,1083,1030,325,344,331.76
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,dressed_fob,over80,1367,,1016,1080,1062,324,328,327.69
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,steer,dressed_fob,total,361,,968,997,984,197,198,197.55
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,steer,dressed_fob,total,1273,,914,1003,957,197,199,198.42
 2020-01-27,2020-01-20,2020-01-26,five-area,cash,steer,dressed_fob,total,539,,889,969,941,198,199,198.51
@@ -11997,6 +12028,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,dressed_fob,total,2864,,979,1080,1064,345,348,346.94
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,dressed_fob,total,2925,,889,1080,1050,342,348,346.87
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,dressed_fob,total,1474,,953,1083,1030,325,344,331.76
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,dressed_fob,total,1367,,1016,1080,1062,324,328,327.69
 2020-05-04,2020-04-27,2020-05-03,five-area,cash,steer,live_delivered,35to65,246,,1250,1300,1266,95,95,95
 2020-05-11,2020-05-04,2020-05-10,five-area,cash,steer,live_delivered,35to65,260,,1375,1375,1375,95,95,95
 2020-05-25,2020-05-18,2020-05-24,five-area,cash,steer,live_delivered,35to65,80,,1300,1300,1300,115,115,115
@@ -12502,6 +12534,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,live_delivered,over80,37,,1575,1575,1575,221,221,221
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,live_delivered,over80,105,,1550,1675,1601,214.25,227,219.80
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,live_delivered,over80,38,,1625,1625,1625,211,211,211
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,live_delivered,over80,587,,1550,1675,1639,208,212,211.28
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,steer,live_delivered,total,944,,1300,1537,1467,122,127.50,125.50
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,steer,live_delivered,total,1193,,1325,1500,1463,125.50,127,126.68
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,steer,live_delivered,total,1765,,1300,1550,1487,123,127,125.98
@@ -12860,6 +12893,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,live_delivered,total,37,,1575,1575,1575,221,221,221
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,live_delivered,total,105,,1550,1675,1601,214.25,227,219.80
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,live_delivered,total,38,,1625,1625,1625,211,211,211
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,live_delivered,total,587,,1550,1675,1639,208,212,211.28
 2020-02-03,2020-01-27,2020-02-02,five-area,cash,steer,live_fob,0to35,43,,1300,1300,1300,122,122,122
 2020-03-16,2020-03-09,2020-03-15,five-area,cash,steer,live_fob,0to35,36,,1275,1275,1275,106,106,106
 2020-05-25,2020-05-18,2020-05-24,five-area,cash,steer,live_fob,0to35,287,,1150,1150,1150,120,120,120
@@ -13589,6 +13623,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,live_fob,65to80,1686,,1375,1700,1539,224,224,224
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,live_fob,65to80,1919,,1350,1675,1555,220,220,220
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,live_fob,65to80,1965,,1250,1675,1510,212,216,215.20
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,live_fob,65to80,2825,,1300,1730,1591,208,214,213.77
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,steer,live_fob,over80,18131,,1350,1625,1499,122,127,124.27
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,steer,live_fob,over80,10631,,1325,1650,1525,123,127,124.92
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,steer,live_fob,over80,15183,,1336,1635,1502,122.50,126.50,124.06
@@ -13952,6 +13987,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,live_fob,over80,11755,,1400,1750,1614,220,224,221.31
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,live_fob,over80,20014,,1350,1785,1634,212,222,218.22
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,live_fob,over80,11726,,1400,1825,1634,206,216,210.67
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,live_fob,over80,11686,,1250,1785,1648,205,214,209.27
 2020-01-06,2019-12-30,2020-01-05,five-area,cash,steer,live_fob,total,25298,,1250,1650,1494,122,127,124.21
 2020-01-13,2020-01-06,2020-01-12,five-area,cash,steer,live_fob,total,20707,,1250,1650,1481,123,127,124.47
 2020-01-20,2020-01-13,2020-01-19,five-area,cash,steer,live_fob,total,26546,,1220,1635,1465,122.50,126.50,124.03
@@ -14315,6 +14351,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,five-area,cash,steer,live_fob,total,13740,,1375,1750,1606,220,224,221.70
 2026-12-07,2026-11-30,2026-12-06,five-area,cash,steer,live_fob,total,22113,,1350,1785,1625,212,222,218.39
 2026-12-14,2026-12-07,2026-12-13,five-area,cash,steer,live_fob,total,14125,,1250,1825,1612,206,216,211.46
+2026-12-21,2026-12-14,2026-12-20,five-area,cash,steer,live_fob,total,14511,,1250,1785,1637,205,214,210.15
 2020-01-06,2019-12-30,2020-01-05,kansas,cash,all,dressed_delivered,total,264,63.20,891,925,915,199,199,199
 2020-01-13,2020-01-06,2020-01-12,kansas,cash,all,dressed_delivered,total,634,63.60,800,1027,938,199,200,199.68
 2020-01-20,2020-01-13,2020-01-19,kansas,cash,all,dressed_delivered,total,251,63.40,896,1011,951,198,199,198.60
@@ -28258,6 +28295,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,all,dressed_delivered,total,10697,63.60,806,1088,993,345,355,348.76
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,all,dressed_delivered,total,11696,64.30,878,1105,1008,335,355,344.53
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,all,dressed_delivered,total,11957,64,834,1137,1014,325,335,332.71
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,all,dressed_delivered,total,12536,64,796,1118,1016,325,330,327.72
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,all,dressed_fob,total,509,63.50,889,997,956,197,198,197.39
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,all,dressed_fob,total,905,62.90,914,1003,951,199,199,199
 2020-01-27,2020-01-20,2020-01-26,nebraska,cash,all,dressed_fob,total,692,62.90,841,977,928,198,199,198.73
@@ -28560,6 +28598,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,all,dressed_fob,total,1225,64,887,1064,1006,345,348,347.33
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,all,dressed_fob,total,1625,63.70,937,1062,1033,342,348,346.86
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,all,dressed_fob,total,1039,63.70,889,1040,1009,330,335,333
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,all,dressed_fob,total,1262,64.20,1016,1080,1064,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,all,live_delivered,total,1238,63,1380,1537,1403,124.50,125,124.97
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,all,live_delivered,total,998,63.20,1367,1478,1376,125.50,125.50,125.50
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,all,live_delivered,total,996,62.90,1360,1475,1378,124.50,124.50,124.50
@@ -29107,6 +29146,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,all,live_fob,total,7311,63,1350,1700,1545,220,222.50,221.90
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,all,live_fob,total,11008,63.30,1350,1750,1545,216,222,218.93
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,all,live_fob,total,7177,63.10,1350,1750,1550,208,212,211.54
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,all,live_fob,total,6116,63.50,1250,1785,1603,205,210,208.69
 2020-02-03,2020-01-27,2020-02-02,nebraska,cash,dairy,dressed_delivered,35to65,80,60,795,795,795,160,160,160
 2020-03-02,2020-02-24,2020-03-01,nebraska,cash,dairy,dressed_delivered,35to65,35,60,810,810,810,150,150,150
 2020-03-30,2020-03-23,2020-03-29,nebraska,cash,dairy,dressed_delivered,35to65,40,60,795,795,795,155,155,155
@@ -29351,6 +29391,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-02,2026-10-26,2026-11-01,nebraska,cash,dairy,dressed_delivered,over80,55,61,976,976,976,320,320,320
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,dairy,dressed_delivered,over80,40,60,870,870,870,330,330,330
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,dairy,dressed_delivered,over80,38,60,885,885,885,315,315,315
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,dairy,dressed_delivered,over80,76,60,900,900,900,310,310,310
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,dairy,dressed_delivered,total,85,59,811,811,811,164,165,164.47
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,dairy,dressed_delivered,total,204,59.10,781,822,808,164,173,168.25
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,dairy,dressed_delivered,total,80,59,811,811,811,165,165,165
@@ -29560,6 +29601,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-16,2026-11-09,2026-11-15,nebraska,cash,dairy,dressed_delivered,total,38,60,870,870,870,320,320,320
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,dairy,dressed_delivered,total,40,60,870,870,870,330,330,330
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,dairy,dressed_delivered,total,38,60,885,885,885,315,315,315
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,dairy,dressed_delivered,total,76,60,900,900,900,310,310,310
 2020-01-27,2020-01-20,2020-01-26,nebraska,cash,dairy,dressed_fob,over80,48,58.50,848,848,848,150,150,150
 2020-02-03,2020-01-27,2020-02-02,nebraska,cash,dairy,dressed_fob,over80,32,59.50,862,862,863,153,153,153
 2020-02-17,2020-02-10,2020-02-16,nebraska,cash,dairy,dressed_fob,over80,33,58,841,841,841,155,155,155
@@ -29903,6 +29945,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-16,2026-11-09,2026-11-15,nebraska,cash,heifer,dressed_delivered,65to80,135,64,832,832,832,338,338,338
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,heifer,dressed_delivered,65to80,198,63.30,882,928,896,348,348,348
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,heifer,dressed_delivered,65to80,40,64,896,896,896,335,335,335
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,heifer,dressed_delivered,65to80,80,63,913,913,914,325,325,325
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,heifer,dressed_delivered,over80,3741,62.40,768,913,824,198,200,199.23
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,heifer,dressed_delivered,over80,1888,62.60,713,942,865,200,200,200
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,heifer,dressed_delivered,over80,1186,62.60,728,904,841,198,200,199.07
@@ -30266,6 +30309,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,heifer,dressed_delivered,over80,2513,63.70,873,1024,916,345,355,349.05
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,heifer,dressed_delivered,over80,2552,64.20,878,1024,927,341,348,344.35
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,heifer,dressed_delivered,over80,2897,64,837,994,938,330,335,332.84
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,heifer,dressed_delivered,over80,3069,64.20,855,1072,957,325,328,327.49
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,heifer,dressed_delivered,total,5638,62.50,754,913,823,198,200,199.13
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,heifer,dressed_delivered,total,2566,62.50,713,942,851,200,200,200
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,heifer,dressed_delivered,total,1457,62.60,728,904,839,198,200,199.06
@@ -30629,6 +30673,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,heifer,dressed_delivered,total,2711,63.70,873,1024,914,345,355,348.98
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,heifer,dressed_delivered,total,2552,64.20,878,1024,927,341,348,344.35
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,heifer,dressed_delivered,total,2937,64,837,994,938,330,335,332.87
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,heifer,dressed_delivered,total,3149,64.10,855,1072,956,325,328,327.43
 2020-05-04,2020-04-27,2020-05-03,nebraska,cash,heifer,dressed_fob,65to80,36,62,790,790,791,150,150,150
 2025-06-09,2025-06-02,2025-06-08,nebraska,cash,heifer,dressed_fob,65to80,223,63,850,850,851,384,384,384
 2025-09-15,2025-09-08,2025-09-14,nebraska,cash,heifer,dressed_fob,65to80,264,64,800,848,822,378,378,378
@@ -31759,6 +31804,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,heifer,live_fob,over80,1024,62.90,1350,1400,1394,220,222.50,221.78
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,heifer,live_fob,over80,3817,63.10,1350,1550,1442,216,222,218.60
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,heifer,live_fob,over80,2918,62.90,1350,1550,1436,208,212,211.83
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,heifer,live_fob,over80,1075,63.90,1400,1625,1491,205,210,208.39
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,heifer,live_fob,total,3433,62.70,1270,1430,1351,122,124,123.83
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,heifer,live_fob,total,662,62.50,1275,1425,1358,124,124,124
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,heifer,live_fob,total,3098,62.90,1300,1475,1380,122,124,123.79
@@ -32122,6 +32168,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,heifer,live_fob,total,1024,62.90,1350,1400,1394,220,222.50,221.78
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,heifer,live_fob,total,3817,63.10,1350,1550,1442,216,222,218.60
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,heifer,live_fob,total,2918,62.90,1350,1550,1436,208,212,211.83
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,heifer,live_fob,total,1075,63.90,1400,1625,1491,205,210,208.39
 2026-10-19,2026-10-12,2026-10-18,nebraska,cash,mixed,dressed_delivered,0to35,45,63,850,850,851,350,350,350
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,mixed,dressed_delivered,35to65,40,63.20,856,856,856,200,200,200
 2020-05-18,2020-05-11,2020-05-17,nebraska,cash,mixed,dressed_delivered,35to65,44,62.50,768,768,769,190,190,190
@@ -32147,6 +32194,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-04-20,2026-04-13,2026-04-19,nebraska,cash,mixed,dressed_delivered,35to65,90,63,787,787,788,388,388,388
 2026-10-05,2026-09-28,2026-10-04,nebraska,cash,mixed,dressed_delivered,35to65,47,65.50,938,938,939,345,345,345
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,mixed,dressed_delivered,35to65,49,62.50,875,875,875,348,348,348
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,mixed,dressed_delivered,35to65,170,63.50,796,796,797,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,mixed,dressed_delivered,65to80,633,62.30,775,904,842,198,200,199.27
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,mixed,dressed_delivered,65to80,35,62,852,852,853,200,200,200
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,mixed,dressed_delivered,65to80,803,62.50,790,924,881,198,200,199.05
@@ -32448,6 +32496,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-09,2026-11-02,2026-11-08,nebraska,cash,mixed,dressed_delivered,65to80,69,62.80,909,909,910,335,335,335
 2026-11-23,2026-11-16,2026-11-22,nebraska,cash,mixed,dressed_delivered,65to80,312,63,866,992,899,345,345,345
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,mixed,dressed_delivered,65to80,83,64,928,928,928,348,348,348
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,mixed,dressed_delivered,65to80,67,64.50,983,983,984,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,mixed,dressed_delivered,over80,1544,62.50,790,976,881,198,200,199.54
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,mixed,dressed_delivered,over80,1015,62.70,759,910,862,199,200,199.93
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,mixed,dressed_delivered,over80,1111,63,762,967,857,198,200,199.22
@@ -32809,6 +32858,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,mixed,dressed_delivered,over80,1093,63.30,882,1023,943,348,355,349.43
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,mixed,dressed_delivered,over80,957,64.20,896,1072,980,341,355,345.20
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,mixed,dressed_delivered,over80,1532,63.90,913,1056,1000,330,335,331.78
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,mixed,dressed_delivered,over80,841,63.70,923,1063,1007,325,328,327.87
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,mixed,dressed_delivered,total,2177,62.40,775,976,870,198,200,199.46
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,mixed,dressed_delivered,total,1090,62.70,759,910,861,199,200,199.93
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,mixed,dressed_delivered,total,1914,62.80,762,967,867,198,200,199.15
@@ -33172,6 +33222,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,mixed,dressed_delivered,total,1225,63.30,875,1023,939,348,355,349.27
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,mixed,dressed_delivered,total,957,64.20,896,1072,980,341,355,345.20
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,mixed,dressed_delivered,total,1532,63.90,913,1056,1000,330,335,331.78
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,mixed,dressed_delivered,total,1078,63.70,796,1063,973,325,328,327.90
 2021-07-05,2021-06-28,2021-07-04,nebraska,cash,mixed,dressed_fob,0to35,136,63.30,850,984,917,200,200,200
 2025-11-10,2025-11-03,2025-11-09,nebraska,cash,mixed,dressed_fob,35to65,29,64,912,912,912,358,358,358
 2025-12-08,2025-12-01,2025-12-07,nebraska,cash,mixed,dressed_fob,35to65,75,64,853,853,853,340,340,340
@@ -33926,6 +33977,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,mixed,live_fob,over80,867,63.40,1500,1650,1560,220,222,221.44
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,mixed,live_fob,over80,963,63.70,1450,1600,1538,218,220,219.15
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,mixed,live_fob,over80,40,63.50,1575,1575,1575,208,208,208
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,mixed,live_fob,over80,890,63.10,1450,1650,1531,205,210,208.14
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,mixed,live_fob,total,445,62.40,1230,1500,1390,123,124,123.83
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,mixed,live_fob,total,734,62.80,1250,1500,1339,122,124,123.88
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,mixed,live_fob,total,1621,62.90,1230,1450,1337,124,124,124
@@ -34286,6 +34338,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,mixed,live_fob,total,867,63.40,1500,1650,1560,220,222,221.44
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,mixed,live_fob,total,963,63.70,1450,1600,1538,218,220,219.15
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,mixed,live_fob,total,40,63.50,1575,1575,1575,208,208,208
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,mixed,live_fob,total,890,63.10,1450,1650,1531,205,210,208.14
 2022-05-16,2022-05-09,2022-05-15,nebraska,cash,mixed_cow,dressed_delivered,35to65,161,60,900,900,900,220,220,220
 2022-10-03,2022-09-26,2022-10-02,nebraska,cash,mixed_cow,dressed_delivered,65to80,42,60,900,900,900,223,223,223
 2023-07-24,2023-07-17,2023-07-23,nebraska,cash,mixed_cow,dressed_delivered,over80,26,64,888,888,888,291,291,291
@@ -34735,6 +34788,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,dressed_delivered,65to80,198,63.80,937,993,981,348,348,348
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,dressed_delivered,65to80,171,64.60,994,1096,1066,341,343,341.60
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,dressed_delivered,65to80,554,63.50,1016,1030,1023,332,335,334.39
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,dressed_delivered,65to80,50,64,992,992,992,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,steer,dressed_delivered,over80,5979,62.40,818,1024,942,198,200,199
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,steer,dressed_delivered,over80,6452,63,806,1024,956,199,200,199.91
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,steer,dressed_delivered,over80,7073,63,891,1024,966,198,200,199.24
@@ -35098,6 +35152,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,dressed_delivered,over80,6563,63.60,806,1088,1036,345,355,348.59
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,dressed_delivered,over80,8016,64.40,920,1105,1036,335,348,344.58
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,dressed_delivered,over80,6934,64.10,834,1137,1048,325,335,332.71
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,dressed_delivered,over80,8259,64,800,1118,1045,325,330,327.81
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,steer,dressed_delivered,total,9098,62.40,818,1024,931,193,200,198.77
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,steer,dressed_delivered,total,9383,62.90,806,1024,948,199,200,199.94
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,steer,dressed_delivered,total,8039,62.90,838,1024,960,198,200,199.21
@@ -35461,6 +35516,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,dressed_delivered,total,6761,63.60,806,1088,1034,345,355,348.57
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,dressed_delivered,total,8187,64.40,920,1105,1037,335,348,344.51
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,dressed_delivered,total,7488,64.10,834,1137,1046,325,335,332.84
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,dressed_delivered,total,8309,64,800,1118,1044,325,330,327.81
 2021-01-11,2021-01-04,2021-01-10,nebraska,cash,steer,dressed_fob,65to80,35,61,854,854,854,173,173,173
 2023-03-06,2023-02-27,2023-03-05,nebraska,cash,steer,dressed_fob,65to80,1224,62,945,945,946,267,267,267
 2024-11-18,2024-11-11,2024-11-17,nebraska,cash,steer,dressed_fob,65to80,120,62,992,992,992,288,288,288
@@ -35755,6 +35811,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,dressed_fob,over80,910,64.10,978,1064,1036,348,348,348
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,dressed_fob,over80,1395,63.70,937,1062,1042,342,348,346.68
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,dressed_fob,over80,896,63.70,953,1040,1019,330,335,332.68
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,dressed_fob,over80,1262,64.20,1016,1080,1064,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,steer,dressed_fob,total,361,63.50,968,997,984,197,198,197.55
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,steer,dressed_fob,total,905,62.90,914,1003,951,199,199,199
 2020-01-27,2020-01-20,2020-01-26,nebraska,cash,steer,dressed_fob,total,463,62.70,889,968,939,198,199,198.59
@@ -36040,6 +36097,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,dressed_fob,total,910,64.10,978,1064,1036,348,348,348
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,dressed_fob,total,1395,63.70,937,1062,1042,342,348,346.68
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,dressed_fob,total,896,63.70,953,1040,1019,330,335,332.68
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,dressed_fob,total,1262,64.20,1016,1080,1064,328,328,328
 2023-06-26,2023-06-19,2023-06-25,nebraska,cash,steer,live_delivered,35to65,351,63.10,1370,1370,1370,181,181,181
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,steer,live_delivered,65to80,156,63.60,1475,1475,1475,124.50,124.50,124.50
 2020-01-27,2020-01-20,2020-01-26,nebraska,cash,steer,live_delivered,65to80,312,62.70,1489,1489,1489,124.50,124.50,124.50
@@ -37010,6 +37068,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,live_fob,over80,5420,62.90,1400,1700,1571,220,222.50,222
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,live_fob,over80,6228,63.30,1450,1750,1609,218,220,219.10
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,live_fob,over80,4153,63.30,1435,1750,1629,208,212,211.37
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,live_fob,over80,4151,63.40,1250,1785,1648,205,210,208.89
 2020-01-06,2019-12-30,2020-01-05,nebraska,cash,steer,live_fob,total,7206,62.50,1350,1600,1517,122,124.50,123.86
 2020-01-13,2020-01-06,2020-01-12,nebraska,cash,steer,live_fob,total,3243,62.20,1375,1600,1550,124,125,124.08
 2020-01-20,2020-01-13,2020-01-19,nebraska,cash,steer,live_fob,total,6890,62.80,1365,1620,1486,123.50,124,123.98
@@ -37373,6 +37432,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,cash,steer,live_fob,total,5420,62.90,1400,1700,1571,220,222.50,222
 2026-12-07,2026-11-30,2026-12-06,nebraska,cash,steer,live_fob,total,6228,63.30,1450,1750,1609,218,220,219.10
 2026-12-14,2026-12-07,2026-12-13,nebraska,cash,steer,live_fob,total,4219,63.30,1435,1750,1629,208,212,211.38
+2026-12-21,2026-12-14,2026-12-20,nebraska,cash,steer,live_fob,total,4151,63.40,1250,1785,1648,205,210,208.89
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,all,dressed_delivered,total,3859,62.50,750,1024,874,198,200,199.09
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,all,dressed_delivered,total,2681,62.30,759,967,846,196,200,199.88
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,all,dressed_delivered,total,2322,62.90,788,960,863,197,200,198.97
@@ -37736,6 +37796,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,all,dressed_delivered,total,3468,63.90,787,1015,905,345,348,347.26
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,all,dressed_delivered,total,4935,63.90,764,1056,957,335,348,343.15
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,all,dressed_delivered,total,4263,64.40,837,1121,988,330,335,334.17
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,all,dressed_delivered,total,2631,63.80,814,1056,922,325,330,328.04
 2020-04-13,2020-04-06,2020-04-12,nebraska,grid,all,dressed_fob,total,40,62.30,809,809,810,168,168,168
 2020-05-11,2020-05-04,2020-05-10,nebraska,grid,all,dressed_fob,total,3098,64,802,939,873,153,181.50,179.23
 2020-08-03,2020-07-27,2020-08-02,nebraska,grid,all,dressed_fob,total,40,63.40,938,938,938,160,160,160
@@ -38085,6 +38146,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-08-17,2026-08-10,2026-08-16,nebraska,grid,all,live_fob,total,140,64,1650,1650,1650,225,225,225
 2026-09-14,2026-09-07,2026-09-13,nebraska,grid,all,live_fob,total,687,64.90,1325,1625,1557,222,224,223.64
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,all,live_fob,total,1328,64.10,1650,1725,1701,210,212,211.50
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,all,live_fob,total,1102,63.60,1425,1650,1604,208,210,208.52
 2020-02-03,2020-01-27,2020-02-02,nebraska,grid,dairy,dressed_delivered,0to35,35,59.50,847,847,848,155,155,155
 2022-04-18,2022-04-11,2022-04-17,nebraska,grid,dairy,dressed_delivered,0to35,70,58,841,841,841,208,208,208
 2022-10-31,2022-10-24,2022-10-30,nebraska,grid,dairy,dressed_delivered,0to35,35,59.50,862,862,863,225,225,225
@@ -38911,6 +38973,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-10-05,2026-09-28,2026-10-04,nebraska,grid,heifer,dressed_delivered,65to80,225,64.60,846,846,846,345,345,345
 2026-10-26,2026-10-19,2026-10-25,nebraska,grid,heifer,dressed_delivered,65to80,203,64.30,906,906,907,355,355,355
 2026-11-02,2026-10-26,2026-11-01,nebraska,grid,heifer,dressed_delivered,65to80,272,64.70,892,988,905,352,352,352
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,heifer,dressed_delivered,65to80,228,63.50,838,838,838,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,heifer,dressed_delivered,over80,1180,62.70,813,942,860,198,200,199.04
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,heifer,dressed_delivered,over80,1012,62.40,761,882,829,199,200,199.98
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,heifer,dressed_delivered,over80,1480,62.90,790,903,851,199,199,199
@@ -39269,6 +39332,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,heifer,dressed_delivered,over80,2216,64.20,787,1000,892,345,348,347.67
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,heifer,dressed_delivered,over80,1869,63.70,764,944,896,335,343,342.41
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,heifer,dressed_delivered,over80,1522,64.10,874,975,926,332,335,334.75
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,heifer,dressed_delivered,over80,1813,63.90,814,983,908,328,330,328.25
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,heifer,dressed_delivered,total,1988,62.70,813,942,851,198,200,199.02
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,heifer,dressed_delivered,total,1085,62.40,761,882,826,199,200,199.98
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,heifer,dressed_delivered,total,1626,62.90,790,903,848,199,199,199
@@ -39628,6 +39692,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,heifer,dressed_delivered,total,2216,64.20,787,1000,892,345,348,347.67
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,heifer,dressed_delivered,total,1869,63.70,764,944,896,335,343,342.41
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,heifer,dressed_delivered,total,1522,64.10,874,975,926,332,335,334.75
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,heifer,dressed_delivered,total,2041,63.90,814,983,900,328,330,328.22
 2020-04-13,2020-04-06,2020-04-12,nebraska,grid,heifer,dressed_fob,over80,40,62.30,809,809,810,168,168,168
 2020-05-11,2020-05-04,2020-05-10,nebraska,grid,heifer,dressed_fob,over80,1647,64.10,802,937,853,153,181.50,177.47
 2020-08-10,2020-08-03,2020-08-09,nebraska,grid,heifer,dressed_fob,over80,149,63.20,862,862,863,163,163,163
@@ -39846,6 +39911,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-06-29,2026-06-22,2026-06-28,nebraska,grid,heifer,live_fob,over80,43,63.50,1350,1350,1350,260,260,260
 2026-07-06,2026-06-29,2026-07-05,nebraska,grid,heifer,live_fob,over80,40,64,1400,1400,1400,256,256,256
 2026-09-14,2026-09-07,2026-09-13,nebraska,grid,heifer,live_fob,over80,256,64.20,1325,1550,1461,222,224,223.04
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,heifer,live_fob,over80,152,63.50,1425,1425,1425,208,208,208
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,heifer,live_fob,total,60,62.60,1425,1425,1425,124,124,124
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,heifer,live_fob,total,238,63.10,1380,1400,1389,124,124,124
 2020-01-27,2020-01-20,2020-01-26,nebraska,grid,heifer,live_fob,total,82,63.10,1380,1380,1380,124,124,124
@@ -39993,6 +40059,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-06-29,2026-06-22,2026-06-28,nebraska,grid,heifer,live_fob,total,43,63.50,1350,1350,1350,260,260,260
 2026-07-06,2026-06-29,2026-07-05,nebraska,grid,heifer,live_fob,total,40,64,1400,1400,1400,256,256,256
 2026-09-14,2026-09-07,2026-09-13,nebraska,grid,heifer,live_fob,total,256,64.20,1325,1550,1461,222,224,223.04
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,heifer,live_fob,total,152,63.50,1425,1425,1425,208,208,208
 2021-03-08,2021-03-01,2021-03-07,nebraska,grid,mixed,dressed_delivered,0to35,64,64,854,854,854,180,180,180
 2022-07-18,2022-07-11,2022-07-17,nebraska,grid,mixed,dressed_delivered,0to35,114,64.50,838,838,838,230,230,230
 2020-02-10,2020-02-03,2020-02-09,nebraska,grid,mixed,dressed_delivered,35to65,12,60.50,877,877,877,193,193,193
@@ -40631,6 +40698,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,mixed,dressed_delivered,over80,516,63.60,840,1015,932,345,348,347.60
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,mixed,dressed_delivered,over80,883,63.90,859,1004,945,341,348,343.19
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,mixed,dressed_delivered,over80,501,64,837,983,955,330,335,333.40
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,mixed,dressed_delivered,over80,300,63.30,928,1056,1014,325,328,326.43
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,mixed,dressed_delivered,total,851,61.90,750,930,855,198,200,199.60
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,mixed,dressed_delivered,total,744,62.50,759,904,816,196,200,199.69
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,mixed,dressed_delivered,total,178,62.60,794,867,843,197,199,198.51
@@ -40993,6 +41061,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,mixed,dressed_delivered,total,516,63.60,840,1015,932,345,348,347.60
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,mixed,dressed_delivered,total,883,63.90,859,1004,945,341,348,343.19
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,mixed,dressed_delivered,total,561,63.90,837,983,957,330,335,333.25
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,mixed,dressed_delivered,total,300,63.30,928,1056,1014,325,328,326.43
 2020-05-11,2020-05-04,2020-05-10,nebraska,grid,mixed,dressed_fob,over80,194,63.70,834,882,856,181.50,181.50,181.50
 2020-12-07,2020-11-30,2020-12-06,nebraska,grid,mixed,dressed_fob,over80,150,63,882,882,882,175,175,175
 2021-05-10,2021-05-03,2021-05-09,nebraska,grid,mixed,dressed_fob,over80,120,63,863,863,863,189,189,189
@@ -41346,6 +41415,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,mixed_cow,dressed_delivered,0to35,74,60,900,900,900,325,325,325
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,mixed_cow,dressed_delivered,0to35,70,60,900,900,900,330,330,330
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,mixed_cow,dressed_delivered,0to35,70,60,960,960,960,325,325,325
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,mixed_cow,dressed_delivered,0to35,70,60,960,960,960,310,310,310
 2022-04-18,2022-04-11,2022-04-17,nebraska,grid,mixed_cow,dressed_delivered,35to65,130,60,870,870,870,228,228,228
 2022-08-22,2022-08-15,2022-08-21,nebraska,grid,mixed_cow,dressed_delivered,35to65,90,58,797,899,834,228,228,228
 2022-08-29,2022-08-22,2022-08-28,nebraska,grid,mixed_cow,dressed_delivered,35to65,70,58,812,870,840,230,230,230
@@ -41543,6 +41613,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,mixed_cow,dressed_delivered,total,74,60,900,900,900,325,325,325
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,mixed_cow,dressed_delivered,total,70,60,900,900,900,330,330,330
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,mixed_cow,dressed_delivered,total,70,60,960,960,960,325,325,325
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,mixed_cow,dressed_delivered,total,70,60,960,960,960,310,310,310
 2023-03-06,2023-02-27,2023-03-05,nebraska,grid,mixed_cow,dressed_fob,35to65,32,60,900,900,900,236,236,236
 2023-12-04,2023-11-27,2023-12-03,nebraska,grid,mixed_cow,dressed_fob,65to80,33,58.50,877,877,878,267,267,267
 2023-04-10,2023-04-03,2023-04-09,nebraska,grid,mixed_cow,dressed_fob,over80,38,60,870,870,870,246,246,246
@@ -41852,6 +41923,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-08-31,2026-08-24,2026-08-30,nebraska,grid,steer,dressed_delivered,65to80,77,64,960,960,960,345,345,345
 2026-10-12,2026-10-05,2026-10-11,nebraska,grid,steer,dressed_delivered,65to80,318,64.50,1013,1023,1017,345,345,345
 2026-10-26,2026-10-19,2026-10-25,nebraska,grid,steer,dressed_delivered,65to80,138,65.20,1030,1030,1030,355,355,355
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,steer,dressed_delivered,65to80,68,62,976,976,977,328,328,328
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,steer,dressed_delivered,over80,711,62.10,854,976,915,198,199,198.94
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,steer,dressed_delivered,over80,664,62.10,806,967,902,199,200,199.90
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,steer,dressed_delivered,over80,518,63.10,788,960,917,199,200,199.05
@@ -42215,6 +42287,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,steer,dressed_delivered,over80,736,63.20,866,967,926,345,348,345.78
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,steer,dressed_delivered,over80,2183,64,896,1056,1014,341,348,343.78
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,steer,dressed_delivered,over80,2180,64.80,942,1121,1038,330,335,333.99
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,steer,dressed_delivered,over80,222,63.90,920,1024,983,328,330,328.59
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,steer,dressed_delivered,total,1020,62.50,799,1024,933,198,199,198.77
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,steer,dressed_delivered,total,852,62.20,806,967,896,199,200,199.92
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,steer,dressed_delivered,total,518,63.10,788,960,917,199,200,199.05
@@ -42578,6 +42651,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,nebraska,grid,steer,dressed_delivered,total,736,63.20,866,967,926,345,348,345.78
 2026-12-07,2026-11-30,2026-12-06,nebraska,grid,steer,dressed_delivered,total,2183,64,896,1056,1014,341,348,343.78
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,steer,dressed_delivered,total,2180,64.80,942,1121,1038,330,335,333.99
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,steer,dressed_delivered,total,290,63.40,920,1024,982,328,330,328.46
 2022-07-18,2022-07-11,2022-07-17,nebraska,grid,steer,dressed_fob,65to80,113,63,919,919,920,230,230,230
 2020-05-11,2020-05-04,2020-05-10,nebraska,grid,steer,dressed_fob,over80,1257,63.90,861,939,902,181.10,181.50,181.19
 2020-08-03,2020-07-27,2020-08-02,nebraska,grid,steer,dressed_fob,over80,40,63.40,938,938,938,160,160,160
@@ -42962,6 +43036,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-08-17,2026-08-10,2026-08-16,nebraska,grid,steer,live_fob,over80,140,64,1650,1650,1650,225,225,225
 2026-09-14,2026-09-07,2026-09-13,nebraska,grid,steer,live_fob,over80,431,65.30,1575,1625,1614,224,224,224
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,steer,live_fob,over80,1328,64.10,1650,1725,1701,210,212,211.50
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,steer,live_fob,over80,950,63.70,1600,1650,1633,208,210,208.60
 2020-01-06,2019-12-30,2020-01-05,nebraska,grid,steer,live_fob,total,124,62.40,1500,1500,1500,124,124,124
 2020-01-13,2020-01-06,2020-01-12,nebraska,grid,steer,live_fob,total,204,62.40,1500,1510,1504,124,124,124
 2020-01-20,2020-01-13,2020-01-19,nebraska,grid,steer,live_fob,total,129,63.50,1520,1520,1520,124,124,124
@@ -43191,6 +43266,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-08-17,2026-08-10,2026-08-16,nebraska,grid,steer,live_fob,total,140,64,1650,1650,1650,225,225,225
 2026-09-14,2026-09-07,2026-09-13,nebraska,grid,steer,live_fob,total,431,65.30,1575,1625,1614,224,224,224
 2026-12-14,2026-12-07,2026-12-13,nebraska,grid,steer,live_fob,total,1328,64.10,1650,1725,1701,210,212,211.50
+2026-12-21,2026-12-14,2026-12-20,nebraska,grid,steer,live_fob,total,950,63.70,1600,1650,1633,208,210,208.60
 2020-02-03,2020-01-27,2020-02-02,northeast,cash,all,dressed_delivered,total,15,62,930,930,930,194,194,194
 2020-03-02,2020-02-24,2020-03-01,northeast,cash,all,dressed_delivered,total,69,62,868,884,876,182,182,182
 2020-03-09,2020-03-02,2020-03-08,northeast,cash,all,dressed_delivered,total,68,62,868,884,876,185,185,185
@@ -44339,6 +44415,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,northeast,cash,all,live_fob,total,450,63.60,1375,1650,1498,206,220,216.06
 2026-12-07,2026-11-30,2026-12-06,northeast,cash,all,live_fob,total,838,63.30,1300,1625,1482,202,223,217.21
 2026-12-14,2026-12-07,2026-12-13,northeast,cash,all,live_fob,total,590,63.30,1325,1650,1492,206,215,210.63
+2026-12-21,2026-12-14,2026-12-20,northeast,cash,all,live_fob,total,493,63.40,1450,1625,1552,197,206,203.84
 2020-01-06,2019-12-30,2020-01-05,northern-plains,cash,all,dressed_delivered,total,5488,61.70,769,978,883,196,200,198.90
 2020-01-13,2020-01-06,2020-01-12,northern-plains,cash,all,dressed_delivered,total,4971,61.80,748,992,879,198,200,199.49
 2020-01-20,2020-01-13,2020-01-19,northern-plains,cash,all,dressed_delivered,total,5732,61.80,801,992,899,198,200,198.86
@@ -44702,6 +44779,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,northern-plains,cash,all,dressed_delivered,total,1333,62.40,889,1041,974,345,355,349.25
 2026-12-07,2026-11-30,2026-12-06,northern-plains,cash,all,dressed_delivered,total,1243,62.30,961,1059,985,341,345,343.84
 2026-12-14,2026-12-07,2026-12-13,northern-plains,cash,all,dressed_delivered,total,3408,62.30,906,1069,973,330,338,334.49
+2026-12-21,2026-12-14,2026-12-20,northern-plains,cash,all,dressed_delivered,total,1745,63.10,953,1136,1042,325,328,327.59
 2020-02-10,2020-02-03,2020-02-09,northern-plains,cash,all,dressed_fob,total,218,63.30,898,937,924,192,192.50,192.16
 2020-02-17,2020-02-10,2020-02-16,northern-plains,cash,all,dressed_fob,total,84,62.30,887,887,887,189,189,189
 2020-02-24,2020-02-17,2020-02-23,northern-plains,cash,all,dressed_fob,total,170,63.50,984,984,984,189,189,189
@@ -44897,6 +44975,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-02,2026-10-26,2026-11-01,northern-plains,cash,all,live_delivered,total,285,62.20,1325,1650,1599,221,225,224.37
 2026-11-23,2026-11-16,2026-11-22,northern-plains,cash,all,live_delivered,total,216,62,1600,1600,1600,216,216,216
 2026-12-07,2026-11-30,2026-12-06,northern-plains,cash,all,live_delivered,total,87,62,1600,1600,1600,220,220,220
+2026-12-21,2026-12-14,2026-12-20,northern-plains,cash,all,live_delivered,total,100,63.30,1800,1800,1800,195,195,195
 2020-01-06,2019-12-30,2020-01-05,northern-plains,cash,all,live_fob,total,2556,62.40,1295,1585,1440,121,125,123.49
 2020-01-13,2020-01-06,2020-01-12,northern-plains,cash,all,live_fob,total,4110,62.20,1335,1580,1426,122,126,124.12
 2020-01-20,2020-01-13,2020-01-19,northern-plains,cash,all,live_fob,total,2071,62.30,1325,1580,1452,121,124,122.40
@@ -45259,6 +45338,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,northern-plains,cash,all,live_fob,total,2791,62.90,1350,1725,1604,220,222,220.97
 2026-12-07,2026-11-30,2026-12-06,northern-plains,cash,all,live_fob,total,2727,62.80,1435,1750,1572,213,219,217.44
 2026-12-14,2026-12-07,2026-12-13,northern-plains,cash,all,live_fob,total,3915,63,1450,1740,1619,205,212,210.10
+2026-12-21,2026-12-14,2026-12-20,northern-plains,cash,all,live_fob,total,5223,63,1425,1775,1601,205,210,207.57
 2020-05-11,2020-05-04,2020-05-10,texas-oklahoma,cash,all,dressed_delivered,total,78,63.50,860,860,860,149,149,149
 2020-05-25,2020-05-18,2020-05-24,texas-oklahoma,cash,all,dressed_delivered,total,80,63.50,850,850,850,180,180,180
 2020-07-06,2020-06-29,2020-07-05,texas-oklahoma,cash,all,dressed_delivered,total,160,63.50,825,825,825,144,144,144
@@ -54834,6 +54914,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,western-cornbelt,cash,all,dressed_delivered,total,3856,63.70,857,1108,1048,340,355,350.57
 2026-12-07,2026-11-30,2026-12-06,western-cornbelt,cash,all,dressed_delivered,total,9299,64.30,819,1113,1034,335,355,343.49
 2026-12-14,2026-12-07,2026-12-13,western-cornbelt,cash,all,dressed_delivered,total,7338,64.30,835,1130,1038,328,335,332.29
+2026-12-21,2026-12-14,2026-12-20,western-cornbelt,cash,all,dressed_delivered,total,4121,64,908,1148,1043,324,330,327.87
 2020-01-06,2019-12-30,2020-01-05,western-cornbelt,cash,all,dressed_fob,total,12,62.50,828,828,828,198,198,198
 2020-01-20,2020-01-13,2020-01-19,western-cornbelt,cash,all,dressed_fob,total,438,63.30,921,977,965,197,197,197
 2020-01-27,2020-01-20,2020-01-26,western-cornbelt,cash,all,dressed_fob,total,227,61.90,810,953,889,197,198,197.51
@@ -55150,6 +55231,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,western-cornbelt,cash,all,dressed_fob,total,2438,63.70,950,1080,1053,345,348,346.75
 2026-12-07,2026-11-30,2026-12-06,western-cornbelt,cash,all,dressed_fob,total,1513,63.50,857,1080,1045,342,348,346.95
 2026-12-14,2026-12-07,2026-12-13,western-cornbelt,cash,all,dressed_fob,total,766,63.70,937,1083,1020,325,344,329.75
+2026-12-21,2026-12-14,2026-12-20,western-cornbelt,cash,all,dressed_fob,total,185,62.90,976,1048,1024,315,324,320.11
 2020-01-06,2019-12-30,2020-01-05,western-cornbelt,cash,all,live_delivered,total,1078,63.30,1275,1500,1422,122,127.50,125.44
 2020-01-13,2020-01-06,2020-01-12,western-cornbelt,cash,all,live_delivered,total,2179,63.10,1225,1500,1384,123,127,126.68
 2020-01-20,2020-01-13,2020-01-19,western-cornbelt,cash,all,live_delivered,total,1999,63,1275,1550,1466,121,127,125.98
@@ -55510,6 +55592,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,western-cornbelt,cash,all,live_delivered,total,406,63.30,1325,1575,1429,219,222,221.33
 2026-12-07,2026-11-30,2026-12-06,western-cornbelt,cash,all,live_delivered,total,233,63.20,1250,1675,1536,214.25,227,219.49
 2026-12-14,2026-12-07,2026-12-13,western-cornbelt,cash,all,live_delivered,total,196,63.40,1450,1625,1498,211,212,211.51
+2026-12-21,2026-12-14,2026-12-20,western-cornbelt,cash,all,live_delivered,total,792,63.90,1350,1675,1591,208,212,210.72
 2020-01-06,2019-12-30,2020-01-05,western-cornbelt,cash,all,live_fob,total,14124,63,1250,1575,1458,121,127,124.54
 2020-01-13,2020-01-06,2020-01-12,western-cornbelt,cash,all,live_fob,total,10317,63.10,1250,1600,1468,123,127,125.21
 2020-01-20,2020-01-13,2020-01-19,western-cornbelt,cash,all,live_fob,total,10221,63.10,1225,1600,1469,121,127,124.32
@@ -55873,6 +55956,7 @@ report_date,week_start,week_end,region,purchase,class,basis,grade,head,dress_pct
 2026-11-30,2026-11-23,2026-11-29,western-cornbelt,cash,all,live_fob,total,9331,63.30,1275,1750,1564,215,223,220.46
 2026-12-07,2026-11-30,2026-12-06,western-cornbelt,cash,all,live_fob,total,14647,63.40,1300,1785,1590,210,222,217.41
 2026-12-14,2026-12-07,2026-12-13,western-cornbelt,cash,all,live_fob,total,9688,63.50,1300,1825,1582,206,215,209.16
+2026-12-21,2026-12-14,2026-12-20,western-cornbelt,cash,all,live_fob,total,10750,63.70,1325,1775,1578,205,210,208.66
 2020-12-14,2020-12-07,2020-12-13,western-states,cash,all,dressed_delivered,total,40,62.50,938,938,938,174,174,174
 2021-01-18,2021-01-11,2021-01-17,western-states,cash,all,dressed_delivered,total,42,62,837,837,837,172,172,172
 2023-08-28,2023-08-21,2023-08-27,western-states,cash,all,dressed_delivered,total,37,62,806,806,806,285,285,285

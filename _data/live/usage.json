@@ -1,48 +1,48 @@
 {
  "ready": true,
- "generated": "2026-12-21T11:47:11.000Z",
- "checked": "Dec 21, 6 AM (Michigan time)",
+ "generated": "2026-12-21T20:47:11.000Z",
+ "checked": "Dec 21, 3 PM (Michigan time)",
  "today": "Dec 21, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "940",
-   "left": "99,060",
+   "used": "2,100",
+   "left": "97,900",
    "limit": "100,000 a day",
-   "pct": "0.9%",
-   "w": 0.9
+   "pct": "2.1%",
+   "w": 2.1
   },
   {
    "what": "Database rows read",
-   "used": "15,481,510",
+   "used": "27,436,180",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "310%",
+   "pct": "549%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "35,860",
-   "left": "64,140",
+   "used": "50,330",
+   "left": "49,670",
    "limit": "100,000 a day",
-   "pct": "36%",
-   "w": 35.9
+   "pct": "50%",
+   "w": 50.3
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "167 MB",
+   "used": "168 MB",
    "left": "4.8 GB",
    "limit": "5.0 GB",
-   "pct": "3.3%",
-   "w": 3.3
+   "pct": "3.4%",
+   "w": 3.4
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "179 ms",
-   "left": "over by 169 ms",
+   "used": "5.0 ms",
+   "left": "5.0 ms to spare",
    "limit": "10 ms a run",
-   "pct": "1793%",
-   "w": 100
+   "pct": "50%",
+   "w": 50.1
   },
   {
    "what": "CPU, the slowest 1% of runs",
@@ -56,11 +56,11 @@
  "days": [
   {
    "day": "Mon, Dec 21",
-   "requests": "940",
+   "requests": "2,100",
    "errors": "10",
-   "rows_read": "15,481,510",
-   "rows_written": "35,860",
-   "cpu50": "179 ms",
+   "rows_read": "27,436,180",
+   "rows_written": "50,330",
+   "cpu50": "5.0 ms",
    "cpu": "2633 ms"
   },
   {
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "940",
-  "requests_left": "99,060",
-  "rows_read": "15,481,510",
-  "rows_written": "35,860",
-  "size": "167 MB",
-  "cpu": "179 ms"
+  "requests": "2,100",
+  "requests_left": "97,900",
+  "rows_read": "27,436,180",
+  "rows_written": "50,330",
+  "size": "168 MB",
+  "cpu": "5.0 ms"
  },
  "errors_30": "40",
  "cpu_over": true,
