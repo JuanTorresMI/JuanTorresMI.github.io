@@ -1,36 +1,36 @@
 {
  "ready": true,
- "generated": "2026-12-20T17:47:11.000Z",
- "checked": "Dec 20, 12 PM (Michigan time)",
- "today": "Dec 20, 2026",
+ "generated": "2026-12-21T11:47:11.000Z",
+ "checked": "Dec 21, 6 AM (Michigan time)",
+ "today": "Dec 21, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "1,680",
-   "left": "98,320",
+   "used": "940",
+   "left": "99,060",
    "limit": "100,000 a day",
-   "pct": "1.7%",
-   "w": 1.7
+   "pct": "0.9%",
+   "w": 0.9
   },
   {
    "what": "Database rows read",
-   "used": "440,637,220",
+   "used": "15,481,510",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "8813%",
+   "pct": "310%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "46,950",
-   "left": "53,050",
+   "used": "35,860",
+   "left": "64,140",
    "limit": "100,000 a day",
-   "pct": "47%",
-   "w": 46.9
+   "pct": "36%",
+   "w": 35.9
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "166 MB",
+   "used": "167 MB",
    "left": "4.8 GB",
    "limit": "5.0 GB",
    "pct": "3.3%",
@@ -38,29 +38,38 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "26 ms",
-   "left": "over by 16 ms",
+   "used": "179 ms",
+   "left": "over by 169 ms",
    "limit": "10 ms a run",
-   "pct": "265%",
+   "pct": "1793%",
    "w": 100
   },
   {
    "what": "CPU, the slowest 1% of runs",
-   "used": "1221 ms",
-   "left": "over by 1211 ms",
+   "used": "2633 ms",
+   "left": "over by 2623 ms",
    "limit": "10 ms a run",
-   "pct": "12213%",
+   "pct": "26330%",
    "w": 100
   }
  ],
  "days": [
   {
+   "day": "Mon, Dec 21",
+   "requests": "940",
+   "errors": "10",
+   "rows_read": "15,481,510",
+   "rows_written": "35,860",
+   "cpu50": "179 ms",
+   "cpu": "2633 ms"
+  },
+  {
    "day": "Sun, Dec 20",
-   "requests": "1,680",
+   "requests": "2,480",
    "errors": "0",
-   "rows_read": "440,637,220",
-   "rows_written": "46,950",
-   "cpu50": "26 ms",
+   "rows_read": "449,047,590",
+   "rows_written": "53,720",
+   "cpu50": "6.3 ms",
    "cpu": "1221 ms"
   },
   {
@@ -314,30 +323,21 @@
    "rows_written": "34,830",
    "cpu50": "2.9 ms",
    "cpu": "4523 ms"
-  },
-  {
-   "day": "Sat, Nov 21",
-   "requests": "2,410",
-   "errors": "0",
-   "rows_read": "10,290,560",
-   "rows_written": "59,100",
-   "cpu50": "2.7 ms",
-   "cpu": "652 ms"
   }
  ],
  "stamp": {
-  "requests": "1,680",
-  "requests_left": "98,320",
-  "rows_read": "440,637,220",
-  "rows_written": "46,950",
-  "size": "166 MB",
-  "cpu": "26 ms"
+  "requests": "940",
+  "requests_left": "99,060",
+  "rows_read": "15,481,510",
+  "rows_written": "35,860",
+  "size": "167 MB",
+  "cpu": "179 ms"
  },
- "errors_30": "30",
+ "errors_30": "40",
  "cpu_over": true,
- "avg_requests": "2,086",
+ "avg_requests": "2,089",
  "past_days": 29,
- "kept_days": 86,
+ "kept_days": 87,
  "peak": {
   "day": "Dec 14, 2026",
   "requests": "4,050",
