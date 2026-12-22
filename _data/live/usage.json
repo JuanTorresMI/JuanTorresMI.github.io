@@ -1,32 +1,32 @@
 {
  "ready": true,
- "generated": "2026-12-22T11:47:11.000Z",
- "checked": "Dec 22, 6 AM (Michigan time)",
+ "generated": "2026-12-22T19:47:11.000Z",
+ "checked": "Dec 22, 2 PM (Michigan time)",
  "today": "Dec 22, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "710",
-   "left": "99,290",
+   "used": "1,590",
+   "left": "98,410",
    "limit": "100,000 a day",
-   "pct": "0.7%",
-   "w": 0.7
+   "pct": "1.6%",
+   "w": 1.6
   },
   {
    "what": "Database rows read",
-   "used": "13,781,690",
+   "used": "22,103,570",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "276%",
+   "pct": "442%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "23,440",
-   "left": "76,560",
+   "used": "35,100",
+   "left": "64,900",
    "limit": "100,000 a day",
-   "pct": "23%",
-   "w": 23.4
+   "pct": "35%",
+   "w": 35.1
   },
   {
    "what": "Database storage, as Cloudflare counts it",
@@ -38,30 +38,30 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "412 ms",
-   "left": "over by 402 ms",
+   "used": "207 ms",
+   "left": "over by 197 ms",
    "limit": "10 ms a run",
-   "pct": "4115%",
+   "pct": "2066%",
    "w": 100
   },
   {
    "what": "CPU, the slowest 1% of runs",
-   "used": "1034 ms",
-   "left": "over by 1024 ms",
+   "used": "1553 ms",
+   "left": "over by 1543 ms",
    "limit": "10 ms a run",
-   "pct": "10340%",
+   "pct": "15533%",
    "w": 100
   }
  ],
  "days": [
   {
    "day": "Tue, Dec 22",
-   "requests": "710",
+   "requests": "1,590",
    "errors": "0",
-   "rows_read": "13,781,690",
-   "rows_written": "23,440",
-   "cpu50": "412 ms",
-   "cpu": "1034 ms"
+   "rows_read": "22,103,570",
+   "rows_written": "35,100",
+   "cpu50": "207 ms",
+   "cpu": "1553 ms"
   },
   {
    "day": "Mon, Dec 21",
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "710",
-  "requests_left": "99,290",
-  "rows_read": "13,781,690",
-  "rows_written": "23,440",
+  "requests": "1,590",
+  "requests_left": "98,410",
+  "rows_read": "22,103,570",
+  "rows_written": "35,100",
   "size": "169 MB",
-  "cpu": "412 ms"
+  "cpu": "207 ms"
  },
  "errors_30": "40",
  "cpu_over": true,
