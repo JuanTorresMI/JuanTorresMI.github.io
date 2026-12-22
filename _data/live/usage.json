@@ -1,32 +1,32 @@
 {
  "ready": true,
- "generated": "2026-12-21T20:47:11.000Z",
- "checked": "Dec 21, 3 PM (Michigan time)",
- "today": "Dec 21, 2026",
+ "generated": "2026-12-22T03:47:11.000Z",
+ "checked": "Dec 21, 10 PM (Michigan time)",
+ "today": "Dec 22, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "2,100",
-   "left": "97,900",
+   "used": "280",
+   "left": "99,720",
    "limit": "100,000 a day",
-   "pct": "2.1%",
-   "w": 2.1
+   "pct": "0.3%",
+   "w": 0.3
   },
   {
    "what": "Database rows read",
-   "used": "27,436,180",
-   "left": "0",
+   "used": "4,918,680",
+   "left": "81,320",
    "limit": "5,000,000 a day",
-   "pct": "549%",
-   "w": 100
+   "pct": "98%",
+   "w": 98.4
   },
   {
    "what": "Database rows written",
-   "used": "50,330",
-   "left": "49,670",
+   "used": "20,460",
+   "left": "79,540",
    "limit": "100,000 a day",
-   "pct": "50%",
-   "w": 50.3
+   "pct": "20%",
+   "w": 20.5
   },
   {
    "what": "Database storage, as Cloudflare counts it",
@@ -38,37 +38,46 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "5.0 ms",
-   "left": "5.0 ms to spare",
+   "used": "207 ms",
+   "left": "over by 197 ms",
    "limit": "10 ms a run",
-   "pct": "50%",
-   "w": 50.1
+   "pct": "2066%",
+   "w": 100
   },
   {
    "what": "CPU, the slowest 1% of runs",
-   "used": "2633 ms",
-   "left": "over by 2623 ms",
+   "used": "1034 ms",
+   "left": "over by 1024 ms",
    "limit": "10 ms a run",
-   "pct": "26330%",
+   "pct": "10340%",
    "w": 100
   }
  ],
  "days": [
   {
+   "day": "Tue, Dec 22",
+   "requests": "280",
+   "errors": "0",
+   "rows_read": "4,918,680",
+   "rows_written": "20,460",
+   "cpu50": "207 ms",
+   "cpu": "1034 ms"
+  },
+  {
    "day": "Mon, Dec 21",
-   "requests": "2,100",
+   "requests": "2,610",
    "errors": "10",
-   "rows_read": "27,436,180",
-   "rows_written": "50,330",
-   "cpu50": "5.0 ms",
+   "rows_read": "488,858,150",
+   "rows_written": "78,600",
+   "cpu50": "3.9 ms",
    "cpu": "2633 ms"
   },
   {
    "day": "Sun, Dec 20",
    "requests": "2,480",
    "errors": "0",
-   "rows_read": "449,047,590",
-   "rows_written": "53,720",
+   "rows_read": "895,494,830",
+   "rows_written": "45,130",
    "cpu50": "6.3 ms",
    "cpu": "1221 ms"
   },
@@ -76,8 +85,8 @@
    "day": "Sat, Dec 19",
    "requests": "2,340",
    "errors": "10",
-   "rows_read": "26,462,140",
-   "rows_written": "89,060",
+   "rows_read": "27,416,860",
+   "rows_written": "96,830",
    "cpu50": "5.9 ms",
    "cpu": "2560 ms"
   },
@@ -85,8 +94,8 @@
    "day": "Fri, Dec 18",
    "requests": "2,760",
    "errors": "0",
-   "rows_read": "28,008,180",
-   "rows_written": "80,570",
+   "rows_read": "405,108,840",
+   "rows_written": "70,820",
    "cpu50": "13 ms",
    "cpu": "1195 ms"
   },
@@ -94,8 +103,8 @@
    "day": "Thu, Dec 17",
    "requests": "2,230",
    "errors": "0",
-   "rows_read": "382,405,720",
-   "rows_written": "83,610",
+   "rows_read": "380,033,740",
+   "rows_written": "41,830",
    "cpu50": "197 ms",
    "cpu": "1289 ms"
   },
@@ -103,8 +112,8 @@
    "day": "Wed, Dec 16",
    "requests": "2,760",
    "errors": "0",
-   "rows_read": "361,832,500",
-   "rows_written": "54,380",
+   "rows_read": "27,168,760",
+   "rows_written": "85,200",
    "cpu50": "8.2 ms",
    "cpu": "1710 ms"
   },
@@ -112,8 +121,8 @@
    "day": "Tue, Dec 15",
    "requests": "2,390",
    "errors": "0",
-   "rows_read": "26,558,840",
-   "rows_written": "70,570",
+   "rows_read": "339,583,310",
+   "rows_written": "77,490",
    "cpu50": "83 ms",
    "cpu": "1412 ms"
   },
@@ -121,8 +130,8 @@
    "day": "Mon, Dec 14",
    "requests": "4,050",
    "errors": "0",
-   "rows_read": "20,597,530",
-   "rows_written": "58,570",
+   "rows_read": "319,352,630",
+   "rows_written": "73,550",
    "cpu50": "4.4 ms",
    "cpu": "1504 ms"
   },
@@ -130,8 +139,8 @@
    "day": "Sun, Dec 13",
    "requests": "2,580",
    "errors": "0",
-   "rows_read": "278,487,270",
-   "rows_written": "65,250",
+   "rows_read": "19,227,090",
+   "rows_written": "74,470",
    "cpu50": "6.6 ms",
    "cpu": "1415 ms"
   },
@@ -139,8 +148,8 @@
    "day": "Sat, Dec 12",
    "requests": "2,740",
    "errors": "0",
-   "rows_read": "262,797,810",
-   "rows_written": "145,730",
+   "rows_read": "23,866,340",
+   "rows_written": "119,900",
    "cpu50": "2.8 ms",
    "cpu": "1545 ms"
   },
@@ -148,8 +157,8 @@
    "day": "Fri, Dec 11",
    "requests": "2,670",
    "errors": "0",
-   "rows_read": "28,090,720",
-   "rows_written": "282,680",
+   "rows_read": "23,087,160",
+   "rows_written": "287,850",
    "cpu50": "7.4 ms",
    "cpu": "2401 ms"
   },
@@ -157,8 +166,8 @@
    "day": "Thu, Dec 10",
    "requests": "2,910",
    "errors": "10",
-   "rows_read": "223,916,330",
-   "rows_written": "57,280",
+   "rows_read": "224,058,330",
+   "rows_written": "361,300",
    "cpu50": "4.0 ms",
    "cpu": "608 ms"
   },
@@ -166,8 +175,8 @@
    "day": "Wed, Dec 9",
    "requests": "2,990",
    "errors": "0",
-   "rows_read": "18,487,690",
-   "rows_written": "77,820",
+   "rows_read": "14,056,550",
+   "rows_written": "70,180",
    "cpu50": "4.3 ms",
    "cpu": "462 ms"
   },
@@ -175,8 +184,8 @@
    "day": "Tue, Dec 8",
    "requests": "1,710",
    "errors": "10",
-   "rows_read": "378,496,370",
-   "rows_written": "86,210",
+   "rows_read": "9,974,280",
+   "rows_written": "73,540",
    "cpu50": "5.7 ms",
    "cpu": "861 ms"
   },
@@ -184,8 +193,8 @@
    "day": "Mon, Dec 7",
    "requests": "2,410",
    "errors": "0",
-   "rows_read": "7,846,480",
-   "rows_written": "68,360",
+   "rows_read": "9,531,660",
+   "rows_written": "59,040",
    "cpu50": "5.8 ms",
    "cpu": "414 ms"
   },
@@ -193,8 +202,8 @@
    "day": "Sun, Dec 6",
    "requests": "710",
    "errors": "0",
-   "rows_read": "6,380,050",
-   "rows_written": "45,210",
+   "rows_read": "6,371,120",
+   "rows_written": "47,790",
    "cpu50": "6.2 ms",
    "cpu": "380 ms"
   },
@@ -202,8 +211,8 @@
    "day": "Sat, Dec 5",
    "requests": "970",
    "errors": "0",
-   "rows_read": "8,140,410",
-   "rows_written": "72,000",
+   "rows_read": "5,618,090",
+   "rows_written": "54,340",
    "cpu50": "5.2 ms",
    "cpu": "850 ms"
   },
@@ -211,8 +220,8 @@
    "day": "Fri, Dec 4",
    "requests": "780",
    "errors": "0",
-   "rows_read": "6,327,770",
-   "rows_written": "65,800",
+   "rows_read": "6,895,720",
+   "rows_written": "48,650",
    "cpu50": "3.9 ms",
    "cpu": "424 ms"
   },
@@ -220,8 +229,8 @@
    "day": "Thu, Dec 3",
    "requests": "2,020",
    "errors": "0",
-   "rows_read": "107,029,840",
-   "rows_written": "36,040",
+   "rows_read": "6,769,800",
+   "rows_written": "37,540",
    "cpu50": "182 ms",
    "cpu": "779 ms"
   },
@@ -229,8 +238,8 @@
    "day": "Wed, Dec 2",
    "requests": "900",
    "errors": "0",
-   "rows_read": "7,693,510",
-   "rows_written": "41,300",
+   "rows_read": "5,613,670",
+   "rows_written": "47,050",
    "cpu50": "2.9 ms",
    "cpu": "416 ms"
   },
@@ -238,8 +247,8 @@
    "day": "Tue, Dec 1",
    "requests": "1,040",
    "errors": "0",
-   "rows_read": "97,563,530",
-   "rows_written": "47,900",
+   "rows_read": "86,659,600",
+   "rows_written": "115,800",
    "cpu50": "12 ms",
    "cpu": "806 ms"
   },
@@ -247,8 +256,8 @@
    "day": "Mon, Nov 30",
    "requests": "1,880",
    "errors": "0",
-   "rows_read": "6,352,250",
-   "rows_written": "40,190",
+   "rows_read": "5,916,390",
+   "rows_written": "46,440",
    "cpu50": "3.5 ms",
    "cpu": "339 ms"
   },
@@ -256,8 +265,8 @@
    "day": "Sun, Nov 29",
    "requests": "1,070",
    "errors": "0",
-   "rows_read": "69,580,810",
-   "rows_written": "47,070",
+   "rows_read": "6,378,780",
+   "rows_written": "44,450",
    "cpu50": "2.9 ms",
    "cpu": "624 ms"
   },
@@ -265,8 +274,8 @@
    "day": "Sat, Nov 28",
    "requests": "1,190",
    "errors": "0",
-   "rows_read": "89,722,200",
-   "rows_written": "50,420",
+   "rows_read": "6,489,910",
+   "rows_written": "34,390",
    "cpu50": "8.4 ms",
    "cpu": "913 ms"
   },
@@ -274,8 +283,8 @@
    "day": "Fri, Nov 27",
    "requests": "4,040",
    "errors": "0",
-   "rows_read": "8,932,290",
-   "rows_written": "43,450",
+   "rows_read": "40,751,150",
+   "rows_written": "44,780",
    "cpu50": "2.9 ms",
    "cpu": "975 ms"
   },
@@ -283,8 +292,8 @@
    "day": "Thu, Nov 26",
    "requests": "1,460",
    "errors": "0",
-   "rows_read": "30,160,860",
-   "rows_written": "106,900",
+   "rows_read": "10,947,120",
+   "rows_written": "100,770",
    "cpu50": "2.8 ms",
    "cpu": "607 ms"
   },
@@ -292,8 +301,8 @@
    "day": "Wed, Nov 25",
    "requests": "1,320",
    "errors": "0",
-   "rows_read": "6,020,520",
-   "rows_written": "48,580",
+   "rows_read": "6,456,640",
+   "rows_written": "73,810",
    "cpu50": "1.8 ms",
    "cpu": "473 ms"
   },
@@ -301,8 +310,8 @@
    "day": "Tue, Nov 24",
    "requests": "2,380",
    "errors": "0",
-   "rows_read": "12,692,190",
-   "rows_written": "55,380",
+   "rows_read": "13,865,470",
+   "rows_written": "35,370",
    "cpu50": "3.7 ms",
    "cpu": "699 ms"
   },
@@ -310,34 +319,25 @@
    "day": "Mon, Nov 23",
    "requests": "1,660",
    "errors": "0",
-   "rows_read": "10,934,210",
-   "rows_written": "55,950",
+   "rows_read": "12,533,190",
+   "rows_written": "67,880",
    "cpu50": "5.2 ms",
    "cpu": "995 ms"
-  },
-  {
-   "day": "Sun, Nov 22",
-   "requests": "2,130",
-   "errors": "0",
-   "rows_read": "16,601,550",
-   "rows_written": "34,830",
-   "cpu50": "2.9 ms",
-   "cpu": "4523 ms"
   }
  ],
  "stamp": {
-  "requests": "2,100",
-  "requests_left": "97,900",
-  "rows_read": "27,436,180",
-  "rows_written": "50,330",
+  "requests": "280",
+  "requests_left": "99,720",
+  "rows_read": "4,918,680",
+  "rows_written": "20,460",
   "size": "168 MB",
-  "cpu": "5.0 ms"
+  "cpu": "207 ms"
  },
  "errors_30": "40",
  "cpu_over": true,
- "avg_requests": "2,089",
+ "avg_requests": "2,105",
  "past_days": 29,
- "kept_days": 87,
+ "kept_days": 88,
  "peak": {
   "day": "Dec 14, 2026",
   "requests": "4,050",
