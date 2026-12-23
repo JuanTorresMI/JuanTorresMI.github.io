@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:26:41.200Z",
+ "updated": "2026-12-23T19:35:41.634Z",
  "checked": "Dec 23, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
@@ -10,20 +10,20 @@
  },
  "stats": {
   "cards": "792",
-  "listed": "717",
-  "listed_all": "3,804",
-  "sold": "63",
-  "revenue": "$497",
+  "listed": "716",
+  "listed_all": "3,801",
+  "sold": "64",
+  "revenue": "$499",
   "profit": "$107",
-  "margin": "22%",
+  "margin": "21%",
   "days": "30 days",
   "sell_through": "8%"
  },
  "months": [
   {
    "month": "Dec 2026",
-   "sales": "36",
-   "revenue": "$284",
+   "sales": "37",
+   "revenue": "$285",
    "profit": "$74"
   },
   {
@@ -557,20 +557,6 @@
    "price": "$1.32",
    "listed": "Oct 24, 2026",
    "ebay": null
-  },
-  {
-   "id": 2256,
-   "name": "2023 Panini Prizm UFC #184 Philip Rowe, Ruby Wave Prizms, RC",
-   "player": "Philip Rowe",
-   "set": "2023 Panini Prizm UFC",
-   "parallel": "Ruby Wave Prizms",
-   "serial": "",
-   "rookie": true,
-   "auto": false,
-   "photo": "/mma-cards/photos/2256.webp",
-   "price": "$1.31",
-   "listed": "Dec 6, 2026",
-   "ebay": "https://www.ebay.com/itm/801012933539"
   },
   {
    "id": 89,
@@ -10096,6 +10082,21 @@
    "where": "eBay"
   },
   {
+   "id": 2256,
+   "name": "2023 Panini Prizm UFC #184 Philip Rowe, Ruby Wave Prizms, RC",
+   "player": "Philip Rowe",
+   "set": "2023 Panini Prizm UFC",
+   "parallel": "Ruby Wave Prizms",
+   "serial": "",
+   "rookie": true,
+   "auto": false,
+   "photo": "/mma-cards/photos/2256.webp",
+   "price": "$1.56",
+   "month": "Dec 2026",
+   "days": "",
+   "where": "eBay"
+  },
+  {
    "id": 2635,
    "name": "2026 Topps Midnight UFC #HZS-ST Stephen Thompson, Auto",
    "player": "Stephen Thompson",
@@ -10664,29 +10665,14 @@
    "month": "Nov 2026",
    "days": "36 days",
    "where": "eBay"
-  },
-  {
-   "id": 692,
-   "name": "2023 Panini Prizm UFC #123 BJ Penn, Ice Prizms",
-   "player": "BJ Penn",
-   "set": "2023 Panini Prizm UFC",
-   "parallel": "Ice Prizms",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/692.webp",
-   "price": "$1.38",
-   "month": "Nov 2026",
-   "days": "35 days",
-   "where": "eBay"
   }
  ],
  "scanner": {
   "calls": "4,100",
-  "asks": "92,919",
-  "finds": "426",
+  "asks": "93,864",
+  "finds": "413",
   "bought": "2",
-  "under": "55%",
+  "under": "54%",
   "kinds": [
    {
     "what": "lead",
@@ -10694,11 +10680,11 @@
    },
    {
     "what": "underpriced against other listings",
-    "n": "140"
+    "n": "124"
    },
    {
     "what": "unpriced",
-    "n": "45"
+    "n": "48"
    },
    {
     "what": "a lot cheap per card",
@@ -10711,6 +10697,30 @@
   ]
  },
  "finds": [
+  {
+   "found": "Dec 9, 2026",
+   "title": "2024 Topps Chrome UFC - Geoff Neal #67 Orange Refractor /25",
+   "image": "https://i.ebayimg.com/images/g/6-0AAeSwkphrEJR3/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$6.25",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
+  {
+   "found": "Dec 9, 2026",
+   "title": "Topps Noche UFC Ignacio Bahamondes #41 Serial Numbered Parallel /99 Card",
+   "image": "https://i.ebayimg.com/images/g/spIAAeSwwdBrEJUW/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$5.99",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
+   "buying": "Auction"
+  },
   {
    "found": "Dec 9, 2026",
    "title": "2026 Topps UFC Knockout Tier One Dual Relic /299 Alonzo Menifield Auto",
@@ -11046,30 +11056,6 @@
    "lot": null,
    "basis": "est. from 2 asks for this card · confidence 2 of 5",
    "buying": "Buy It Now"
-  },
-  {
-   "found": "Dec 6, 2026",
-   "title": "2025 Topps Stadium Club UFC Mauricio Santos Rookie Autograph #BCA-MRY",
-   "image": "https://i.ebayimg.com/images/g/ERMAAeSwauVrFQWS/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$19.99",
-   "worth": "$39.23",
-   "under": "49%",
-   "lot": null,
-   "basis": "est. from 1 sale, 3 asks for this card, 2 asks for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Dec 6, 2026",
-   "title": "Topps 2024 Finest UFC Chris Curtis #130 Uncommon Gold Refractor 06/25",
-   "image": "https://i.ebayimg.com/images/g/SwIAAeSwamZrEM6J/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$6.00",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
   }
  ]
 }
