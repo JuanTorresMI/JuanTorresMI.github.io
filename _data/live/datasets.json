@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-23T21:21:51+00:00",
+ "generated": "2026-12-24T03:45:02+00:00",
  "rows": 823230,
  "rows_fmt": "823,230",
  "files": 33,
- "all_rows_fmt": "1,595,739",
+ "all_rows_fmt": "1,596,152",
  "all_files": 59,
  "datasets": [
   {
@@ -1458,16 +1458,16 @@
   },
   {
    "slug": "border-truck-waits",
-   "rows": 123532,
-   "rows_fmt": "123,532",
+   "rows": 123683,
+   "rows_fmt": "123,683",
    "first": "2026-09-13",
    "newest": "2026-12-23",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 52671,
-     "rows_fmt": "52,671",
+     "rows": 52833,
+     "rows_fmt": "52,833",
      "first": "2026-09-13",
      "newest": "2026-12-23",
      "columns": [
@@ -1479,14 +1479,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 2002503,
+     "bytes": 2008661,
      "size": "2.0 MB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6143,
-     "rows_fmt": "6,143",
+     "rows": 6132,
+     "rows_fmt": "6,132",
      "first": "",
      "newest": "",
      "columns": [
@@ -1501,7 +1501,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 465936,
+     "bytes": 465184,
      "size": "0.5 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 229764,
-   "rows_fmt": "229,764",
+   "rows": 230026,
+   "rows_fmt": "230,026",
    "first": "2026-09-13",
    "newest": "2026-12-23",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 98369,
-     "rows_fmt": "98,369",
+     "rows": 98676,
+     "rows_fmt": "98,676",
      "first": "2026-09-13",
      "newest": "2026-12-23",
      "columns": [
@@ -1554,14 +1554,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 4553138,
+     "bytes": 4567359,
      "size": "4.6 MB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19580,
-     "rows_fmt": "19,580",
+     "rows": 19535,
+     "rows_fmt": "19,535",
      "first": "",
      "newest": "",
      "columns": [
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1590982,
+     "bytes": 1587490,
      "size": "1.6 MB"
     },
     {
