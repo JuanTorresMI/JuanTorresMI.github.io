@@ -1,32 +1,32 @@
 {
  "ready": true,
- "generated": "2026-12-25T11:47:11.000Z",
- "checked": "Dec 25, 6 AM (Michigan time)",
+ "generated": "2026-12-25T18:47:11.000Z",
+ "checked": "Dec 25, 1 PM (Michigan time)",
  "today": "Dec 25, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "1,090",
-   "left": "98,910",
+   "used": "1,900",
+   "left": "98,100",
    "limit": "100,000 a day",
-   "pct": "1.1%",
-   "w": 1.1
+   "pct": "1.9%",
+   "w": 1.9
   },
   {
    "what": "Database rows read",
-   "used": "13,728,000",
+   "used": "19,608,720",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "275%",
+   "pct": "392%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "27,700",
-   "left": "72,300",
+   "used": "42,220",
+   "left": "57,780",
    "limit": "100,000 a day",
-   "pct": "28%",
-   "w": 27.7
+   "pct": "42%",
+   "w": 42.2
   },
   {
    "what": "Database storage, as Cloudflare counts it",
@@ -56,10 +56,10 @@
  "days": [
   {
    "day": "Fri, Dec 25",
-   "requests": "1,090",
+   "requests": "1,900",
    "errors": "10",
-   "rows_read": "13,728,000",
-   "rows_written": "27,700",
+   "rows_read": "19,608,720",
+   "rows_written": "42,220",
    "cpu50": "4.7 ms",
    "cpu": "2675 ms"
   },
@@ -326,10 +326,10 @@
   }
  ],
  "stamp": {
-  "requests": "1,090",
-  "requests_left": "98,910",
-  "rows_read": "13,728,000",
-  "rows_written": "27,700",
+  "requests": "1,900",
+  "requests_left": "98,100",
+  "rows_read": "19,608,720",
+  "rows_written": "42,220",
   "size": "172 MB",
   "cpu": "4.7 ms"
  },
