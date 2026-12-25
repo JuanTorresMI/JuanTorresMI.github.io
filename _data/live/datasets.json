@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T20:50:44+00:00",
- "rows": 823541,
- "rows_fmt": "823,541",
+ "generated": "2026-12-25T03:24:19+00:00",
+ "rows": 823699,
+ "rows_fmt": "823,699",
  "files": 33,
- "all_rows_fmt": "1,597,796",
+ "all_rows_fmt": "1,598,366",
  "all_files": 59,
  "datasets": [
   {
@@ -743,15 +743,15 @@
   },
   {
    "slug": "usda-lamb-prices",
-   "rows": 241290,
-   "rows_fmt": "241,290",
+   "rows": 241448,
+   "rows_fmt": "241,448",
    "first": "2020-01-02",
-   "newest": "2026-12-23",
+   "newest": "2026-12-24",
    "files": [
     {
-     "rows": 33745,
+     "rows": 33764,
      "first": "2020-01-02",
-     "newest": "2026-12-23",
+     "newest": "2026-12-24",
      "columns": [
       "report_date",
       "imps_code",
@@ -761,18 +761,18 @@
       "percentage_carcass",
       "cut_weight"
      ],
-     "bytes": 1779810,
+     "bytes": 1780793,
      "file": "lamb-cutout-cuts",
      "url": "/data/usda-lamb-prices/lamb-cutout-cuts.csv",
      "report": 2649,
      "code": "LM_XL502",
-     "rows_fmt": "33,745",
+     "rows_fmt": "33,764",
      "size": "1.8 MB"
     },
     {
-     "rows": 1777,
+     "rows": 1778,
      "first": "2020-01-02",
-     "newest": "2026-12-23",
+     "newest": "2026-12-24",
      "columns": [
       "report_date",
       "gross_carcass_price",
@@ -780,18 +780,18 @@
       "gross_carcass_percentage",
       "gross_carcass_weight"
      ],
-     "bytes": 68098,
+     "bytes": 68136,
      "file": "lamb-carcass-value",
      "url": "/data/usda-lamb-prices/lamb-carcass-value.csv",
      "report": 2649,
      "code": "LM_XL502",
-     "rows_fmt": "1,777",
+     "rows_fmt": "1,778",
      "size": "68 KB"
     },
     {
-     "rows": 195576,
+     "rows": 195686,
      "first": "2020-01-02",
-     "newest": "2026-12-23",
+     "newest": "2026-12-24",
      "columns": [
       "report_date",
       "refrigeration_description",
@@ -801,18 +801,18 @@
       "price_range_avg",
       "change_from_prior_day"
      ],
-     "bytes": 10312792,
+     "bytes": 10318611,
      "file": "boxed-lamb-cuts",
      "url": "/data/usda-lamb-prices/boxed-lamb-cuts.csv",
      "report": 2648,
      "code": "LM_XL500",
-     "rows_fmt": "195,576",
+     "rows_fmt": "195,686",
      "size": "10.3 MB"
     },
     {
-     "rows": 10192,
+     "rows": 10220,
      "first": "2020-01-03",
-     "newest": "2026-12-18",
+     "newest": "2026-12-24",
      "columns": [
       "section",
       "report_date",
@@ -822,12 +822,12 @@
       "price_range_high",
       "weighted_average"
      ],
-     "bytes": 483623,
+     "bytes": 484951,
      "file": "comprehensive-lamb-carcass",
      "url": "/data/usda-lamb-prices/comprehensive-lamb-carcass.csv",
      "report": 2651,
      "code": "LM_XL555",
-     "rows_fmt": "10,192",
+     "rows_fmt": "10,220",
      "size": "0.5 MB"
     }
    ]
@@ -1458,16 +1458,16 @@
   },
   {
    "slug": "border-truck-waits",
-   "rows": 124076,
-   "rows_fmt": "124,076",
+   "rows": 124173,
+   "rows_fmt": "124,173",
    "first": "2026-09-13",
    "newest": "2026-12-24",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 53217,
-     "rows_fmt": "53,217",
+     "rows": 53338,
+     "rows_fmt": "53,338",
      "first": "2026-09-13",
      "newest": "2026-12-24",
      "columns": [
@@ -1479,14 +1479,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 2023092,
+     "bytes": 2027596,
      "size": "2.0 MB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6141,
-     "rows_fmt": "6,141",
+     "rows": 6117,
+     "rows_fmt": "6,117",
      "first": "",
      "newest": "",
      "columns": [
@@ -1501,7 +1501,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 465997,
+     "bytes": 464083,
      "size": "0.5 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 230809,
-   "rows_fmt": "230,809",
+   "rows": 231124,
+   "rows_fmt": "231,124",
    "first": "2026-09-13",
    "newest": "2026-12-24",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 99441,
-     "rows_fmt": "99,441",
+     "rows": 99786,
+     "rows_fmt": "99,786",
      "first": "2026-09-13",
      "newest": "2026-12-24",
      "columns": [
@@ -1554,14 +1554,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 4602462,
+     "bytes": 4618174,
      "size": "4.6 MB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19553,
-     "rows_fmt": "19,553",
+     "rows": 19523,
+     "rows_fmt": "19,523",
      "first": "",
      "newest": "",
      "columns": [
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1589106,
+     "bytes": 1586636,
      "size": "1.6 MB"
     },
     {
