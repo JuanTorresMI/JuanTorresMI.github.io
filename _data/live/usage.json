@@ -1,36 +1,36 @@
 {
  "ready": true,
- "generated": "2026-12-25T02:47:11.000Z",
- "checked": "Dec 24, 9 PM (Michigan time)",
+ "generated": "2026-12-25T11:47:11.000Z",
+ "checked": "Dec 25, 6 AM (Michigan time)",
  "today": "Dec 25, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "250",
-   "left": "99,750",
+   "used": "1,090",
+   "left": "98,910",
    "limit": "100,000 a day",
-   "pct": "0.2%",
-   "w": 0.2
+   "pct": "1.1%",
+   "w": 1.1
   },
   {
    "what": "Database rows read",
-   "used": "2,404,350",
-   "left": "2,595,650",
+   "used": "13,728,000",
+   "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "48%",
-   "w": 48.1
+   "pct": "275%",
+   "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "8,610",
-   "left": "91,390",
+   "used": "27,700",
+   "left": "72,300",
    "limit": "100,000 a day",
-   "pct": "8.6%",
-   "w": 8.6
+   "pct": "28%",
+   "w": 27.7
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "171 MB",
+   "used": "172 MB",
    "left": "4.8 GB",
    "limit": "5.0 GB",
    "pct": "3.4%",
@@ -38,30 +38,30 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "182 ms",
-   "left": "over by 172 ms",
+   "used": "4.7 ms",
+   "left": "5.3 ms to spare",
    "limit": "10 ms a run",
-   "pct": "1820%",
-   "w": 100
+   "pct": "46%",
+   "w": 46.5
   },
   {
    "what": "CPU, the slowest 1% of runs",
-   "used": "222 ms",
-   "left": "over by 212 ms",
+   "used": "2675 ms",
+   "left": "over by 2665 ms",
    "limit": "10 ms a run",
-   "pct": "2223%",
+   "pct": "26746%",
    "w": 100
   }
  ],
  "days": [
   {
    "day": "Fri, Dec 25",
-   "requests": "250",
-   "errors": "0",
-   "rows_read": "2,404,350",
-   "rows_written": "8,610",
-   "cpu50": "182 ms",
-   "cpu": "222 ms"
+   "requests": "1,090",
+   "errors": "10",
+   "rows_read": "13,728,000",
+   "rows_written": "27,700",
+   "cpu50": "4.7 ms",
+   "cpu": "2675 ms"
   },
   {
    "day": "Thu, Dec 24",
@@ -326,14 +326,14 @@
   }
  ],
  "stamp": {
-  "requests": "250",
-  "requests_left": "99,750",
-  "rows_read": "2,404,350",
-  "rows_written": "8,610",
-  "size": "171 MB",
-  "cpu": "182 ms"
+  "requests": "1,090",
+  "requests_left": "98,910",
+  "rows_read": "13,728,000",
+  "rows_written": "27,700",
+  "size": "172 MB",
+  "cpu": "4.7 ms"
  },
- "errors_30": "40",
+ "errors_30": "50",
  "cpu_over": true,
  "avg_requests": "2,186",
  "past_days": 29,
