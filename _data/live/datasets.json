@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-28T11:50:38+00:00",
- "rows": 823699,
- "rows_fmt": "823,699",
+ "generated": "2026-12-28T21:21:22+00:00",
+ "rows": 824133,
+ "rows_fmt": "824,133",
  "files": 33,
- "all_rows_fmt": "1,603,535",
+ "all_rows_fmt": "1,604,960",
  "all_files": 59,
  "datasets": [
   {
    "slug": "usda-hog-prices",
-   "rows": 115635,
-   "rows_fmt": "115,635",
+   "rows": 115700,
+   "rows_fmt": "115,700",
    "first": "2020-01-02",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 64044,
+     "rows": 64080,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "section",
       "report_date",
@@ -28,18 +28,18 @@
       "price_chg",
       "price_5day"
      ],
-     "bytes": 6483435,
+     "bytes": 6487046,
      "file": "hog-prices-by-region",
      "url": "/data/usda-hog-prices/hog-prices-by-region.csv",
      "report": 2675,
      "code": "LM_HG203",
-     "rows_fmt": "64,044",
+     "rows_fmt": "64,080",
      "size": "6.5 MB"
     },
     {
-     "rows": 10674,
+     "rows": 10680,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "purchase_type",
@@ -48,18 +48,18 @@
       "actual_week_ago",
       "actual_year_ago"
      ],
-     "bytes": 698925,
+     "bytes": 699322,
      "file": "hog-volume-by-purchase-type",
      "url": "/data/usda-hog-prices/hog-volume-by-purchase-type.csv",
      "report": 2675,
      "code": "LM_HG203",
-     "rows_fmt": "10,674",
+     "rows_fmt": "10,680",
      "size": "0.7 MB"
     },
     {
-     "rows": 14232,
+     "rows": 14240,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -77,18 +77,18 @@
       "loineye_area",
       "avg_lean_percent"
      ],
-     "bytes": 1605959,
+     "bytes": 1606844,
      "file": "slaughtered-barrows-gilts",
      "url": "/data/usda-hog-prices/slaughtered-barrows-gilts.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "14,232",
+     "rows_fmt": "14,240",
      "size": "1.6 MB"
     },
     {
-     "rows": 1779,
+     "rows": 1780,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -100,45 +100,45 @@
       "wtd_avg_base",
       "wtd_avg_net_price"
      ],
-     "bytes": 109225,
+     "bytes": 109286,
      "file": "hog-carcass-measurements",
      "url": "/data/usda-hog-prices/hog-carcass-measurements.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "1,779",
+     "rows_fmt": "1,780",
      "size": "0.1 MB"
     },
     {
-     "rows": 24906,
+     "rows": 24920,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "for_date_begin",
       "delivery_date",
       "head_count"
      ],
-     "bytes": 985375,
+     "bytes": 985926,
      "file": "scheduled-swine-14-day",
      "url": "/data/usda-hog-prices/scheduled-swine-14-day.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "24,906",
+     "rows_fmt": "24,920",
      "size": "1.0 MB"
     }
    ]
   },
   {
    "slug": "usda-sow-boar-prices",
-   "rows": 129528,
-   "rows_fmt": "129,528",
+   "rows": 129612,
+   "rows_fmt": "129,612",
    "first": "2020-12-07",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 129528,
+     "rows": 129612,
      "first": "2020-12-07",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "section",
       "report_date",
@@ -152,44 +152,44 @@
       "avg_weight",
       "total_head"
      ],
-     "bytes": 17418264,
+     "bytes": 17429171,
      "file": "sow-boar-prices-by-region",
      "url": "/data/usda-sow-boar-prices/sow-boar-prices-by-region.csv",
      "report": 3452,
      "code": "LM_HG234",
-     "rows_fmt": "129,528",
+     "rows_fmt": "129,612",
      "size": "17.4 MB"
     }
    ]
   },
   {
    "slug": "usda-cow-beef-cutout",
-   "rows": 136809,
-   "rows_fmt": "136,809",
+   "rows": 136886,
+   "rows_fmt": "136,886",
    "first": "2020-01-02",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 1779,
+     "rows": 1780,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "current_cutout_value",
       "change_cutout_value"
      ],
-     "bytes": 40923,
+     "bytes": 40947,
      "file": "cow-cutout-value",
      "url": "/data/usda-cow-beef-cutout/cow-cutout-value.csv",
      "report": 2455,
      "code": "LM_XB405",
-     "rows_fmt": "1,779",
+     "rows_fmt": "1,780",
      "size": "41 KB"
     },
     {
-     "rows": 26685,
+     "rows": 26700,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "item_desc",
@@ -197,18 +197,18 @@
       "current_value",
       "change_value"
      ],
-     "bytes": 1197546,
+     "bytes": 1198217,
      "file": "cow-cutout-items",
      "url": "/data/usda-cow-beef-cutout/cow-cutout-items.csv",
      "report": 2455,
      "code": "LM_XB405",
-     "rows_fmt": "26,685",
+     "rows_fmt": "26,700",
      "size": "1.2 MB"
     },
     {
-     "rows": 106566,
+     "rows": 106626,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "section",
       "report_date",
@@ -218,18 +218,18 @@
       "weighted_avg",
       "change_in_wtd_avg"
      ],
-     "bytes": 7862820,
+     "bytes": 7867174,
      "file": "cow-beef-cuts",
      "url": "/data/usda-cow-beef-cutout/cow-beef-cuts.csv",
      "report": 2455,
      "code": "LM_XB405",
-     "rows_fmt": "106,566",
+     "rows_fmt": "106,626",
      "size": "7.9 MB"
     },
     {
-     "rows": 1779,
+     "rows": 1780,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "boner_volume_loads",
@@ -243,27 +243,27 @@
       "lean_volume_pounds",
       "frozen_volume_pounds"
      ],
-     "bytes": 131061,
+     "bytes": 131134,
      "file": "cow-cutout-volume",
      "url": "/data/usda-cow-beef-cutout/cow-cutout-volume.csv",
      "report": 2455,
      "code": "LM_XB405",
-     "rows_fmt": "1,779",
+     "rows_fmt": "1,780",
      "size": "0.1 MB"
     }
    ]
   },
   {
    "slug": "usda-beef-trimmings-prices",
-   "rows": 62265,
-   "rows_fmt": "62,265",
+   "rows": 62300,
+   "rows_fmt": "62,300",
    "first": "2020-01-02",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 60486,
+     "rows": 60520,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "section",
       "report_date",
@@ -275,18 +275,18 @@
       "price_range_high",
       "price_range_avg"
      ],
-     "bytes": 3982159,
+     "bytes": 3984417,
      "file": "beef-trimmings",
      "url": "/data/usda-beef-trimmings-prices/beef-trimmings.csv",
      "report": 2451,
      "code": "LM_XB401",
-     "rows_fmt": "60,486",
+     "rows_fmt": "60,520",
      "size": "4.0 MB"
     },
     {
-     "rows": 1779,
+     "rows": 1780,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "trend",
@@ -295,27 +295,27 @@
       "central_volume_pounds",
       "national_volume_pounds"
      ],
-     "bytes": 67939,
+     "bytes": 67978,
      "file": "beef-trimmings-volume",
      "url": "/data/usda-beef-trimmings-prices/beef-trimmings-volume.csv",
      "report": 2451,
      "code": "LM_XB401",
-     "rows_fmt": "1,779",
+     "rows_fmt": "1,780",
      "size": "68 KB"
     }
    ]
   },
   {
    "slug": "usda-comprehensive-boxed-beef-cutout",
-   "rows": 5640,
-   "rows_fmt": "5,640",
+   "rows": 5700,
+   "rows_fmt": "5,700",
    "first": "2025-03-10",
-   "newest": "2026-12-21",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 564,
+     "rows": 570,
      "first": "2025-03-10",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "total_loads",
@@ -345,18 +345,18 @@
       "primal_plate",
       "primal_flank"
      ],
-     "bytes": 84029,
+     "bytes": 84905,
      "file": "comprehensive-cutout-by-quality",
      "url": "/data/usda-comprehensive-boxed-beef-cutout/comprehensive-cutout-by-quality.csv",
      "report": 2465,
      "code": "LM_XB463",
-     "rows_fmt": "564",
-     "size": "84 KB"
+     "rows_fmt": "570",
+     "size": "85 KB"
     },
     {
-     "rows": 4136,
+     "rows": 4180,
      "first": "2025-03-10",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "total_loads",
@@ -383,18 +383,18 @@
       "weighted_average",
       "prior_change"
      ],
-     "bytes": 585335,
+     "bytes": 591449,
      "file": "comprehensive-cuts",
      "url": "/data/usda-comprehensive-boxed-beef-cutout/comprehensive-cuts.csv",
      "report": 2465,
      "code": "LM_XB463",
-     "rows_fmt": "4,136",
+     "rows_fmt": "4,180",
      "size": "0.6 MB"
     },
     {
-     "rows": 940,
+     "rows": 950,
      "first": "2025-03-10",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "total_loads",
@@ -420,27 +420,27 @@
       "weighted_average",
       "prior_change"
      ],
-     "bytes": 115253,
+     "bytes": 116450,
      "file": "comprehensive-trim",
      "url": "/data/usda-comprehensive-boxed-beef-cutout/comprehensive-trim.csv",
      "report": 2465,
      "code": "LM_XB463",
-     "rows_fmt": "940",
+     "rows_fmt": "950",
      "size": "0.1 MB"
     }
    ]
   },
   {
    "slug": "usda-slaughter-cow-bull-prices",
-   "rows": 88450,
-   "rows_fmt": "88,450",
+   "rows": 88500,
+   "rows_fmt": "88,500",
    "first": "2020-01-02",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 51301,
+     "rows": 51330,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date_end",
       "selling_desc",
@@ -454,18 +454,18 @@
       "price_range_high",
       "wtd_avg_price"
      ],
-     "bytes": 5552388,
+     "bytes": 5555505,
      "file": "cow-bull-prices-national",
      "url": "/data/usda-slaughter-cow-bull-prices/cow-bull-prices-national.csv",
      "report": 2467,
      "code": "LM_CT103",
-     "rows_fmt": "51,301",
+     "rows_fmt": "51,330",
      "size": "5.6 MB"
     },
     {
-     "rows": 37149,
+     "rows": 37170,
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "report_date_end",
       "region_name",
@@ -480,12 +480,12 @@
       "live_price_range_high",
       "live_wtd_avg_price"
      ],
-     "bytes": 3217569,
+     "bytes": 3219398,
      "file": "cow-bull-prices-regional",
      "url": "/data/usda-slaughter-cow-bull-prices/cow-bull-prices-regional.csv",
      "report": 2467,
      "code": "LM_CT103",
-     "rows_fmt": "37,149",
+     "rows_fmt": "37,170",
      "size": "3.2 MB"
     }
    ]
@@ -596,15 +596,15 @@
   },
   {
    "slug": "usda-cattle-premiums-discounts",
-   "rows": 9490,
-   "rows_fmt": "9,490",
+   "rows": 9516,
+   "rows_fmt": "9,516",
    "first": "2020-01-06",
-   "newest": "2026-12-21",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 9490,
+     "rows": 9516,
      "first": "2020-01-06",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "type",
@@ -614,27 +614,27 @@
       "avg_price",
       "price_change"
      ],
-     "bytes": 512469,
+     "bytes": 513869,
      "file": "premiums-discounts",
      "url": "/data/usda-cattle-premiums-discounts/premiums-discounts.csv",
      "report": 2482,
      "code": "LM_CT155",
-     "rows_fmt": "9,490",
+     "rows_fmt": "9,516",
      "size": "0.5 MB"
     }
    ]
   },
   {
    "slug": "usda-export-pork-prices",
-   "rows": 12428,
-   "rows_fmt": "12,428",
+   "rows": 12463,
+   "rows_fmt": "12,463",
    "first": "2020-01-06",
-   "newest": "2026-12-21",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 12064,
+     "rows": 12098,
      "first": "2020-01-06",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "section",
       "report_date",
@@ -645,18 +645,18 @@
       "price_range_high",
       "weighted_average"
      ],
-     "bytes": 969689,
+     "bytes": 972431,
      "file": "export-pork-cuts",
      "url": "/data/usda-export-pork-prices/export-pork-cuts.csv",
      "report": 2508,
      "code": "LM_PK640",
-     "rows_fmt": "12,064",
+     "rows_fmt": "12,098",
      "size": "1.0 MB"
     },
     {
-     "rows": 364,
+     "rows": 365,
      "first": "2020-01-06",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "report_for_date",
@@ -672,27 +672,27 @@
       "pounds_45",
       "pounds_carcass"
      ],
-     "bytes": 47479,
+     "bytes": 47605,
      "file": "export-pork-primal-pounds",
      "url": "/data/usda-export-pork-prices/export-pork-primal-pounds.csv",
      "report": 2508,
      "code": "LM_PK640",
-     "rows_fmt": "364",
-     "size": "47 KB"
+     "rows_fmt": "365",
+     "size": "48 KB"
     }
    ]
   },
   {
    "slug": "usda-weekly-comprehensive-pork-cutout",
-   "rows": 728,
-   "rows_fmt": "728",
+   "rows": 730,
+   "rows_fmt": "730",
    "first": "2020-01-06",
-   "newest": "2026-12-21",
+   "newest": "2026-12-28",
    "files": [
     {
-     "rows": 364,
+     "rows": 365,
      "first": "2020-01-06",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "report_for_date",
@@ -704,18 +704,18 @@
       "avg_cutout_ham",
       "avg_cutout_belly"
      ],
-     "bytes": 24664,
+     "bytes": 24729,
      "file": "comprehensive-pork-cutout",
      "url": "/data/usda-weekly-comprehensive-pork-cutout/comprehensive-pork-cutout.csv",
      "report": 2680,
      "code": "LSDLM_PK680",
-     "rows_fmt": "364",
+     "rows_fmt": "365",
      "size": "25 KB"
     },
     {
-     "rows": 364,
+     "rows": 365,
      "first": "2020-01-06",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "report_date",
       "report_for_date",
@@ -731,12 +731,12 @@
       "pounds_45",
       "pounds_carcass"
      ],
-     "bytes": 53221,
+     "bytes": 53370,
      "file": "comprehensive-pork-primal-pounds",
      "url": "/data/usda-weekly-comprehensive-pork-cutout/comprehensive-pork-primal-pounds.csv",
      "report": 2680,
      "code": "LSDLM_PK680",
-     "rows_fmt": "364",
+     "rows_fmt": "365",
      "size": "53 KB"
     }
    ]
@@ -945,18 +945,18 @@
  "boards": [
   {
    "slug": "beef-prices",
-   "rows": 118250,
-   "rows_fmt": "118,250",
+   "rows": 118312,
+   "rows_fmt": "118,312",
    "first": "2020-01-02",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
      "file": "boxed-beef-cutout-daily",
      "url": "/beef-prices/boxed-beef-cutout-daily.csv",
-     "rows": 1779,
-     "rows_fmt": "1,779",
+     "rows": 1780,
+     "rows_fmt": "1,780",
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "date",
       "choice_cutout",
@@ -981,7 +981,7 @@
       "flank_choice",
       "flank_select"
      ],
-     "bytes": 270684,
+     "bytes": 270834,
      "size": "0.3 MB"
     },
     {
@@ -1143,10 +1143,10 @@
     {
      "file": "boxed-beef-cut-prices-2026",
      "url": "/beef-prices/boxed-beef-cut-prices-2026.csv",
-     "rows": 15002,
-     "rows_fmt": "15,002",
+     "rows": 15063,
+     "rows_fmt": "15,063",
      "first": "2026-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "date",
       "section",
@@ -1163,25 +1163,25 @@
       "trades",
       "pounds"
      ],
-     "bytes": 1837219,
+     "bytes": 1844690,
      "size": "1.8 MB"
     }
    ]
   },
   {
    "slug": "pork-prices",
-   "rows": 180090,
-   "rows_fmt": "180,090",
+   "rows": 180175,
+   "rows_fmt": "180,175",
    "first": "2020-01-02",
-   "newest": "2026-12-24",
+   "newest": "2026-12-28",
    "files": [
     {
      "file": "pork-cutout-daily",
      "url": "/pork-prices/pork-cutout-daily.csv",
-     "rows": 1779,
-     "rows_fmt": "1,779",
+     "rows": 1780,
+     "rows_fmt": "1,780",
      "first": "2020-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "date",
       "carcass",
@@ -1195,7 +1195,7 @@
       "cut_loads",
       "trim_and_process_loads"
      ],
-     "bytes": 135643,
+     "bytes": 135717,
      "size": "0.1 MB"
     },
     {
@@ -1327,10 +1327,10 @@
     {
      "file": "pork-cut-prices-2026",
      "url": "/pork-prices/pork-cut-prices-2026.csv",
-     "rows": 22785,
-     "rows_fmt": "22,785",
+     "rows": 22869,
+     "rows_fmt": "22,869",
      "first": "2026-01-02",
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "columns": [
       "date",
       "section",
@@ -1342,7 +1342,7 @@
       "weighted_average_per_lb",
       "pounds"
      ],
-     "bytes": 2570464,
+     "bytes": 2579736,
      "size": "2.6 MB"
     },
     {
@@ -1458,16 +1458,16 @@
   },
   {
    "slug": "border-truck-waits",
-   "rows": 125622,
-   "rows_fmt": "125,622",
+   "rows": 125925,
+   "rows_fmt": "125,925",
    "first": "2026-09-13",
    "newest": "2026-12-28",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 54805,
-     "rows_fmt": "54,805",
+     "rows": 55102,
+     "rows_fmt": "55,102",
      "first": "2026-09-13",
      "newest": "2026-12-28",
      "columns": [
@@ -1479,14 +1479,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 2082322,
+     "bytes": 2093586,
      "size": "2.1 MB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6099,
-     "rows_fmt": "6,099",
+     "rows": 6105,
+     "rows_fmt": "6,105",
      "first": "",
      "newest": "",
      "columns": [
@@ -1501,7 +1501,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 462821,
+     "bytes": 463263,
      "size": "0.5 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 234844,
-   "rows_fmt": "234,844",
+   "rows": 235385,
+   "rows_fmt": "235,385",
    "first": "2026-09-13",
    "newest": "2026-12-28",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 103508,
-     "rows_fmt": "103,508",
+     "rows": 104020,
+     "rows_fmt": "104,020",
      "first": "2026-09-13",
      "newest": "2026-12-28",
      "columns": [
@@ -1554,14 +1554,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 4789084,
+     "bytes": 4812888,
      "size": "4.8 MB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19521,
-     "rows_fmt": "19,521",
+     "rows": 19550,
+     "rows_fmt": "19,550",
      "first": "",
      "newest": "",
      "columns": [
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1586681,
+     "bytes": 1588947,
      "size": "1.6 MB"
     },
     {
