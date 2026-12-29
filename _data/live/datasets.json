@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T11:50:38+00:00",
- "rows": 824263,
- "rows_fmt": "824,263",
+ "generated": "2026-12-29T16:01:04+00:00",
+ "rows": 824370,
+ "rows_fmt": "824,370",
  "files": 33,
- "all_rows_fmt": "1,605,890",
+ "all_rows_fmt": "1,606,293",
  "all_files": 59,
  "datasets": [
   {
    "slug": "usda-hog-prices",
-   "rows": 115700,
-   "rows_fmt": "115,700",
+   "rows": 115723,
+   "rows_fmt": "115,723",
    "first": "2020-01-02",
-   "newest": "2026-12-28",
+   "newest": "2026-12-29",
    "files": [
     {
      "rows": 64080,
@@ -57,9 +57,9 @@
      "size": "0.7 MB"
     },
     {
-     "rows": 14240,
+     "rows": 14248,
      "first": "2020-01-02",
-     "newest": "2026-12-28",
+     "newest": "2026-12-29",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -77,18 +77,18 @@
       "loineye_area",
       "avg_lean_percent"
      ],
-     "bytes": 1606844,
+     "bytes": 1607742,
      "file": "slaughtered-barrows-gilts",
      "url": "/data/usda-hog-prices/slaughtered-barrows-gilts.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "14,240",
+     "rows_fmt": "14,248",
      "size": "1.6 MB"
     },
     {
-     "rows": 1780,
+     "rows": 1781,
      "first": "2020-01-02",
-     "newest": "2026-12-28",
+     "newest": "2026-12-29",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -100,45 +100,45 @@
       "wtd_avg_base",
       "wtd_avg_net_price"
      ],
-     "bytes": 109286,
+     "bytes": 109347,
      "file": "hog-carcass-measurements",
      "url": "/data/usda-hog-prices/hog-carcass-measurements.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "1,780",
+     "rows_fmt": "1,781",
      "size": "0.1 MB"
     },
     {
-     "rows": 24920,
+     "rows": 24934,
      "first": "2020-01-02",
-     "newest": "2026-12-28",
+     "newest": "2026-12-29",
      "columns": [
       "report_date",
       "for_date_begin",
       "delivery_date",
       "head_count"
      ],
-     "bytes": 985926,
+     "bytes": 986481,
      "file": "scheduled-swine-14-day",
      "url": "/data/usda-hog-prices/scheduled-swine-14-day.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "24,920",
+     "rows_fmt": "24,934",
      "size": "1.0 MB"
     }
    ]
   },
   {
    "slug": "usda-sow-boar-prices",
-   "rows": 129612,
-   "rows_fmt": "129,612",
+   "rows": 129696,
+   "rows_fmt": "129,696",
    "first": "2020-12-07",
-   "newest": "2026-12-28",
+   "newest": "2026-12-29",
    "files": [
     {
-     "rows": 129612,
+     "rows": 129696,
      "first": "2020-12-07",
-     "newest": "2026-12-28",
+     "newest": "2026-12-29",
      "columns": [
       "section",
       "report_date",
@@ -152,12 +152,12 @@
       "avg_weight",
       "total_head"
      ],
-     "bytes": 17429171,
+     "bytes": 17440409,
      "file": "sow-boar-prices-by-region",
      "url": "/data/usda-sow-boar-prices/sow-boar-prices-by-region.csv",
      "report": 3452,
      "code": "LM_HG234",
-     "rows_fmt": "129,612",
+     "rows_fmt": "129,696",
      "size": "17.4 MB"
     }
    ]
@@ -1458,16 +1458,16 @@
   },
   {
    "slug": "border-truck-waits",
-   "rows": 126186,
-   "rows_fmt": "126,186",
+   "rows": 126291,
+   "rows_fmt": "126,291",
    "first": "2026-09-13",
    "newest": "2026-12-29",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 55392,
-     "rows_fmt": "55,392",
+     "rows": 55496,
+     "rows_fmt": "55,496",
      "first": "2026-09-13",
      "newest": "2026-12-29",
      "columns": [
@@ -1479,14 +1479,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 2104496,
+     "bytes": 2108431,
      "size": "2.1 MB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6076,
-     "rows_fmt": "6,076",
+     "rows": 6077,
+     "rows_fmt": "6,077",
      "first": "",
      "newest": "",
      "columns": [
@@ -1501,7 +1501,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 460832,
+     "bytes": 460906,
      "size": "0.5 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 235924,
-   "rows_fmt": "235,924",
+   "rows": 236115,
+   "rows_fmt": "236,115",
    "first": "2026-09-13",
    "newest": "2026-12-29",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 104608,
-     "rows_fmt": "104,608",
+     "rows": 104798,
+     "rows_fmt": "104,798",
      "first": "2026-09-13",
      "newest": "2026-12-29",
      "columns": [
@@ -1554,14 +1554,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 4839901,
+     "bytes": 4848649,
      "size": "4.8 MB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19501,
-     "rows_fmt": "19,501",
+     "rows": 19502,
+     "rows_fmt": "19,502",
      "first": "",
      "newest": "",
      "columns": [
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1585079,
+     "bytes": 1585171,
      "size": "1.6 MB"
     },
     {
