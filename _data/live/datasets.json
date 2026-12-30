@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-30T11:52:45+00:00",
- "rows": 824736,
- "rows_fmt": "824,736",
+ "generated": "2026-12-30T18:55:03+00:00",
+ "rows": 824843,
+ "rows_fmt": "824,843",
  "files": 33,
- "all_rows_fmt": "1,608,242",
+ "all_rows_fmt": "1,609,002",
  "all_files": 59,
  "datasets": [
   {
    "slug": "usda-hog-prices",
-   "rows": 115765,
-   "rows_fmt": "115,765",
+   "rows": 115788,
+   "rows_fmt": "115,788",
    "first": "2020-01-02",
-   "newest": "2026-12-29",
+   "newest": "2026-12-30",
    "files": [
     {
      "rows": 64116,
@@ -57,9 +57,9 @@
      "size": "0.7 MB"
     },
     {
-     "rows": 14248,
+     "rows": 14256,
      "first": "2020-01-02",
-     "newest": "2026-12-29",
+     "newest": "2026-12-30",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -77,18 +77,18 @@
       "loineye_area",
       "avg_lean_percent"
      ],
-     "bytes": 1607742,
+     "bytes": 1608587,
      "file": "slaughtered-barrows-gilts",
      "url": "/data/usda-hog-prices/slaughtered-barrows-gilts.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "14,248",
+     "rows_fmt": "14,256",
      "size": "1.6 MB"
     },
     {
-     "rows": 1781,
+     "rows": 1782,
      "first": "2020-01-02",
-     "newest": "2026-12-29",
+     "newest": "2026-12-30",
      "columns": [
       "report_date",
       "for_date_begin",
@@ -100,45 +100,45 @@
       "wtd_avg_base",
       "wtd_avg_net_price"
      ],
-     "bytes": 109347,
+     "bytes": 109408,
      "file": "hog-carcass-measurements",
      "url": "/data/usda-hog-prices/hog-carcass-measurements.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "1,781",
+     "rows_fmt": "1,782",
      "size": "0.1 MB"
     },
     {
-     "rows": 24934,
+     "rows": 24948,
      "first": "2020-01-02",
-     "newest": "2026-12-29",
+     "newest": "2026-12-30",
      "columns": [
       "report_date",
       "for_date_begin",
       "delivery_date",
       "head_count"
      ],
-     "bytes": 986481,
+     "bytes": 987036,
      "file": "scheduled-swine-14-day",
      "url": "/data/usda-hog-prices/scheduled-swine-14-day.csv",
      "report": 2511,
      "code": "LM_HG201",
-     "rows_fmt": "24,934",
+     "rows_fmt": "24,948",
      "size": "1.0 MB"
     }
    ]
   },
   {
    "slug": "usda-sow-boar-prices",
-   "rows": 129696,
-   "rows_fmt": "129,696",
+   "rows": 129780,
+   "rows_fmt": "129,780",
    "first": "2020-12-07",
-   "newest": "2026-12-29",
+   "newest": "2026-12-30",
    "files": [
     {
-     "rows": 129696,
+     "rows": 129780,
      "first": "2020-12-07",
-     "newest": "2026-12-29",
+     "newest": "2026-12-30",
      "columns": [
       "section",
       "report_date",
@@ -152,13 +152,13 @@
       "avg_weight",
       "total_head"
      ],
-     "bytes": 17440409,
+     "bytes": 17451723,
      "file": "sow-boar-prices-by-region",
      "url": "/data/usda-sow-boar-prices/sow-boar-prices-by-region.csv",
      "report": 3452,
      "code": "LM_HG234",
-     "rows_fmt": "129,696",
-     "size": "17.4 MB"
+     "rows_fmt": "129,780",
+     "size": "17.5 MB"
     }
    ]
   },
@@ -1428,18 +1428,18 @@
   },
   {
    "slug": "reefer-rates",
-   "rows": 31655,
-   "rows_fmt": "31,655",
+   "rows": 31725,
+   "rows_fmt": "31,725",
    "first": "2021-04-19",
-   "newest": "2026-12-21",
+   "newest": "2026-12-28",
    "files": [
     {
      "file": "usda-reefer-truck-rates",
      "url": "/reefer-rates/usda-reefer-truck-rates.csv",
-     "rows": 31655,
-     "rows_fmt": "31,655",
+     "rows": 31725,
+     "rows_fmt": "31,725",
      "first": "2021-04-19",
-     "newest": "2026-12-21",
+     "newest": "2026-12-28",
      "columns": [
       "week_of",
       "origin_district",
@@ -1451,23 +1451,23 @@
       "change_pct",
       "truck_availability"
      ],
-     "bytes": 2626916,
+     "bytes": 2633480,
      "size": "2.6 MB"
     }
    ]
   },
   {
    "slug": "border-truck-waits",
-   "rows": 126828,
-   "rows_fmt": "126,828",
+   "rows": 127053,
+   "rows_fmt": "127,053",
    "first": "2026-09-13",
    "newest": "2026-12-30",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
      "url": "/border-waits/border-truck-wait-readings-2026.csv",
-     "rows": 56029,
-     "rows_fmt": "56,029",
+     "rows": 56245,
+     "rows_fmt": "56,245",
      "first": "2026-09-13",
      "newest": "2026-12-30",
      "columns": [
@@ -1479,14 +1479,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 2128567,
+     "bytes": 2136729,
      "size": "2.1 MB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6081,
-     "rows_fmt": "6,081",
+     "rows": 6090,
+     "rows_fmt": "6,090",
      "first": "",
      "newest": "",
      "columns": [
@@ -1501,7 +1501,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 461164,
+     "bytes": 461782,
      "size": "0.5 MB"
     },
     {
@@ -1527,16 +1527,16 @@
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 237006,
-   "rows_fmt": "237,006",
+   "rows": 237364,
+   "rows_fmt": "237,364",
    "first": "2026-09-13",
    "newest": "2026-12-30",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2026.csv",
-     "rows": 105705,
-     "rows_fmt": "105,705",
+     "rows": 106057,
+     "rows_fmt": "106,057",
      "first": "2026-09-13",
      "newest": "2026-12-30",
      "columns": [
@@ -1554,14 +1554,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 4890402,
+     "bytes": 4906666,
      "size": "4.9 MB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19486,
-     "rows_fmt": "19,486",
+     "rows": 19492,
+     "rows_fmt": "19,492",
      "first": "",
      "newest": "",
      "columns": [
@@ -1577,7 +1577,7 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1583608,
+     "bytes": 1584035,
      "size": "1.6 MB"
     },
     {
