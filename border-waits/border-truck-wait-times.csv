@@ -61,10 +61,10 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 535502,mexico,Brownsville – Veterans International,FAST,Wednesday,11,37.5,2,30,2026-12-30
 535502,mexico,Brownsville – Veterans International,standard,Wednesday,12,60.0,3,30,2026-12-30
 535502,mexico,Brownsville – Veterans International,FAST,Wednesday,12,20.0,2,30,2026-12-30
-535502,mexico,Brownsville – Veterans International,standard,Wednesday,13,53.3,3,30,2026-12-30
-535502,mexico,Brownsville – Veterans International,standard,Wednesday,14,55.0,4,30,2026-12-30
+535502,mexico,Brownsville – Veterans International,standard,Wednesday,13,42.5,4,30,2026-12-30
+535502,mexico,Brownsville – Veterans International,standard,Wednesday,14,46.0,5,30,2026-12-30
 535502,mexico,Brownsville – Veterans International,FAST,Wednesday,14,30.0,1,30,2026-12-30
-535502,mexico,Brownsville – Veterans International,standard,Wednesday,15,35.0,4,30,2026-12-30
+535502,mexico,Brownsville – Veterans International,standard,Wednesday,15,30.0,5,30,2026-12-30
 535502,mexico,Brownsville – Veterans International,FAST,Wednesday,15,0.0,1,30,2026-12-30
 535502,mexico,Brownsville – Veterans International,standard,Wednesday,16,50.0,3,30,2026-12-30
 535502,mexico,Brownsville – Veterans International,standard,Wednesday,17,60.0,3,30,2026-12-30
@@ -181,10 +181,10 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 535503,mexico,Brownsville – Los Indios,standard,Wednesday,10,2.0,5,30,2026-12-30
 535503,mexico,Brownsville – Los Indios,standard,Wednesday,11,4.0,5,30,2026-12-30
 535503,mexico,Brownsville – Los Indios,standard,Wednesday,12,1.7,3,30,2026-12-30
-535503,mexico,Brownsville – Los Indios,standard,Wednesday,13,3.3,3,30,2026-12-30
-535503,mexico,Brownsville – Los Indios,standard,Wednesday,14,3.3,3,30,2026-12-30
+535503,mexico,Brownsville – Los Indios,standard,Wednesday,13,3.8,4,30,2026-12-30
+535503,mexico,Brownsville – Los Indios,standard,Wednesday,14,2.5,4,30,2026-12-30
 535503,mexico,Brownsville – Los Indios,FAST,Wednesday,14,0.0,1,30,2026-12-30
-535503,mexico,Brownsville – Los Indios,standard,Wednesday,15,1.7,3,30,2026-12-30
+535503,mexico,Brownsville – Los Indios,standard,Wednesday,15,1.3,4,30,2026-12-30
 535503,mexico,Brownsville – Los Indios,standard,Wednesday,16,1.7,3,30,2026-12-30
 535503,mexico,Brownsville – Los Indios,standard,Wednesday,17,2.5,2,30,2026-12-30
 535503,mexico,Brownsville – Los Indios,FAST,Wednesday,17,0.0,1,30,2026-12-30
@@ -300,12 +300,12 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 250301,mexico,Calexico – East,FAST,Wednesday,9,8.8,4,30,2026-12-30
 250301,mexico,Calexico – East,standard,Wednesday,10,35.0,4,30,2026-12-30
 250301,mexico,Calexico – East,FAST,Wednesday,10,17.5,4,30,2026-12-30
-250301,mexico,Calexico – East,standard,Wednesday,11,28.3,3,30,2026-12-30
-250301,mexico,Calexico – East,FAST,Wednesday,11,18.3,3,30,2026-12-30
-250301,mexico,Calexico – East,standard,Wednesday,12,40.0,3,30,2026-12-30
-250301,mexico,Calexico – East,FAST,Wednesday,12,21.7,3,30,2026-12-30
-250301,mexico,Calexico – East,standard,Wednesday,13,37.5,2,30,2026-12-30
-250301,mexico,Calexico – East,FAST,Wednesday,13,22.5,2,30,2026-12-30
+250301,mexico,Calexico – East,standard,Wednesday,11,25.0,4,30,2026-12-30
+250301,mexico,Calexico – East,FAST,Wednesday,11,16.3,4,30,2026-12-30
+250301,mexico,Calexico – East,standard,Wednesday,12,33.8,4,30,2026-12-30
+250301,mexico,Calexico – East,FAST,Wednesday,12,20.0,4,30,2026-12-30
+250301,mexico,Calexico – East,standard,Wednesday,13,30.0,3,30,2026-12-30
+250301,mexico,Calexico – East,FAST,Wednesday,13,16.7,3,30,2026-12-30
 250301,mexico,Calexico – East,standard,Wednesday,14,33.3,3,30,2026-12-30
 250301,mexico,Calexico – East,FAST,Wednesday,14,26.7,3,30,2026-12-30
 250301,mexico,Calexico – East,standard,Wednesday,15,48.3,3,30,2026-12-30
@@ -412,9 +412,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 240601,mexico,Columbus,standard,Wednesday,9,8.3,4,30,2026-12-30
 240601,mexico,Columbus,standard,Wednesday,10,9.3,3,30,2026-12-30
 240601,mexico,Columbus,standard,Wednesday,11,4.0,5,30,2026-12-30
-240601,mexico,Columbus,standard,Wednesday,12,4.5,4,30,2026-12-30
+240601,mexico,Columbus,standard,Wednesday,12,3.6,5,30,2026-12-30
 240601,mexico,Columbus,standard,Wednesday,13,5.8,4,30,2026-12-30
-240601,mexico,Columbus,standard,Wednesday,14,4.3,4,30,2026-12-30
+240601,mexico,Columbus,standard,Wednesday,14,3.4,5,30,2026-12-30
 240601,mexico,Columbus,standard,Wednesday,15,3.3,3,30,2026-12-30
 240601,mexico,Columbus,standard,Thursday,8,3.3,3,30,2026-12-30
 240601,mexico,Columbus,standard,Thursday,9,7.0,4,30,2026-12-30
@@ -470,7 +470,7 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 230201,mexico,Del Rio,standard,Wednesday,10,0.0,2,30,2026-12-30
 230201,mexico,Del Rio,standard,Wednesday,11,0.0,1,30,2026-12-30
 230201,mexico,Del Rio,standard,Wednesday,12,0.0,4,30,2026-12-30
-230201,mexico,Del Rio,standard,Wednesday,13,0.0,2,30,2026-12-30
+230201,mexico,Del Rio,standard,Wednesday,13,0.0,3,30,2026-12-30
 230201,mexico,Del Rio,standard,Wednesday,14,0.0,4,30,2026-12-30
 230201,mexico,Del Rio,standard,Wednesday,15,0.0,2,30,2026-12-30
 230201,mexico,Del Rio,standard,Wednesday,16,0.0,3,30,2026-12-30
@@ -539,9 +539,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,9,1.0,5,30,2026-12-30
 260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,10,1.0,5,30,2026-12-30
 260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,11,1.0,5,30,2026-12-30
-260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,12,1.0,4,30,2026-12-30
-260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,13,1.0,4,30,2026-12-30
-260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,14,1.0,4,30,2026-12-30
+260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,12,1.0,5,30,2026-12-30
+260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,13,1.0,5,30,2026-12-30
+260101,mexico,Douglas (Raul Hector Castro),standard,Wednesday,14,1.0,5,30,2026-12-30
 260101,mexico,Douglas (Raul Hector Castro),standard,Thursday,9,1.0,3,30,2026-12-30
 260101,mexico,Douglas (Raul Hector Castro),standard,Thursday,10,1.0,3,30,2026-12-30
 260101,mexico,Douglas (Raul Hector Castro),standard,Thursday,11,1.0,3,30,2026-12-30
@@ -597,9 +597,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,10,4.5,4,30,2026-12-30
 230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,11,4.5,4,30,2026-12-30
 230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,12,15.8,4,30,2026-12-30
-230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,13,15.7,3,30,2026-12-30
-230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,14,20.7,3,30,2026-12-30
-230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,15,41.3,4,30,2026-12-30
+230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,13,12.0,4,30,2026-12-30
+230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,14,15.8,4,30,2026-12-30
+230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,15,39.0,5,30,2026-12-30
 230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,16,48.8,4,30,2026-12-30
 230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,17,48.8,4,30,2026-12-30
 230302,mexico,Eagle Pass – Bridge II,standard,Wednesday,18,60.0,2,30,2026-12-30
@@ -740,12 +740,12 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 240203,mexico,El Paso – Ysleta,FAST,Wednesday,10,23.0,5,30,2026-12-30
 240203,mexico,El Paso – Ysleta,standard,Wednesday,11,39.0,5,30,2026-12-30
 240203,mexico,El Paso – Ysleta,FAST,Wednesday,11,26.0,5,30,2026-12-30
-240203,mexico,El Paso – Ysleta,standard,Wednesday,12,40.0,3,30,2026-12-30
-240203,mexico,El Paso – Ysleta,FAST,Wednesday,12,18.3,3,30,2026-12-30
-240203,mexico,El Paso – Ysleta,standard,Wednesday,13,40.0,3,30,2026-12-30
-240203,mexico,El Paso – Ysleta,FAST,Wednesday,13,20.0,3,30,2026-12-30
-240203,mexico,El Paso – Ysleta,standard,Wednesday,14,36.3,4,30,2026-12-30
-240203,mexico,El Paso – Ysleta,FAST,Wednesday,14,20.0,4,30,2026-12-30
+240203,mexico,El Paso – Ysleta,standard,Wednesday,12,43.8,4,30,2026-12-30
+240203,mexico,El Paso – Ysleta,FAST,Wednesday,12,25.0,4,30,2026-12-30
+240203,mexico,El Paso – Ysleta,standard,Wednesday,13,40.0,4,30,2026-12-30
+240203,mexico,El Paso – Ysleta,FAST,Wednesday,13,21.3,4,30,2026-12-30
+240203,mexico,El Paso – Ysleta,standard,Wednesday,14,38.0,5,30,2026-12-30
+240203,mexico,El Paso – Ysleta,FAST,Wednesday,14,19.0,5,30,2026-12-30
 240203,mexico,El Paso – Ysleta,standard,Wednesday,15,46.7,3,30,2026-12-30
 240203,mexico,El Paso – Ysleta,FAST,Wednesday,15,20.0,3,30,2026-12-30
 240203,mexico,El Paso – Ysleta,standard,Wednesday,16,40.0,4,30,2026-12-30
@@ -1020,8 +1020,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 230403,mexico,Laredo – Colombia Solidarity,FAST,Wednesday,13,6.7,3,30,2026-12-30
 230403,mexico,Laredo – Colombia Solidarity,standard,Wednesday,14,16.7,3,30,2026-12-30
 230403,mexico,Laredo – Colombia Solidarity,FAST,Wednesday,14,8.3,3,30,2026-12-30
-230403,mexico,Laredo – Colombia Solidarity,standard,Wednesday,15,5.0,3,30,2026-12-30
-230403,mexico,Laredo – Colombia Solidarity,FAST,Wednesday,15,8.3,3,30,2026-12-30
+230403,mexico,Laredo – Colombia Solidarity,standard,Wednesday,15,6.3,4,30,2026-12-30
+230403,mexico,Laredo – Colombia Solidarity,FAST,Wednesday,15,7.5,4,30,2026-12-30
 230403,mexico,Laredo – Colombia Solidarity,standard,Wednesday,16,6.7,3,30,2026-12-30
 230403,mexico,Laredo – Colombia Solidarity,FAST,Wednesday,16,3.3,3,30,2026-12-30
 230403,mexico,Laredo – Colombia Solidarity,standard,Wednesday,17,6.7,3,30,2026-12-30
@@ -1222,8 +1222,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 230404,mexico,Laredo – World Trade Bridge,FAST,Wednesday,13,16.7,3,30,2026-12-30
 230404,mexico,Laredo – World Trade Bridge,standard,Wednesday,14,31.7,3,30,2026-12-30
 230404,mexico,Laredo – World Trade Bridge,FAST,Wednesday,14,13.3,3,30,2026-12-30
-230404,mexico,Laredo – World Trade Bridge,standard,Wednesday,15,33.3,3,30,2026-12-30
-230404,mexico,Laredo – World Trade Bridge,FAST,Wednesday,15,16.7,3,30,2026-12-30
+230404,mexico,Laredo – World Trade Bridge,standard,Wednesday,15,25.0,4,30,2026-12-30
+230404,mexico,Laredo – World Trade Bridge,FAST,Wednesday,15,12.5,4,30,2026-12-30
 230404,mexico,Laredo – World Trade Bridge,standard,Wednesday,16,35.0,3,30,2026-12-30
 230404,mexico,Laredo – World Trade Bridge,FAST,Wednesday,16,6.7,3,30,2026-12-30
 230404,mexico,Laredo – World Trade Bridge,standard,Wednesday,17,50.0,3,30,2026-12-30
@@ -1377,8 +1377,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 260201,mexico,Lukeville,standard,Wednesday,9,0.0,1,30,2026-12-30
 260201,mexico,Lukeville,standard,Wednesday,10,0.0,2,30,2026-12-30
 260201,mexico,Lukeville,standard,Wednesday,11,0.0,2,30,2026-12-30
-260201,mexico,Lukeville,standard,Wednesday,12,0.0,2,30,2026-12-30
-260201,mexico,Lukeville,standard,Wednesday,13,0.0,2,30,2026-12-30
+260201,mexico,Lukeville,standard,Wednesday,12,0.0,3,30,2026-12-30
+260201,mexico,Lukeville,standard,Wednesday,13,0.0,3,30,2026-12-30
 260201,mexico,Lukeville,standard,Wednesday,14,0.0,1,30,2026-12-30
 260201,mexico,Lukeville,standard,Wednesday,16,0.0,1,30,2026-12-30
 260201,mexico,Lukeville,standard,Wednesday,17,0.0,1,30,2026-12-30
@@ -1431,8 +1431,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,9,5.0,5,30,2026-12-30
 240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,10,5.0,5,30,2026-12-30
 240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,11,5.0,5,30,2026-12-30
-240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,12,5.0,4,30,2026-12-30
-240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,13,5.0,4,30,2026-12-30
+240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,12,5.0,5,30,2026-12-30
+240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,13,5.0,5,30,2026-12-30
 240401,mexico,Marcelino Serna – Tornillo,standard,Wednesday,14,5.0,3,30,2026-12-30
 240401,mexico,Marcelino Serna – Tornillo,standard,Thursday,6,5.0,3,30,2026-12-30
 240401,mexico,Marcelino Serna – Tornillo,standard,Thursday,7,5.0,3,30,2026-12-30
@@ -1472,9 +1472,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 260301,mexico,Naco,standard,Wednesday,9,2.0,4,30,2026-12-30
 260301,mexico,Naco,standard,Wednesday,10,1.0,5,30,2026-12-30
 260301,mexico,Naco,standard,Wednesday,11,1.0,5,30,2026-12-30
-260301,mexico,Naco,standard,Wednesday,12,2.3,3,30,2026-12-30
-260301,mexico,Naco,standard,Wednesday,13,1.0,4,30,2026-12-30
-260301,mexico,Naco,standard,Wednesday,14,1.0,4,30,2026-12-30
+260301,mexico,Naco,standard,Wednesday,12,2.0,4,30,2026-12-30
+260301,mexico,Naco,standard,Wednesday,13,1.0,5,30,2026-12-30
+260301,mexico,Naco,standard,Wednesday,14,1.0,5,30,2026-12-30
 260301,mexico,Naco,standard,Wednesday,15,1.0,2,30,2026-12-30
 260301,mexico,Naco,standard,Wednesday,16,1.0,2,30,2026-12-30
 260301,mexico,Naco,standard,Thursday,9,1.0,2,30,2026-12-30
@@ -1549,12 +1549,12 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 260402,mexico,Nogales – Mariposa,FAST,Wednesday,10,15.0,5,30,2026-12-30
 260402,mexico,Nogales – Mariposa,standard,Wednesday,11,31.0,5,30,2026-12-30
 260402,mexico,Nogales – Mariposa,FAST,Wednesday,11,22.0,5,30,2026-12-30
-260402,mexico,Nogales – Mariposa,standard,Wednesday,12,43.8,4,30,2026-12-30
-260402,mexico,Nogales – Mariposa,FAST,Wednesday,12,27.5,4,30,2026-12-30
-260402,mexico,Nogales – Mariposa,standard,Wednesday,13,36.3,4,30,2026-12-30
-260402,mexico,Nogales – Mariposa,FAST,Wednesday,13,18.8,4,30,2026-12-30
-260402,mexico,Nogales – Mariposa,standard,Wednesday,14,36.3,4,30,2026-12-30
-260402,mexico,Nogales – Mariposa,FAST,Wednesday,14,17.5,4,30,2026-12-30
+260402,mexico,Nogales – Mariposa,standard,Wednesday,12,36.0,5,30,2026-12-30
+260402,mexico,Nogales – Mariposa,FAST,Wednesday,12,23.0,5,30,2026-12-30
+260402,mexico,Nogales – Mariposa,standard,Wednesday,13,30.0,5,30,2026-12-30
+260402,mexico,Nogales – Mariposa,FAST,Wednesday,13,16.0,5,30,2026-12-30
+260402,mexico,Nogales – Mariposa,standard,Wednesday,14,29.0,5,30,2026-12-30
+260402,mexico,Nogales – Mariposa,FAST,Wednesday,14,15.0,5,30,2026-12-30
 260402,mexico,Nogales – Mariposa,standard,Wednesday,15,31.3,4,30,2026-12-30
 260402,mexico,Nogales – Mariposa,FAST,Wednesday,15,16.3,4,30,2026-12-30
 260402,mexico,Nogales – Mariposa,standard,Wednesday,16,21.3,4,30,2026-12-30
@@ -1703,12 +1703,12 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,9,7.5,2,30,2026-12-30
 250602,mexico,Otay Mesa – Commercial,standard,Wednesday,10,15.0,5,30,2026-12-30
 250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,10,10.0,5,30,2026-12-30
-250602,mexico,Otay Mesa – Commercial,standard,Wednesday,11,16.3,4,30,2026-12-30
-250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,11,8.8,4,30,2026-12-30
-250602,mexico,Otay Mesa – Commercial,standard,Wednesday,12,15.0,3,30,2026-12-30
-250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,12,8.3,3,30,2026-12-30
-250602,mexico,Otay Mesa – Commercial,standard,Wednesday,13,20.0,3,30,2026-12-30
-250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,13,10.0,3,30,2026-12-30
+250602,mexico,Otay Mesa – Commercial,standard,Wednesday,11,16.0,5,30,2026-12-30
+250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,11,9.0,5,30,2026-12-30
+250602,mexico,Otay Mesa – Commercial,standard,Wednesday,12,18.8,4,30,2026-12-30
+250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,12,11.3,4,30,2026-12-30
+250602,mexico,Otay Mesa – Commercial,standard,Wednesday,13,20.0,4,30,2026-12-30
+250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,13,11.3,4,30,2026-12-30
 250602,mexico,Otay Mesa – Commercial,standard,Wednesday,14,7.5,2,30,2026-12-30
 250602,mexico,Otay Mesa – Commercial,FAST,Wednesday,14,5.0,2,30,2026-12-30
 250602,mexico,Otay Mesa – Commercial,standard,Wednesday,15,30.0,1,30,2026-12-30
@@ -1888,8 +1888,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 230502,mexico,Hidalgo/Pharr – Pharr,FAST,Wednesday,13,41.3,4,30,2026-12-30
 230502,mexico,Hidalgo/Pharr – Pharr,standard,Wednesday,14,41.7,3,30,2026-12-30
 230502,mexico,Hidalgo/Pharr – Pharr,FAST,Wednesday,14,36.7,3,30,2026-12-30
-230502,mexico,Hidalgo/Pharr – Pharr,standard,Wednesday,15,40.0,3,30,2026-12-30
-230502,mexico,Hidalgo/Pharr – Pharr,FAST,Wednesday,15,35.7,3,30,2026-12-30
+230502,mexico,Hidalgo/Pharr – Pharr,standard,Wednesday,15,31.3,4,30,2026-12-30
+230502,mexico,Hidalgo/Pharr – Pharr,FAST,Wednesday,15,27.0,4,30,2026-12-30
 230502,mexico,Hidalgo/Pharr – Pharr,standard,Wednesday,16,41.3,4,30,2026-12-30
 230502,mexico,Hidalgo/Pharr – Pharr,FAST,Wednesday,16,36.3,4,30,2026-12-30
 230502,mexico,Hidalgo/Pharr – Pharr,standard,Wednesday,17,40.0,4,30,2026-12-30
@@ -2023,8 +2023,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 240301,mexico,Presidio,standard,Wednesday,10,3.3,3,30,2026-12-30
 240301,mexico,Presidio,standard,Wednesday,11,0.0,4,30,2026-12-30
 240301,mexico,Presidio,standard,Wednesday,12,1.0,5,30,2026-12-30
-240301,mexico,Presidio,standard,Wednesday,13,0.0,3,30,2026-12-30
-240301,mexico,Presidio,standard,Wednesday,14,0.0,3,30,2026-12-30
+240301,mexico,Presidio,standard,Wednesday,13,0.0,4,30,2026-12-30
+240301,mexico,Presidio,standard,Wednesday,14,0.0,4,30,2026-12-30
 240301,mexico,Presidio,standard,Wednesday,15,2.5,4,30,2026-12-30
 240301,mexico,Presidio,standard,Wednesday,16,0.0,1,30,2026-12-30
 240301,mexico,Presidio,standard,Thursday,9,3.8,4,30,2026-12-30
@@ -2083,7 +2083,7 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 230701,mexico,Rio Grande City,standard,Wednesday,11,2.5,2,30,2026-12-30
 230701,mexico,Rio Grande City,standard,Wednesday,12,0.0,4,30,2026-12-30
 230701,mexico,Rio Grande City,standard,Wednesday,13,0.0,3,30,2026-12-30
-230701,mexico,Rio Grande City,standard,Wednesday,14,1.7,3,30,2026-12-30
+230701,mexico,Rio Grande City,standard,Wednesday,14,1.3,4,30,2026-12-30
 230701,mexico,Rio Grande City,standard,Wednesday,15,2.5,4,30,2026-12-30
 230701,mexico,Rio Grande City,standard,Wednesday,16,2.5,2,30,2026-12-30
 230701,mexico,Rio Grande City,standard,Wednesday,17,0.0,2,30,2026-12-30
@@ -2215,9 +2215,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 260802,mexico,San Luis,standard,Wednesday,9,1.7,3,30,2026-12-30
 260802,mexico,San Luis,standard,Wednesday,10,3.8,4,30,2026-12-30
 260802,mexico,San Luis,standard,Wednesday,11,3.8,4,30,2026-12-30
-260802,mexico,San Luis,standard,Wednesday,12,6.3,4,30,2026-12-30
-260802,mexico,San Luis,standard,Wednesday,13,6.7,3,30,2026-12-30
-260802,mexico,San Luis,standard,Wednesday,14,5.0,3,30,2026-12-30
+260802,mexico,San Luis,standard,Wednesday,12,7.0,5,30,2026-12-30
+260802,mexico,San Luis,standard,Wednesday,13,6.3,4,30,2026-12-30
+260802,mexico,San Luis,standard,Wednesday,14,5.0,4,30,2026-12-30
 260802,mexico,San Luis,standard,Wednesday,15,3.3,3,30,2026-12-30
 260802,mexico,San Luis,standard,Wednesday,16,5.0,3,30,2026-12-30
 260802,mexico,San Luis,standard,Wednesday,17,1.7,3,30,2026-12-30
@@ -2322,12 +2322,12 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 240801,mexico,Santa Teresa,FAST,Wednesday,10,31.3,4,30,2026-12-30
 240801,mexico,Santa Teresa,standard,Wednesday,11,36.3,4,30,2026-12-30
 240801,mexico,Santa Teresa,FAST,Wednesday,11,31.7,3,30,2026-12-30
-240801,mexico,Santa Teresa,standard,Wednesday,12,37.5,4,30,2026-12-30
-240801,mexico,Santa Teresa,FAST,Wednesday,12,31.7,3,30,2026-12-30
-240801,mexico,Santa Teresa,standard,Wednesday,13,38.8,4,30,2026-12-30
-240801,mexico,Santa Teresa,FAST,Wednesday,13,31.7,3,30,2026-12-30
-240801,mexico,Santa Teresa,standard,Wednesday,14,42.5,4,30,2026-12-30
-240801,mexico,Santa Teresa,FAST,Wednesday,14,41.7,3,30,2026-12-30
+240801,mexico,Santa Teresa,standard,Wednesday,12,38.0,5,30,2026-12-30
+240801,mexico,Santa Teresa,FAST,Wednesday,12,32.5,4,30,2026-12-30
+240801,mexico,Santa Teresa,standard,Wednesday,13,37.0,5,30,2026-12-30
+240801,mexico,Santa Teresa,FAST,Wednesday,13,30.0,4,30,2026-12-30
+240801,mexico,Santa Teresa,standard,Wednesday,14,38.0,5,30,2026-12-30
+240801,mexico,Santa Teresa,FAST,Wednesday,14,35.0,4,30,2026-12-30
 240801,mexico,Santa Teresa,standard,Wednesday,15,42.5,4,30,2026-12-30
 240801,mexico,Santa Teresa,FAST,Wednesday,15,38.3,3,30,2026-12-30
 240801,mexico,Santa Teresa,standard,Wednesday,16,31.3,4,30,2026-12-30
@@ -2426,7 +2426,7 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 250501,mexico,Tecate,standard,Wednesday,9,18.8,4,30,2026-12-30
 250501,mexico,Tecate,standard,Wednesday,10,15.0,3,30,2026-12-30
 250501,mexico,Tecate,standard,Wednesday,11,13.8,4,30,2026-12-30
-250501,mexico,Tecate,standard,Wednesday,12,15.0,1,30,2026-12-30
+250501,mexico,Tecate,standard,Wednesday,12,15.0,2,30,2026-12-30
 250501,mexico,Tecate,standard,Wednesday,13,15.0,4,30,2026-12-30
 250501,mexico,Tecate,standard,Wednesday,14,15.0,2,30,2026-12-30
 250501,mexico,Tecate,standard,Wednesday,15,13.8,4,30,2026-12-30
@@ -2594,9 +2594,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 300401,canada,Blaine – Pacific Highway,standard,Wednesday,8,13.0,5,30,2026-12-30
 300401,canada,Blaine – Pacific Highway,standard,Wednesday,9,7.0,5,30,2026-12-30
 300401,canada,Blaine – Pacific Highway,standard,Wednesday,10,10.0,4,30,2026-12-30
-300401,canada,Blaine – Pacific Highway,standard,Wednesday,11,5.0,3,30,2026-12-30
-300401,canada,Blaine – Pacific Highway,standard,Wednesday,12,2.5,2,30,2026-12-30
-300401,canada,Blaine – Pacific Highway,standard,Wednesday,13,3.3,3,30,2026-12-30
+300401,canada,Blaine – Pacific Highway,standard,Wednesday,11,5.0,4,30,2026-12-30
+300401,canada,Blaine – Pacific Highway,standard,Wednesday,12,5.0,3,30,2026-12-30
+300401,canada,Blaine – Pacific Highway,standard,Wednesday,13,3.8,4,30,2026-12-30
 300401,canada,Blaine – Pacific Highway,standard,Wednesday,15,2.5,2,30,2026-12-30
 300401,canada,Blaine – Pacific Highway,standard,Wednesday,16,3.3,3,30,2026-12-30
 300401,canada,Blaine – Pacific Highway,standard,Wednesday,17,2.5,4,30,2026-12-30
@@ -2762,9 +2762,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,11,19.0,10,30,2026-12-30
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,12,11.4,10,30,2026-12-30
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,13,12.7,10,30,2026-12-30
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,14,9.1,9,30,2026-12-30
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,15,11.9,7,30,2026-12-30
-090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,16,11.2,9,30,2026-12-30
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,14,15.3,11,30,2026-12-30
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,15,16.8,9,30,2026-12-30
+090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,16,14.6,10,30,2026-12-30
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,17,2.9,7,30,2026-12-30
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,18,3.8,8,30,2026-12-30
 090101,canada,Buffalo/Niagara Falls – Peace Bridge,standard,Wednesday,19,3.5,8,30,2026-12-30
@@ -2903,6 +2903,7 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 011503,canada,Calais – International Avenue,standard,Tuesday,15,0.0,4,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Tuesday,16,0.0,4,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Tuesday,17,0.0,2,30,2026-12-30
+011503,canada,Calais – International Avenue,standard,Tuesday,18,0.0,1,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Tuesday,19,0.0,3,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Tuesday,21,1.0,3,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Tuesday,22,0.0,4,30,2026-12-30
@@ -2921,8 +2922,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 011503,canada,Calais – International Avenue,standard,Wednesday,11,0.0,4,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Wednesday,12,0.0,4,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Wednesday,13,0.0,5,30,2026-12-30
-011503,canada,Calais – International Avenue,standard,Wednesday,14,0.0,3,30,2026-12-30
-011503,canada,Calais – International Avenue,standard,Wednesday,15,0.0,1,30,2026-12-30
+011503,canada,Calais – International Avenue,standard,Wednesday,14,0.0,4,30,2026-12-30
+011503,canada,Calais – International Avenue,standard,Wednesday,15,0.0,2,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Wednesday,16,0.0,3,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Wednesday,17,0.0,2,30,2026-12-30
 011503,canada,Calais – International Avenue,standard,Wednesday,18,0.0,2,30,2026-12-30
@@ -3110,10 +3111,10 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 071201,canada,Champlain,FAST,Wednesday,13,0.0,3,30,2026-12-30
 071201,canada,Champlain,standard,Wednesday,14,1.3,4,30,2026-12-30
 071201,canada,Champlain,FAST,Wednesday,14,0.0,4,30,2026-12-30
-071201,canada,Champlain,standard,Wednesday,15,5.0,2,30,2026-12-30
-071201,canada,Champlain,FAST,Wednesday,15,0.0,2,30,2026-12-30
-071201,canada,Champlain,standard,Wednesday,16,1.7,3,30,2026-12-30
-071201,canada,Champlain,FAST,Wednesday,16,0.0,3,30,2026-12-30
+071201,canada,Champlain,standard,Wednesday,15,3.3,3,30,2026-12-30
+071201,canada,Champlain,FAST,Wednesday,15,0.0,3,30,2026-12-30
+071201,canada,Champlain,standard,Wednesday,16,1.3,4,30,2026-12-30
+071201,canada,Champlain,FAST,Wednesday,16,0.0,4,30,2026-12-30
 071201,canada,Champlain,standard,Wednesday,18,0.0,4,30,2026-12-30
 071201,canada,Champlain,FAST,Wednesday,18,0.0,2,30,2026-12-30
 071201,canada,Champlain,standard,Wednesday,19,0.0,1,30,2026-12-30
@@ -3291,8 +3292,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 020901,canada,Derby Line,standard,Wednesday,11,0.0,4,30,2026-12-30
 020901,canada,Derby Line,standard,Wednesday,12,0.0,2,30,2026-12-30
 020901,canada,Derby Line,standard,Wednesday,13,0.0,3,30,2026-12-30
-020901,canada,Derby Line,standard,Wednesday,14,0.0,1,30,2026-12-30
+020901,canada,Derby Line,standard,Wednesday,14,0.0,2,30,2026-12-30
 020901,canada,Derby Line,standard,Wednesday,15,0.0,2,30,2026-12-30
+020901,canada,Derby Line,standard,Wednesday,16,0.0,1,30,2026-12-30
 020901,canada,Derby Line,standard,Wednesday,17,0.0,2,30,2026-12-30
 020901,canada,Derby Line,standard,Wednesday,19,0.0,1,30,2026-12-30
 020901,canada,Derby Line,standard,Wednesday,20,0.0,2,30,2026-12-30
@@ -3454,11 +3456,11 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,12,4.0,5,30,2026-12-30
 380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,13,3.8,4,30,2026-12-30
 380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,13,2.5,4,30,2026-12-30
-380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,14,6.3,4,30,2026-12-30
-380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,14,3.8,4,30,2026-12-30
-380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,15,7.5,4,30,2026-12-30
-380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,15,1.7,3,30,2026-12-30
-380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,16,11.3,4,30,2026-12-30
+380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,14,5.0,5,30,2026-12-30
+380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,14,3.0,5,30,2026-12-30
+380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,15,7.0,5,30,2026-12-30
+380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,15,1.3,4,30,2026-12-30
+380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,16,9.0,5,30,2026-12-30
 380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,16,3.3,3,30,2026-12-30
 380001,canada,Detroit – Ambassador Bridge,standard,Wednesday,17,6.8,4,30,2026-12-30
 380001,canada,Detroit – Ambassador Bridge,FAST,Wednesday,17,1.7,3,30,2026-12-30
@@ -3630,7 +3632,7 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 380002,canada,Detroit – Windsor Tunnel,standard,Wednesday,12,4.0,5,30,2026-12-30
 380002,canada,Detroit – Windsor Tunnel,standard,Wednesday,13,2.5,4,30,2026-12-30
 380002,canada,Detroit – Windsor Tunnel,standard,Wednesday,14,2.5,4,30,2026-12-30
-380002,canada,Detroit – Windsor Tunnel,standard,Wednesday,15,1.8,4,30,2026-12-30
+380002,canada,Detroit – Windsor Tunnel,standard,Wednesday,15,1.4,5,30,2026-12-30
 380002,canada,Detroit – Windsor Tunnel,standard,Thursday,6,3.8,4,30,2026-12-30
 380002,canada,Detroit – Windsor Tunnel,standard,Thursday,7,2.5,4,30,2026-12-30
 380002,canada,Detroit – Windsor Tunnel,standard,Thursday,8,3.8,4,30,2026-12-30
@@ -3765,11 +3767,11 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 380102,canada,Detroit – Gordie Howe International Bridge,FAST,Wednesday,12,5.0,1,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,13,3.8,4,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,FAST,Wednesday,13,5.0,1,30,2026-12-30
-380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,14,5.0,4,30,2026-12-30
+380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,14,4.0,5,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,FAST,Wednesday,14,5.0,1,30,2026-12-30
-380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,15,5.0,4,30,2026-12-30
+380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,15,4.0,5,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,FAST,Wednesday,15,10.0,1,30,2026-12-30
-380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,16,5.0,4,30,2026-12-30
+380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,16,4.0,5,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,FAST,Wednesday,16,5.0,1,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,standard,Wednesday,17,5.0,4,30,2026-12-30
 380102,canada,Detroit – Gordie Howe International Bridge,FAST,Wednesday,17,5.0,1,30,2026-12-30
@@ -4107,8 +4109,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 010601,canada,Houlton,standard,Wednesday,11,2.8,4,30,2026-12-30
 010601,canada,Houlton,standard,Wednesday,12,5.0,3,30,2026-12-30
 010601,canada,Houlton,standard,Wednesday,13,2.5,4,30,2026-12-30
-010601,canada,Houlton,standard,Wednesday,14,0.7,3,30,2026-12-30
-010601,canada,Houlton,standard,Wednesday,15,2.3,3,30,2026-12-30
+010601,canada,Houlton,standard,Wednesday,14,1.0,4,30,2026-12-30
+010601,canada,Houlton,standard,Wednesday,15,2.3,4,30,2026-12-30
 010601,canada,Houlton,standard,Wednesday,16,2.7,3,30,2026-12-30
 010601,canada,Houlton,standard,Wednesday,17,2.0,3,30,2026-12-30
 010601,canada,Houlton,standard,Wednesday,18,3.7,3,30,2026-12-30
@@ -4268,9 +4270,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 360401,canada,International Falls,standard,Wednesday,11,0.0,2,30,2026-12-30
 360401,canada,International Falls,standard,Wednesday,12,0.0,5,30,2026-12-30
 360401,canada,International Falls,standard,Wednesday,13,0.0,3,30,2026-12-30
-360401,canada,International Falls,standard,Wednesday,14,0.0,4,30,2026-12-30
-360401,canada,International Falls,standard,Wednesday,15,0.0,3,30,2026-12-30
-360401,canada,International Falls,standard,Wednesday,16,0.0,4,30,2026-12-30
+360401,canada,International Falls,standard,Wednesday,14,0.0,5,30,2026-12-30
+360401,canada,International Falls,standard,Wednesday,15,0.0,4,30,2026-12-30
+360401,canada,International Falls,standard,Wednesday,16,0.0,5,30,2026-12-30
 360401,canada,International Falls,standard,Wednesday,17,0.0,4,30,2026-12-30
 360401,canada,International Falls,standard,Wednesday,18,0.0,3,30,2026-12-30
 360401,canada,International Falls,standard,Wednesday,19,0.0,2,30,2026-12-30
@@ -4423,7 +4425,7 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 010401,canada,Jackman,standard,Wednesday,12,0.0,4,30,2026-12-30
 010401,canada,Jackman,standard,Wednesday,13,0.0,3,30,2026-12-30
 010401,canada,Jackman,standard,Wednesday,14,0.0,3,30,2026-12-30
-010401,canada,Jackman,standard,Wednesday,15,0.0,2,30,2026-12-30
+010401,canada,Jackman,standard,Wednesday,15,0.0,3,30,2026-12-30
 010401,canada,Jackman,standard,Wednesday,16,0.0,3,30,2026-12-30
 010401,canada,Jackman,standard,Wednesday,17,0.0,3,30,2026-12-30
 010401,canada,Jackman,standard,Wednesday,19,0.0,2,30,2026-12-30
@@ -4579,9 +4581,9 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,11,0.8,10,30,2026-12-30
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,12,2.8,10,30,2026-12-30
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,13,5.4,10,30,2026-12-30
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,14,9.1,10,30,2026-12-30
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,15,11.2,6,30,2026-12-30
-090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,16,11.2,9,30,2026-12-30
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,14,9.2,12,30,2026-12-30
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,15,8.6,8,30,2026-12-30
+090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,16,10.3,10,30,2026-12-30
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,17,6.9,7,30,2026-12-30
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,18,1.6,8,30,2026-12-30
 090104,canada,Buffalo/Niagara Falls – Lewiston Bridge,standard,Wednesday,19,4.4,8,30,2026-12-30
@@ -4716,8 +4718,8 @@ port_number,border,crossing,lane,weekday,hour_local,average_wait_min,readings,wi
 302301,canada,Lynden,standard,Wednesday,8,2.0,5,30,2026-12-30
 302301,canada,Lynden,standard,Wednesday,9,1.0,5,30,2026-12-30
 302301,canada,Lynden,standard,Wednesday,10,2.0,5,30,2026-12-30
-302301,canada,Lynden,standard,Wednesday,11,3.8,4,30,2026-12-30
-302301,canada,Lynden,standard,Wednesday,12,1.3,4,30,2026-12-30
+302301,canada,Lynden,standard,Wednesday,11,4.0,5,30,2026-12-30
+302301,canada,Lynden,standard,Wednesday,12,2.0,5,30,2026-12-30
 302301,canada,Lynden,standard,Wednesday,13,1.7,3,30,2026-12-30
 302301,canada,Lynden,standard,Wednesday,14,0.0,2,30,2026-12-30
 302301,canada,Lynden,standard,Wednesday,15,5.0,3,30,2026-12-30
@@ -4853,8 +4855,8 @@ L01901,canada,Madawaska,standard,Wednesday,10,1.6,5,30,2026-12-30
 L01901,canada,Madawaska,standard,Wednesday,11,4.8,5,30,2026-12-30
 L01901,canada,Madawaska,standard,Wednesday,12,3.0,4,30,2026-12-30
 L01901,canada,Madawaska,standard,Wednesday,13,3.8,5,30,2026-12-30
-L01901,canada,Madawaska,standard,Wednesday,14,8.8,4,30,2026-12-30
-L01901,canada,Madawaska,standard,Wednesday,15,8.0,4,30,2026-12-30
+L01901,canada,Madawaska,standard,Wednesday,14,8.0,5,30,2026-12-30
+L01901,canada,Madawaska,standard,Wednesday,15,6.4,5,30,2026-12-30
 L01901,canada,Madawaska,standard,Wednesday,16,2.0,4,30,2026-12-30
 L01901,canada,Madawaska,standard,Wednesday,17,1.0,4,30,2026-12-30
 L01901,canada,Madawaska,standard,Wednesday,18,0.0,4,30,2026-12-30
@@ -5140,6 +5142,8 @@ L01901,canada,Madawaska,standard,Sunday,23,0.0,2,30,2026-12-30
 021101,canada,Norton,standard,Wednesday,11,0.0,1,30,2026-12-30
 021101,canada,Norton,standard,Wednesday,12,0.0,1,30,2026-12-30
 021101,canada,Norton,standard,Wednesday,13,0.0,1,30,2026-12-30
+021101,canada,Norton,standard,Wednesday,14,0.0,1,30,2026-12-30
+021101,canada,Norton,standard,Wednesday,16,0.0,1,30,2026-12-30
 021101,canada,Norton,standard,Wednesday,17,0.0,1,30,2026-12-30
 021101,canada,Norton,standard,Wednesday,19,0.0,1,30,2026-12-30
 021101,canada,Norton,standard,Wednesday,20,0.0,2,30,2026-12-30
@@ -5193,9 +5197,9 @@ L01901,canada,Madawaska,standard,Sunday,23,0.0,2,30,2026-12-30
 070101,canada,Ogdensburg,standard,Tuesday,13,1.5,2,30,2026-12-30
 070101,canada,Ogdensburg,standard,Tuesday,14,1.0,2,30,2026-12-30
 070101,canada,Ogdensburg,standard,Tuesday,15,1.0,4,30,2026-12-30
-070101,canada,Ogdensburg,standard,Tuesday,16,0.7,3,30,2026-12-30
-070101,canada,Ogdensburg,standard,Tuesday,17,1.5,2,30,2026-12-30
-070101,canada,Ogdensburg,standard,Tuesday,18,0.5,2,30,2026-12-30
+070101,canada,Ogdensburg,standard,Tuesday,16,0.8,4,30,2026-12-30
+070101,canada,Ogdensburg,standard,Tuesday,17,1.3,3,30,2026-12-30
+070101,canada,Ogdensburg,standard,Tuesday,18,0.7,3,30,2026-12-30
 070101,canada,Ogdensburg,standard,Tuesday,19,0.5,2,30,2026-12-30
 070101,canada,Ogdensburg,standard,Tuesday,20,1.0,1,30,2026-12-30
 070101,canada,Ogdensburg,standard,Tuesday,21,0.0,4,30,2026-12-30
@@ -5212,7 +5216,7 @@ L01901,canada,Madawaska,standard,Sunday,23,0.0,2,30,2026-12-30
 070101,canada,Ogdensburg,standard,Wednesday,11,0.0,3,30,2026-12-30
 070101,canada,Ogdensburg,standard,Wednesday,13,1.0,3,30,2026-12-30
 070101,canada,Ogdensburg,standard,Wednesday,14,1.0,1,30,2026-12-30
-070101,canada,Ogdensburg,standard,Wednesday,15,1.0,2,30,2026-12-30
+070101,canada,Ogdensburg,standard,Wednesday,15,1.0,3,30,2026-12-30
 070101,canada,Ogdensburg,standard,Wednesday,16,1.0,2,30,2026-12-30
 070101,canada,Ogdensburg,standard,Wednesday,18,1.0,1,30,2026-12-30
 070101,canada,Ogdensburg,standard,Wednesday,19,0.5,2,30,2026-12-30
@@ -5348,9 +5352,9 @@ L01901,canada,Madawaska,standard,Sunday,23,0.0,2,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,10,10.0,3,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,11,8.0,3,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,12,11.3,3,30,2026-12-30
-340101,canada,Pembina,standard,Wednesday,13,8.0,2,30,2026-12-30
+340101,canada,Pembina,standard,Wednesday,13,5.3,3,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,14,4.0,2,30,2026-12-30
-340101,canada,Pembina,standard,Wednesday,15,14.5,2,30,2026-12-30
+340101,canada,Pembina,standard,Wednesday,15,9.7,3,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,16,4.0,2,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,17,16.0,1,30,2026-12-30
 340101,canada,Pembina,standard,Wednesday,18,15.0,2,30,2026-12-30
@@ -5561,8 +5565,8 @@ L01901,canada,Madawaska,standard,Sunday,23,0.0,2,30,2026-12-30
 380201,canada,Port Huron – Bluewater Bridge,FAST,Wednesday,13,0.3,4,30,2026-12-30
 380201,canada,Port Huron – Bluewater Bridge,standard,Wednesday,14,1.7,3,30,2026-12-30
 380201,canada,Port Huron – Bluewater Bridge,FAST,Wednesday,14,0.7,3,30,2026-12-30
-380201,canada,Port Huron – Bluewater Bridge,standard,Wednesday,15,9.3,3,30,2026-12-30
-380201,canada,Port Huron – Bluewater Bridge,FAST,Wednesday,15,2.3,3,30,2026-12-30
+380201,canada,Port Huron – Bluewater Bridge,standard,Wednesday,15,10.8,4,30,2026-12-30
+380201,canada,Port Huron – Bluewater Bridge,FAST,Wednesday,15,3.8,4,30,2026-12-30
 380201,canada,Port Huron – Bluewater Bridge,standard,Wednesday,16,20.8,4,30,2026-12-30
 380201,canada,Port Huron – Bluewater Bridge,FAST,Wednesday,16,5.5,4,30,2026-12-30
 380201,canada,Port Huron – Bluewater Bridge,standard,Wednesday,17,12.0,4,30,2026-12-30
@@ -5765,8 +5769,8 @@ L01901,canada,Madawaska,standard,Sunday,23,0.0,2,30,2026-12-30
 380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,13,0.0,4,30,2026-12-30
 380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,14,0.0,1,30,2026-12-30
 380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,15,0.0,3,30,2026-12-30
-380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,16,0.0,3,30,2026-12-30
-380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,17,0.0,4,30,2026-12-30
+380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,16,0.0,4,30,2026-12-30
+380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,17,0.0,5,30,2026-12-30
 380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,18,0.0,4,30,2026-12-30
 380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,19,0.0,3,30,2026-12-30
 380301,canada,Sault Ste. Marie – International Bridge - SSM,standard,Wednesday,20,0.0,4,30,2026-12-30
