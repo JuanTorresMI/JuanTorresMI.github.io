@@ -1,36 +1,36 @@
 {
  "ready": true,
- "generated": "2026-12-31T11:47:11.000Z",
- "checked": "Dec 31, 6 AM (Michigan time)",
+ "generated": "2026-12-31T19:47:11.000Z",
+ "checked": "Dec 31, 2 PM (Michigan time)",
  "today": "Dec 31, 2026",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "920",
-   "left": "99,080",
+   "used": "1,690",
+   "left": "98,310",
    "limit": "100,000 a day",
-   "pct": "0.9%",
-   "w": 0.9
+   "pct": "1.7%",
+   "w": 1.7
   },
   {
    "what": "Database rows read",
-   "used": "13,764,740",
+   "used": "24,885,820",
    "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "275%",
+   "pct": "498%",
    "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "27,930",
-   "left": "72,070",
+   "used": "49,080",
+   "left": "50,920",
    "limit": "100,000 a day",
-   "pct": "28%",
-   "w": 27.9
+   "pct": "49%",
+   "w": 49.1
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "175 MB",
+   "used": "176 MB",
    "left": "4.8 GB",
    "limit": "5.0 GB",
    "pct": "3.5%",
@@ -38,10 +38,10 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "373 ms",
-   "left": "over by 363 ms",
+   "used": "256 ms",
+   "left": "over by 246 ms",
    "limit": "10 ms a run",
-   "pct": "3734%",
+   "pct": "2563%",
    "w": 100
   },
   {
@@ -56,11 +56,11 @@
  "days": [
   {
    "day": "Thu, Dec 31",
-   "requests": "920",
+   "requests": "1,690",
    "errors": "0",
-   "rows_read": "13,764,740",
-   "rows_written": "27,930",
-   "cpu50": "373 ms",
+   "rows_read": "24,885,820",
+   "rows_written": "49,080",
+   "cpu50": "256 ms",
    "cpu": "1443 ms"
   },
   {
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "920",
-  "requests_left": "99,080",
-  "rows_read": "13,764,740",
-  "rows_written": "27,930",
-  "size": "175 MB",
-  "cpu": "373 ms"
+  "requests": "1,690",
+  "requests_left": "98,310",
+  "rows_read": "24,885,820",
+  "rows_written": "49,080",
+  "size": "176 MB",
+  "cpu": "256 ms"
  },
  "errors_30": "60",
  "cpu_over": true,
