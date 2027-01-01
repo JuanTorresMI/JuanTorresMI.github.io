@@ -1,36 +1,36 @@
 {
  "ready": true,
- "generated": "2027-01-01T03:47:11.000Z",
- "checked": "Dec 31, 10 PM (Michigan time)",
+ "generated": "2027-01-01T11:47:11.000Z",
+ "checked": "Jan 1, 6 AM (Michigan time)",
  "today": "Jan 1, 2027",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "270",
-   "left": "99,730",
+   "used": "760",
+   "left": "99,240",
    "limit": "100,000 a day",
-   "pct": "0.3%",
-   "w": 0.3
+   "pct": "0.8%",
+   "w": 0.8
   },
   {
    "what": "Database rows read",
-   "used": "3,404,250",
-   "left": "1,595,750",
+   "used": "11,872,290",
+   "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "68%",
-   "w": 68.1
+   "pct": "237%",
+   "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "172,600",
+   "used": "185,460",
    "left": "0",
    "limit": "100,000 a day",
-   "pct": "173%",
+   "pct": "185%",
    "w": 100
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "186 MB",
+   "used": "187 MB",
    "left": "4.8 GB",
    "limit": "5.0 GB",
    "pct": "3.7%",
@@ -38,10 +38,10 @@
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "192 ms",
-   "left": "over by 182 ms",
+   "used": "230 ms",
+   "left": "over by 220 ms",
    "limit": "10 ms a run",
-   "pct": "1925%",
+   "pct": "2296%",
    "w": 100
   },
   {
@@ -56,11 +56,11 @@
  "days": [
   {
    "day": "Fri, Jan 1",
-   "requests": "270",
+   "requests": "760",
    "errors": "0",
-   "rows_read": "3,404,250",
-   "rows_written": "172,600",
-   "cpu50": "192 ms",
+   "rows_read": "11,872,290",
+   "rows_written": "185,460",
+   "cpu50": "230 ms",
    "cpu": "3035 ms"
   },
   {
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "270",
-  "requests_left": "99,730",
-  "rows_read": "3,404,250",
-  "rows_written": "172,600",
-  "size": "186 MB",
-  "cpu": "192 ms"
+  "requests": "760",
+  "requests_left": "99,240",
+  "rows_read": "11,872,290",
+  "rows_written": "185,460",
+  "size": "187 MB",
+  "cpu": "230 ms"
  },
  "errors_30": "60",
  "cpu_over": true,
