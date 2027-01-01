@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:19:12.848Z",
+ "updated": "2027-01-01T04:01:11.062Z",
  "checked": "Dec 31, 2026",
  "shop_url": "https://share.collx.app/JuanJulio",
  "feedback": {
@@ -64,7 +64,7 @@
    "rookie": false,
    "auto": false,
    "photo": "/mma-cards/photos/144.webp",
-   "price": "$116.99",
+   "price": "$103.99",
    "listed": "Nov 2, 2026",
    "ebay": "https://www.ebay.com/itm/800970339073"
   },
@@ -126,10 +126,10 @@
   },
   {
    "id": 2245,
-   "name": "2026 Topps Royalty UFC - Regalia Relics Purple Vinicius Oliveira #RR-VO",
+   "name": "2026 Topps Royalty UFC #RR-VO Vinicius Oliveira, Purple",
    "player": "Vinicius Oliveira",
-   "set": "",
-   "parallel": "",
+   "set": "2026 Topps Royalty UFC",
+   "parallel": "Purple",
    "serial": "",
    "rookie": false,
    "auto": false,
@@ -391,6 +391,20 @@
    "ebay": "https://www.ebay.com/itm/800970339376"
   },
   {
+   "id": 380,
+   "name": "2025 Stadium Club UFC #198 Kevin Holland",
+   "player": "Kevin Holland",
+   "set": "2025 Stadium Club UFC",
+   "parallel": "",
+   "serial": "",
+   "rookie": false,
+   "auto": false,
+   "photo": "/mma-cards/photos/380.webp",
+   "price": "$3.16",
+   "listed": "Nov 3, 2026",
+   "ebay": "https://www.ebay.com/itm/800970321846"
+  },
+  {
    "id": 2248,
    "name": "2023 Panini Prizm UFC #89 Petr Yan, Blue Prizms",
    "player": "Petr Yan",
@@ -400,7 +414,7 @@
    "rookie": false,
    "auto": false,
    "photo": "/mma-cards/photos/2248.webp",
-   "price": "$3.20",
+   "price": "$3.15",
    "listed": "Dec 4, 2026",
    "ebay": "https://www.ebay.com/itm/801003518770"
   },
@@ -414,23 +428,9 @@
    "rookie": false,
    "auto": false,
    "photo": "/mma-cards/photos/2249.webp",
-   "price": "$3.20",
+   "price": "$3.15",
    "listed": "Dec 4, 2026",
    "ebay": "https://www.ebay.com/itm/801003591710"
-  },
-  {
-   "id": 380,
-   "name": "2025 Stadium Club UFC #198 Kevin Holland",
-   "player": "Kevin Holland",
-   "set": "2025 Stadium Club UFC",
-   "parallel": "",
-   "serial": "",
-   "rookie": false,
-   "auto": false,
-   "photo": "/mma-cards/photos/380.webp",
-   "price": "$3.16",
-   "listed": "Nov 3, 2026",
-   "ebay": "https://www.ebay.com/itm/800970321846"
   },
   {
    "id": 569,
@@ -10095,18 +10095,18 @@
  ],
  "scanner": {
   "calls": "4,100",
-  "asks": "99,226",
-  "finds": "355",
+  "asks": "99,569",
+  "finds": "361",
   "bought": "1",
-  "under": "54%",
+  "under": "55%",
   "kinds": [
    {
     "what": "lead",
-    "n": "203"
+    "n": "206"
    },
    {
     "what": "unpriced",
-    "n": "79"
+    "n": "82"
    },
    {
     "what": "underpriced against other listings",
@@ -10123,6 +10123,30 @@
   ]
  },
  "finds": [
+  {
+   "found": "Dec 18, 2026",
+   "title": "2026 Topps Chrome UFC Jiri Prochazka Lineage Auto #CCA-JP",
+   "image": "https://i.ebayimg.com/images/g/LB8AAeSwYrdrJKSG/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$19.00",
+   "worth": "$27.24",
+   "under": "30%",
+   "lot": null,
+   "basis": "est. from 1 sale, 4 asks for this card, 1 sale of similar cards, 3 asks for similar cards · confidence 4 of 5",
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Dec 18, 2026",
+   "title": "2010 Topps UFC #16 Randy Couture Autographed Signed",
+   "image": "https://i.ebayimg.com/images/g/xOwAAeSw45hrJHv2/s-l225.jpg",
+   "how": "the any-UFC sweep",
+   "cost": "$27.49",
+   "worth": "$56.47",
+   "under": "51%",
+   "lot": null,
+   "basis": "est. from 2 sales, 2 asks for this card, 16 asks for similar cards · confidence 4 of 5",
+   "buying": "Best Offer"
+  },
   {
    "found": "Dec 17, 2026",
    "title": "2026 Topps Chrome UFC #128 Diego Lopes - Gold Mini Diamonds Refractor /50",
@@ -10145,6 +10169,18 @@
    "under": "73%",
    "lot": null,
    "basis": "est. from 1 ask for this card, 1 sale of similar cards, 15 asks for similar cards · confidence 3 of 5",
+   "buying": "Best Offer"
+  },
+  {
+   "found": "Dec 17, 2026",
+   "title": "Topps Royalty Rookie Jumbo Relic Gabriel Bonfim UFC Serial Numbered Card 3/10",
+   "image": "https://i.ebayimg.com/images/g/1GUAAeSwl~RrJBr1/s-l225.jpg",
+   "how": "the fight-card hunt list",
+   "cost": "$61.00",
+   "worth": null,
+   "under": null,
+   "lot": null,
+   "basis": null,
    "buying": "Best Offer"
   },
   {
@@ -10445,42 +10481,6 @@
    "under": "33%",
    "lot": null,
    "basis": "est. from 3 asks for this card, 1 sale of similar cards, 6 asks for similar cards, your price for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Dec 15, 2026",
-   "title": "2026 UFC Royalty Gabriel Bonfim Auto /50 Pursuit of Greatness #PG-GB",
-   "image": "https://i.ebayimg.com/images/g/Ii8AAeSw-UNrCha3/s-l225.jpg",
-   "how": "the fight-card hunt list",
-   "cost": "$20.50",
-   "worth": null,
-   "under": null,
-   "lot": null,
-   "basis": null,
-   "buying": "Auction"
-  },
-  {
-   "found": "Dec 15, 2026",
-   "title": "Topps 2026 Topps Chrome UFC Dustin Poirier #78 Orange Refractor /25",
-   "image": "https://i.ebayimg.com/images/g/iPoAAeSwbadrIJdm/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$29.00",
-   "worth": "$50.29",
-   "under": "42%",
-   "lot": null,
-   "basis": "est. from 2 asks for this card, 5 asks for similar cards · confidence 3 of 5",
-   "buying": "Best Offer"
-  },
-  {
-   "found": "Dec 15, 2026",
-   "title": "2026 Topps Chrome UFC - 1986 Ian Machado Garry #86S-IG Blue Refract /150 Auto",
-   "image": "https://i.ebayimg.com/images/g/VWQAAeSwiLprIICg/s-l225.jpg",
-   "how": "the any-UFC sweep",
-   "cost": "$30.98",
-   "worth": "$48.38",
-   "under": "36%",
-   "lot": null,
-   "basis": "est. from 1 ask for this card, 1 sale of similar cards, 4 asks for similar cards · confidence 3 of 5",
    "buying": "Best Offer"
   }
  ]
