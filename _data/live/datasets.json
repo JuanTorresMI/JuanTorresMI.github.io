@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-02T03:45:15+00:00",
+ "generated": "2027-01-02T11:52:30+00:00",
  "rows": 825672,
  "rows_fmt": "825,672",
  "files": 33,
- "all_rows_fmt": "1,696,088",
+ "all_rows_fmt": "1,721,227",
  "all_files": 61,
  "datasets": [
   {
@@ -1458,10 +1458,10 @@
   },
   {
    "slug": "border-truck-waits",
-   "rows": 168860,
-   "rows_fmt": "168,860",
+   "rows": 179632,
+   "rows_fmt": "179,632",
    "first": "2026-09-13",
-   "newest": "2027-01-01",
+   "newest": "2027-01-02",
    "files": [
     {
      "file": "border-truck-wait-readings-2026",
@@ -1485,10 +1485,10 @@
     {
      "file": "border-truck-wait-readings-2027",
      "url": "/border-waits/border-truck-wait-readings-2027.csv",
-     "rows": 372,
-     "rows_fmt": "372",
+     "rows": 497,
+     "rows_fmt": "497",
      "first": "2027-01-01",
-     "newest": "2027-01-01",
+     "newest": "2027-01-02",
      "columns": [
       "port_number",
       "posted_local",
@@ -1498,14 +1498,14 @@
       "fast_lanes_open",
       "source"
      ],
-     "bytes": 13880,
-     "size": "14 KB"
+     "bytes": 18505,
+     "size": "19 KB"
     },
     {
      "file": "border-truck-wait-times",
      "url": "/border-waits/border-truck-wait-times.csv",
-     "rows": 6070,
-     "rows_fmt": "6,070",
+     "rows": 6073,
+     "rows_fmt": "6,073",
      "first": "",
      "newest": "",
      "columns": [
@@ -1520,14 +1520,14 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 459580,
+     "bytes": 459877,
      "size": "0.5 MB"
     },
     {
      "file": "cbp-published-averages",
      "url": "/border-waits/cbp-published-averages.csv",
-     "rows": 105303,
-     "rows_fmt": "105,303",
+     "rows": 115947,
+     "rows_fmt": "115,947",
      "first": "",
      "newest": "",
      "columns": [
@@ -1539,17 +1539,17 @@
       "fast_avg_min",
       "retrieved"
      ],
-     "bytes": 3073889,
-     "size": "3.1 MB"
+     "bytes": 3383911,
+     "size": "3.4 MB"
     }
    ]
   },
   {
    "slug": "border-car-pedestrian-waits",
-   "rows": 281506,
-   "rows_fmt": "281,506",
+   "rows": 295873,
+   "rows_fmt": "295,873",
    "first": "2026-09-13",
-   "newest": "2027-01-01",
+   "newest": "2027-01-02",
    "files": [
     {
      "file": "border-car-pedestrian-wait-readings-2026",
@@ -1579,10 +1579,10 @@
     {
      "file": "border-car-pedestrian-wait-readings-2027",
      "url": "/border-waits/border-car-pedestrian-wait-readings-2027.csv",
-     "rows": 1044,
-     "rows_fmt": "1,044",
+     "rows": 1367,
+     "rows_fmt": "1,367",
      "first": "2027-01-01",
-     "newest": "2027-01-01",
+     "newest": "2027-01-02",
      "columns": [
       "port_number",
       "posted_local",
@@ -1598,14 +1598,14 @@
       "pedestrian_ready_lanes_open",
       "source"
      ],
-     "bytes": 47877,
-     "size": "48 KB"
+     "bytes": 62432,
+     "size": "62 KB"
     },
     {
      "file": "border-car-pedestrian-wait-times",
      "url": "/border-waits/border-car-pedestrian-wait-times.csv",
-     "rows": 19465,
-     "rows_fmt": "19,465",
+     "rows": 19490,
+     "rows_fmt": "19,490",
      "first": "",
      "newest": "",
      "columns": [
@@ -1621,14 +1621,14 @@
       "window_days",
       "as_of"
      ],
-     "bytes": 1581612,
+     "bytes": 1583753,
      "size": "1.6 MB"
     },
     {
      "file": "cbp-published-car-pedestrian-averages",
      "url": "/border-waits/cbp-published-car-pedestrian-averages.csv",
-     "rows": 153275,
-     "rows_fmt": "153,275",
+     "rows": 167294,
+     "rows_fmt": "167,294",
      "first": "",
      "newest": "",
      "columns": [
@@ -1643,8 +1643,8 @@
       "pedestrian_ready_avg_min",
       "retrieved"
      ],
-     "bytes": 5119452,
-     "size": "5.1 MB"
+     "bytes": 5589358,
+     "size": "5.6 MB"
     }
    ]
   }

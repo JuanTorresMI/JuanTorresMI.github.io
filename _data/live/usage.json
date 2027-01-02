@@ -1,67 +1,67 @@
 {
  "ready": true,
- "generated": "2027-01-02T02:47:11.000Z",
- "checked": "Jan 1, 9 PM (Michigan time)",
+ "generated": "2027-01-02T11:47:11.000Z",
+ "checked": "Jan 2, 6 AM (Michigan time)",
  "today": "Jan 2, 2027",
  "meters": [
   {
    "what": "Worker requests",
-   "used": "280",
-   "left": "99,720",
+   "used": "940",
+   "left": "99,060",
    "limit": "100,000 a day",
-   "pct": "0.3%",
-   "w": 0.3
+   "pct": "0.9%",
+   "w": 0.9
   },
   {
    "what": "Database rows read",
-   "used": "3,232,120",
-   "left": "1,767,880",
+   "used": "780,920,620",
+   "left": "0",
    "limit": "5,000,000 a day",
-   "pct": "65%",
-   "w": 64.6
+   "pct": "15618%",
+   "w": 100
   },
   {
    "what": "Database rows written",
-   "used": "9,820",
-   "left": "90,180",
+   "used": "25,280",
+   "left": "74,720",
    "limit": "100,000 a day",
-   "pct": "9.8%",
-   "w": 9.8
+   "pct": "25%",
+   "w": 25.3
   },
   {
    "what": "Database storage, as Cloudflare counts it",
-   "used": "187 MB",
+   "used": "188 MB",
    "left": "4.8 GB",
    "limit": "5.0 GB",
-   "pct": "3.7%",
-   "w": 3.7
+   "pct": "3.8%",
+   "w": 3.8
   },
   {
    "what": "CPU, a typical run (median)",
-   "used": "358 ms",
-   "left": "over by 348 ms",
+   "used": "980 ms",
+   "left": "over by 970 ms",
    "limit": "10 ms a run",
-   "pct": "3581%",
+   "pct": "9799%",
    "w": 100
   },
   {
    "what": "CPU, the slowest 1% of runs",
-   "used": "1017 ms",
-   "left": "over by 1007 ms",
+   "used": "1310 ms",
+   "left": "over by 1300 ms",
    "limit": "10 ms a run",
-   "pct": "10174%",
+   "pct": "13104%",
    "w": 100
   }
  ],
  "days": [
   {
    "day": "Sat, Jan 2",
-   "requests": "280",
+   "requests": "940",
    "errors": "0",
-   "rows_read": "3,232,120",
-   "rows_written": "9,820",
-   "cpu50": "358 ms",
-   "cpu": "1017 ms"
+   "rows_read": "780,920,620",
+   "rows_written": "25,280",
+   "cpu50": "980 ms",
+   "cpu": "1310 ms"
   },
   {
    "day": "Fri, Jan 1",
@@ -326,12 +326,12 @@
   }
  ],
  "stamp": {
-  "requests": "280",
-  "requests_left": "99,720",
-  "rows_read": "3,232,120",
-  "rows_written": "9,820",
-  "size": "187 MB",
-  "cpu": "358 ms"
+  "requests": "940",
+  "requests_left": "99,060",
+  "rows_read": "780,920,620",
+  "rows_written": "25,280",
+  "size": "188 MB",
+  "cpu": "980 ms"
  },
  "errors_30": "60",
  "cpu_over": true,
